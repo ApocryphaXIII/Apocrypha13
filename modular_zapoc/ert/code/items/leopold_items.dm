@@ -101,8 +101,8 @@
 	armor_type = /datum/armor/clothing_under/security_head_of_security
 
 //------------BACKPACK------------
-/datum/storage/inquisitor_belt // Should supplant backpacks but not replace
-	max_total_storage = WEIGHT_CLASS_TINY * 18
+/datum/storage/inquisitor_belt
+	max_total_storage = 21
 	max_slots = 21
 
 /obj/item/storage/belt/inquisitor
