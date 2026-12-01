@@ -102,7 +102,7 @@
 
 //------------BACKPACK------------
 /datum/storage/inquisitor_belt // Should supplant backpacks but not replace
-	max_total_storage = 14
+	max_total_storage = WEIGHT_CLASS_TINY * 18
 	max_slots = 21
 
 /obj/item/storage/belt/inquisitor
