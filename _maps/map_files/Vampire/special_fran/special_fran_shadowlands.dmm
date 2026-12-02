@@ -8,10 +8,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "ab" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod_open{
-	name = "Ruptured Caul";
-	desc = "A pod of disturbing ectoplasmic meat, this one is now void of its prior occupant."
-	},
+/obj/structure/meateor_fluff/flesh_pod_open/shadowlands,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/interior/penumbra/shadowlands)
 "ac" = (
@@ -31,9 +28,6 @@
 "ae" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
-	},
-/obj/item/supplypod_beacon{
-	anchored = 1
 	},
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/misc/dirt/rails,
@@ -83,10 +77,7 @@
 /obj/item/bedsheet/medical,
 /obj/structure/bed,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/cyan,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "al" = (
@@ -341,10 +332,7 @@
 "bc" = (
 /obj/structure/chair/pew,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "bd" = (
@@ -364,10 +352,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "bh" = (
@@ -647,15 +632,6 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/city/plating_mono,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
-"cd" = (
-/obj/structure/table/wood,
-/obj/item/flashlight/flare/candle/infinite{
-	anchored = 1;
-	pixel_y = 8
-	},
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/wood/ornate,
-/area/vtm/interior/penumbra/shadowlands/sheltered)
 "ce" = (
 /obj/machinery/door/poddoor/shutters/preopen/deconstructed,
 /obj/effect/decal/cleanable/dirt/dust,
@@ -683,10 +659,7 @@
 /area/vtm/interior/penumbra/shadowlands)
 "ci" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/circled/large,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "cj" = (
@@ -720,20 +693,14 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/indestructible/necropolis/air{
 	color = "#676767"
 	},
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "cp" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "cq" = (
@@ -741,10 +708,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/plating_mono,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "cr" = (
@@ -789,10 +753,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/indestructible/necropolis/air{
 	color = "#676767"
 	},
@@ -844,10 +805,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "cD" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/iron/showroomfloor,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "cF" = (
@@ -857,10 +815,7 @@
 	},
 /obj/machinery/light/broken/directional/west,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/indestructible/necropolis/air{
 	color = "#676767"
 	},
@@ -907,10 +862,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "cO" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/indestructible/necropolis/air{
 	color = "#676767"
 	},
@@ -1003,10 +955,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/indestructible/necropolis/air{
 	color = "#676767"
 	},
@@ -1074,13 +1023,6 @@
 "dr" = (
 /obj/effect/decal/wallpaper/grey,
 /turf/closed/wall/vampwall/bar,
-/area/vtm/interior/penumbra/shadowlands/sheltered)
-"dt" = (
-/obj/structure/noticeboard{
-	desc = "A board with pamphlets of Saint John's Community Health Clinic."
-	},
-/obj/effect/decal/wallpaper/blue,
-/turf/closed/wall/vampwall/painted,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "du" = (
 /obj/effect/decal/cleanable/cardboard,
@@ -1210,10 +1152,7 @@
 "dS" = (
 /obj/structure/chair/office/darkpack/green,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/indestructible/necropolis/air{
 	color = "#676767"
 	},
@@ -1280,10 +1219,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/greengold,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "ea" = (
@@ -1392,10 +1328,7 @@
 /obj/effect/decal/pallet,
 /obj/effect/spawner/random/occult/artifact,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/interior/penumbra/shadowlands)
 "es" = (
@@ -1554,10 +1487,7 @@
 "eO" = (
 /obj/machinery/light/broken/directional/north,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/indestructible/necropolis/air{
 	color = "#676767"
 	},
@@ -1635,10 +1565,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/indestructible/necropolis/air{
 	color = "#676767"
 	},
@@ -1952,9 +1879,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "fZ" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod{
-	name = "Pulsating Caul"
-	},
+/obj/structure/meateor_fluff/flesh_pod/shadowlands,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/interior/penumbra/shadowlands)
 "ga" = (
@@ -2028,10 +1953,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "gl" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/simple_animal/hostile/megafauna/wendigo/noportal{
-	desc = "A Spectre of incredible age that has succumbed to a darkness beyond Creation and Oblivion.";
-	name = "Abyss-tainted Onceborn"
-	},
+/mob/living/simple_animal/hostile/megafauna/wendigo/noportal/onceborn,
 /turf/open/indestructible/necropolis/air{
 	color = "#676767"
 	},
@@ -2064,10 +1986,7 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/indestructible/necropolis/air{
 	color = "#676767"
 	},
@@ -2202,10 +2121,7 @@
 /area/vtm/interior/penumbra/shadowlands)
 "gJ" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/sarcophagus{
-	anchored = 1;
-	resistance_flags = 576
-	},
+/obj/sarcophagus/shadowlands,
 /obj/effect/decal/cleanable/blood,
 /obj/item/claymore/longsword/keeper{
 	pixel_x = 0;
@@ -2233,14 +2149,6 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plating/sidewalkalt,
 /area/vtm/interior/penumbra/shadowlands)
-"gN" = (
-/obj/structure/rack/clothing_hanger{
-	pixel_x = -11;
-	density = 0
-	},
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/interior/penumbra/shadowlands/sheltered)
 "gO" = (
 /obj/machinery/light/broken/directional/east,
 /obj/effect/decal/cleanable/dirt/dust,
@@ -2296,10 +2204,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/indestructible/necropolis/air{
 	color = "#676767"
 	},
@@ -2415,10 +2320,7 @@
 "hq" = (
 /obj/effect/decal/pallet,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /obj/structure/closet/cardboard/metal,
 /turf/open/misc/dirt,
 /area/vtm/interior/penumbra/shadowlands)
@@ -2496,14 +2398,6 @@
 /obj/effect/mapping_helpers/damaged_window,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
-"hE" = (
-/obj/structure/rack/clothing{
-	dir = 4;
-	density = 0
-	},
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/plating/concrete,
-/area/vtm/interior/penumbra/shadowlands/sheltered)
 "hF" = (
 /obj/structure/chair/plastic/darkpack{
 	dir = 4
@@ -2515,10 +2409,7 @@
 /obj/effect/decal/pallet,
 /obj/effect/spawner/random/occult/artifact,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/misc/dirt,
 /area/vtm/interior/penumbra/shadowlands)
 "hJ" = (
@@ -2655,10 +2546,7 @@
 /obj/effect/turf_decal/bordur,
 /obj/effect/decal/pallet,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/penumbra/shadowlands)
 "ih" = (
@@ -2947,14 +2835,8 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod_open{
-	name = "Ruptured Caul";
-	desc = "A pod of disturbing ectoplasmic meat, this one is now void of its prior occupant."
-	},
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/obj/structure/meateor_fluff/flesh_pod_open/shadowlands,
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/hay,
 /area/vtm/interior/penumbra/shadowlands)
 "jv" = (
@@ -3154,10 +3036,7 @@
 	color = "#50C878"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/greengold,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "kj" = (
@@ -3208,10 +3087,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/circled/large,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "kw" = (
@@ -3243,14 +3119,8 @@
 	pixel_y = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod_open{
-	name = "Ruptured Caul";
-	desc = "A pod of disturbing ectoplasmic meat, this one is now void of its prior occupant."
-	},
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/obj/structure/meateor_fluff/flesh_pod_open/shadowlands,
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/misc/dirt,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "kH" = (
@@ -3316,10 +3186,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "lg" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod_open{
-	name = "Ruptured Caul";
-	desc = "A pod of disturbing ectoplasmic meat, this one is now void of its prior occupant."
-	},
+/obj/structure/meateor_fluff/flesh_pod_open/shadowlands,
 /turf/open/floor/plating/sidewalkalt,
 /area/vtm/interior/penumbra/shadowlands)
 "lj" = (
@@ -3488,10 +3355,7 @@
 /obj/structure/closet/cardboard,
 /obj/effect/spawner/random/occult/artifact,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "mo" = (
@@ -3545,10 +3409,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "mD" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/misc/dirt,
 /area/vtm/interior/penumbra/shadowlands)
 "mE" = (
@@ -3611,10 +3472,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "mP" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/wood/ornate,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "mQ" = (
@@ -3690,10 +3548,7 @@
 /obj/structure/chair/stool/bar/darkpack/red,
 /obj/effect/decal/cleanable/trash,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "ns" = (
@@ -3793,23 +3648,14 @@
 "oa" = (
 /obj/effect/decal/cleanable/trash,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/blackgold,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "ob" = (
 /obj/effect/turf_decal/bordur,
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod_open{
-	name = "Ruptured Caul";
-	desc = "A pod of disturbing ectoplasmic meat, this one is now void of its prior occupant."
-	},
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/obj/structure/meateor_fluff/flesh_pod_open/shadowlands,
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/hay,
 /area/vtm/interior/penumbra/shadowlands)
 "od" = (
@@ -3818,10 +3664,7 @@
 	pixel_y = 8
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/toilet/large,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "oe" = (
@@ -3877,9 +3720,7 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod{
-	name = "Pulsating Caul"
-	},
+/obj/structure/meateor_fluff/flesh_pod/shadowlands,
 /turf/open/floor/hay,
 /area/vtm/interior/penumbra/shadowlands)
 "oB" = (
@@ -3930,14 +3771,8 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "oR" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod_open{
-	name = "Ruptured Caul";
-	desc = "A pod of disturbing ectoplasmic meat, this one is now void of its prior occupant."
-	},
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/obj/structure/meateor_fluff/flesh_pod_open/shadowlands,
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/interior/penumbra/shadowlands)
 "oU" = (
@@ -4060,14 +3895,6 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/penumbra/shadowlands)
-"pI" = (
-/obj/structure/noticeboard{
-	desc = "A board with pamphlets of Saint John's Community Health Clinic.";
-	pixel_y = 32
-	},
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/interior/penumbra/shadowlands/sheltered)
 "pL" = (
 /obj/effect/turf_decal/siding/thinplating/dark{
 	dir = 4
@@ -4132,29 +3959,14 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod_open{
-	name = "Ruptured Caul";
-	desc = "A pod of disturbing ectoplasmic meat, this one is now void of its prior occupant."
-	},
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/obj/structure/meateor_fluff/flesh_pod_open/shadowlands,
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/misc/dirt,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "qb" = (
 /obj/item/kirbyplants/random/dead,
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/city/plating_stone,
-/area/vtm/interior/penumbra/shadowlands/sheltered)
-"qe" = (
-/obj/structure/curtain/bounty{
-	open = 0
-	},
-/obj/structure/platform/lowwall/junk/alt/window,
-/obj/effect/decal/cleanable/dirt/dust,
-/obj/effect/mapping_helpers/damaged_window,
-/turf/open/floor/plating/rough,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "qh" = (
 /obj/machinery/light/prince/broken/directional/west,
@@ -4191,10 +4003,7 @@
 	pixel_y = -1
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "qn" = (
@@ -4321,10 +4130,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "qT" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "qV" = (
@@ -4379,20 +4185,8 @@
 "rm" = (
 /obj/structure/chair/pew/left,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/old,
-/area/vtm/interior/penumbra/shadowlands/sheltered)
-"ro" = (
-/obj/structure/table/wood,
-/obj/item/flashlight/flare/candle/infinite{
-	anchored = 1;
-	pixel_y = 15
-	},
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/wood/ornate,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "rs" = (
 /obj/structure/table/countertop/bubway,
@@ -4408,15 +4202,6 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "ru" = (
 /obj/structure/vampdoor/glass,
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/interior/penumbra/shadowlands/sheltered)
-"rx" = (
-/obj/structure/rack/clothing{
-	dir = 4;
-	pixel_y = 20;
-	density = 0
-	},
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
@@ -4453,10 +4238,7 @@
 /area/vtm/interior/penumbra/shadowlands)
 "rH" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "rI" = (
@@ -4558,10 +4340,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "sH" = (
@@ -4587,10 +4366,7 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "sR" = (
@@ -4705,10 +4481,7 @@
 "tz" = (
 /obj/effect/decal/cleanable/trash,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/sidewalkalt,
 /area/vtm/interior/penumbra/shadowlands)
 "tB" = (
@@ -4790,10 +4563,7 @@
 /obj/effect/decal/cleanable/trash,
 /obj/effect/decal/cleanable/trash,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/penumbra/shadowlands)
 "uf" = (
@@ -4883,10 +4653,7 @@
 	color = "#50C878"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/greengold,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "uH" = (
@@ -4941,20 +4708,14 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "uY" = (
 /obj/effect/turf_decal/siding/wood,
 /obj/structure/chair/stool/bar/darkpack/red,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "vd" = (
@@ -5013,10 +4774,7 @@
 "vs" = (
 /obj/structure/bed/maint,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "vu" = (
@@ -5028,10 +4786,7 @@
 "vx" = (
 /obj/structure/chair/stool/bar/darkpack/green,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/green,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "vB" = (
@@ -5039,10 +4794,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "vE" = (
@@ -5065,15 +4817,6 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/structure/brazier,
 /turf/open/floor/city/saint,
-/area/vtm/interior/penumbra/shadowlands/sheltered)
-"vM" = (
-/obj/structure/table/wood,
-/obj/item/gun/ballistic/automatic/darkpack/ak74{
-	anchored = 1;
-	pixel_y = 26
-	},
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/city/plating,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "vN" = (
 /obj/effect/turf_decal/siding/brown{
@@ -5139,17 +4882,6 @@
 	},
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/carpet/darkpack/old,
-/area/vtm/interior/penumbra/shadowlands/sheltered)
-"wd" = (
-/obj/structure/table/wood,
-/obj/item/toy/plush/goatplushie{
-	pixel_y = 6;
-	pixel_x = 2;
-	name = "Jonathan Nightwolf"
-	},
-/obj/structure/platform/lowwall/old,
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/plating/rough,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "wf" = (
 /turf/closed/wall/vampwall/brick,
@@ -5300,10 +5032,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/black,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "xu" = (
@@ -5311,10 +5040,7 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "xx" = (
@@ -5435,10 +5161,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "yn" = (
@@ -5536,10 +5259,7 @@
 /area/vtm/interior/penumbra/shadowlands)
 "yD" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/plating_mono,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "yF" = (
@@ -5566,14 +5286,8 @@
 "yI" = (
 /obj/structure/chair/pew,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "yK" = (
@@ -5610,10 +5324,7 @@
 "yR" = (
 /obj/structure/chair/pew/right,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/church,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "yV" = (
@@ -5696,10 +5407,7 @@
 "zi" = (
 /obj/effect/decal/cleanable/garbage,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/penumbra/shadowlands)
 "zk" = (
@@ -5712,9 +5420,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "zl" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod{
-	name = "Pulsating Caul"
-	},
+/obj/structure/meateor_fluff/flesh_pod/shadowlands,
 /turf/open/floor/plating/sidewalkalt,
 /area/vtm/interior/penumbra/shadowlands)
 "zq" = (
@@ -5723,19 +5429,13 @@
 	},
 /obj/machinery/light/broken/directional/north,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "zs" = (
 /obj/structure/chair/stool/bar/darkpack/black,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/factory,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "zw" = (
@@ -5941,14 +5641,6 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/penumbra/shadowlands)
-"AI" = (
-/obj/structure/hotelbanner{
-	pixel_y = 23;
-	density = 0
-	},
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/plating/sidewalk/old,
-/area/vtm/interior/penumbra/shadowlands)
 "AJ" = (
 /obj/effect/turf_decal/weather/dirt{
 	dir = 8
@@ -5969,10 +5661,7 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "AQ" = (
@@ -5990,9 +5679,7 @@
 /area/vtm/interior/penumbra/shadowlands)
 "AS" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod{
-	name = "Pulsating Caul"
-	},
+/obj/structure/meateor_fluff/flesh_pod/shadowlands,
 /turf/open/floor/city/toilet/large,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "AU" = (
@@ -6142,10 +5829,7 @@
 /obj/structure/closet/crate/dumpster,
 /obj/effect/spawner/random/occult/artifact,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/misc/dirt,
 /area/vtm/interior/penumbra/shadowlands)
 "BW" = (
@@ -6196,10 +5880,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Ck" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Cm" = (
@@ -6211,10 +5892,7 @@
 /obj/structure/chair/pew/right,
 /obj/machinery/light/broken/directional/east,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Cr" = (
@@ -6239,10 +5917,7 @@
 /area/vtm/interior/penumbra/shadowlands)
 "CA" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "CB" = (
@@ -6264,10 +5939,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "CF" = (
@@ -6449,10 +6121,7 @@
 "DA" = (
 /obj/structure/chair/office/darkpack/green,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/cyan,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "DD" = (
@@ -6469,10 +6138,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/greengold,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "DI" = (
@@ -6624,14 +6290,8 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "EK" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod_open{
-	name = "Ruptured Caul";
-	desc = "A pod of disturbing ectoplasmic meat, this one is now void of its prior occupant."
-	},
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/obj/structure/meateor_fluff/flesh_pod_open/shadowlands,
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/hay,
 /area/vtm/interior/penumbra/shadowlands)
 "EL" = (
@@ -6699,10 +6359,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Fb" = (
@@ -6810,10 +6467,7 @@
 /obj/structure/chair/pew/left,
 /obj/machinery/light/broken/directional/west,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "FH" = (
@@ -6846,10 +6500,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "FY" = (
@@ -6882,10 +6533,7 @@
 "Gh" = (
 /obj/structure/chair/darkpack,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Gj" = (
@@ -7033,10 +6681,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "GS" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /obj/structure/chair/old/tzimisce,
 /turf/open/indestructible/necropolis/air{
 	color = "#676767"
@@ -7078,17 +6723,6 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/penumbra/shadowlands)
-"He" = (
-/obj/structure/table,
-/obj/effect/decal/wallpaper/paper/darkred/low,
-/obj/item/flashlight/flare/candle/infinite{
-	anchored = 1;
-	pixel_y = 8
-	},
-/obj/structure/platform/lowwall/brick,
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/plating/rough,
-/area/vtm/interior/penumbra/shadowlands/sheltered)
 "Hk" = (
 /obj/structure/vampdoor/simple{
 	dir = 4
@@ -7416,10 +7050,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/plating,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "IU" = (
@@ -7523,10 +7154,7 @@
 /area/vtm/interior/penumbra/shadowlands)
 "Ju" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/blackgold,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Jy" = (
@@ -7643,10 +7271,7 @@
 "Kf" = (
 /obj/effect/decal/rugs,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Kj" = (
@@ -7668,10 +7293,7 @@
 "Km" = (
 /obj/structure/chair/pew/right,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Kn" = (
@@ -7736,19 +7358,9 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/clinic,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
-"KL" = (
-/obj/structure/chair/sofa/right/brown{
-	desc = "It's sticky. Why is it sticky?"
-	},
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/plating/sidewalk,
-/area/vtm/interior/penumbra/shadowlands)
 "KQ" = (
 /obj/structure/table/wood,
 /obj/item/toy/crayon/spraycan{
@@ -7794,10 +7406,7 @@
 "La" = (
 /obj/structure/chair/office/darkpack/blue,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Lb" = (
@@ -7822,10 +7431,7 @@
 /obj/structure/chair/stool/bar/darkpack/black,
 /obj/fake_platform/stone,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/plating,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Ls" = (
@@ -7912,14 +7518,8 @@
 	pixel_y = -3
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod_open{
-	name = "Ruptured Caul";
-	desc = "A pod of disturbing ectoplasmic meat, this one is now void of its prior occupant."
-	},
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/obj/structure/meateor_fluff/flesh_pod_open/shadowlands,
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/misc/dirt,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Mf" = (
@@ -7969,10 +7569,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Mq" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod_open{
-	name = "Ruptured Caul";
-	desc = "A pod of disturbing ectoplasmic meat, this one is now void of its prior occupant."
-	},
+/obj/structure/meateor_fluff/flesh_pod_open/shadowlands,
 /turf/open/floor/hay,
 /area/vtm/interior/penumbra/shadowlands)
 "Mr" = (
@@ -7993,10 +7590,6 @@
 	pixel_x = 11
 	},
 /obj/structure/table/wood,
-/obj/item/flashlight/flare/candle/infinite{
-	anchored = 1;
-	pixel_y = 8
-	},
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/wood/ornate,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
@@ -8242,8 +7835,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Od" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/transfer_point_vamp/umbral/nihil{
-	id = "hospitalley";
+/obj/transfer_point_vamp/umbral/nihil/hospitalley{
 	pixel_x = -7;
 	pixel_y = 19
 	},
@@ -8358,10 +7950,7 @@
 "OE" = (
 /obj/effect/decal/rugs,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/penumbra/shadowlands)
 "OH" = (
@@ -8456,18 +8045,12 @@
 "Pe" = (
 /obj/effect/decal/cleanable/litter,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Pf" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Pg" = (
@@ -8538,10 +8121,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/blacksilver,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Pw" = (
@@ -8665,18 +8245,7 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
-"PX" = (
-/obj/structure/noticeboard{
-	desc = "A board with pamphlets of Saint John's Community Health Clinic.";
-	pixel_y = 32
-	},
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/city/toilet/large,
-/area/vtm/interior/penumbra/shadowlands/sheltered)
 "PY" = (
-/obj/structure/chair/sofa/left/brown{
-	desc = "It's sticky. Why is it sticky?"
-	},
 /obj/machinery/light/small/broken/directional/north,
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plating/sidewalk,
@@ -8719,19 +8288,13 @@
 /obj/effect/decal/pallet,
 /obj/effect/spawner/random/occult/artifact,
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod_open{
-	name = "Ruptured Caul";
-	desc = "A pod of disturbing ectoplasmic meat, this one is now void of its prior occupant."
-	},
+/obj/structure/meateor_fluff/flesh_pod_open/shadowlands,
 /turf/open/floor/plating/sidewalkalt,
 /area/vtm/interior/penumbra/shadowlands)
 "Qn" = (
 /obj/machinery/light/small/broken/directional/north,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Qt" = (
@@ -8833,10 +8396,7 @@
 	},
 /obj/structure/chair/sofa/city_bench/wood/left,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/plating/granite/black,
 /area/vtm/interior/penumbra/shadowlands)
 "QU" = (
@@ -8985,10 +8545,7 @@
 /obj/effect/decal/pallet,
 /obj/structure/chair/darkpack,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "RK" = (
@@ -9234,10 +8791,7 @@
 /obj/effect/spawner/random/occult/artifact,
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/structure/closet/cardboard/metal,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/penumbra/shadowlands)
 "Te" = (
@@ -9380,10 +8934,7 @@
 "Uh" = (
 /obj/effect/decal/cleanable/litter,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Uk" = (
@@ -9575,10 +9126,7 @@
 	},
 /obj/effect/turf_decal/darkpack/dirt,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/hay,
 /area/vtm/interior/penumbra/shadowlands)
 "Vo" = (
@@ -9677,10 +9225,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "VI" = (
@@ -9725,10 +9270,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "VZ" = (
@@ -9840,8 +9382,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Wr" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod{
-	name = "Pulsating Caul";
+/obj/structure/meateor_fluff/flesh_pod/shadowlands{
 	pixel_x = 0;
 	pixel_y = 6
 	},
@@ -9849,10 +9390,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Ws" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod_open{
-	name = "Ruptured Caul";
-	desc = "A pod of disturbing ectoplasmic meat, this one is now void of its prior occupant."
-	},
+/obj/structure/meateor_fluff/flesh_pod_open/shadowlands,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/penumbra/shadowlands)
 "Wt" = (
@@ -9877,14 +9415,6 @@
 /obj/effect/decal/garou_glyph/suffering,
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/interior/penumbra/shadowlands)
-"WB" = (
-/obj/structure/rack/clothing{
-	dir = 4;
-	density = 0
-	},
-/obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/interior/penumbra/shadowlands/sheltered)
 "WD" = (
 /obj/effect/turf_decal/siding/red{
 	dir = 1
@@ -9902,10 +9432,7 @@
 "WK" = (
 /obj/structure/chair/pew/left,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/church,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "WL" = (
@@ -9953,10 +9480,7 @@
 "WX" = (
 /obj/effect/decal/cleanable/cardboard,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Xa" = (
@@ -9983,10 +9507,7 @@
 /obj/effect/decal/cleanable/cardboard,
 /obj/structure/sign/poster/city/dmc/directional/north,
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/meateor_fluff/flesh_pod_open{
-	name = "Ruptured Caul";
-	desc = "A pod of disturbing ectoplasmic meat, this one is now void of its prior occupant."
-	},
+/obj/structure/meateor_fluff/flesh_pod_open/shadowlands,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Xn" = (
@@ -9997,10 +9518,7 @@
 "Xo" = (
 /obj/structure/chair/office/darkpack/green,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Xp" = (
@@ -10060,10 +9578,7 @@
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/carpet/darkpack,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "XF" = (
@@ -10244,10 +9759,7 @@
 	},
 /obj/machinery/light/broken/directional/west,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Yu" = (
@@ -10274,10 +9786,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "Yx" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/penumbra/shadowlands)
 "Yz" = (
@@ -10510,10 +10019,7 @@
 /obj/effect/decal/pallet,
 /obj/effect/spawner/random/occult/artifact,
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/lasombra/better/hostile{
-	desc = "A wraith that has given in to its destructive desires and become a Spectre. Strangely filled with darkness...";
-	name = "Shadowy Spectre"
-	},
+/mob/living/basic/lasombra/better/hostile/shadowlands,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/penumbra/shadowlands)
 "ZM" = (
@@ -10531,10 +10037,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/basic/ghost/swarm{
-	name = "Wraith";
-	desc = "One of the many citizens of the Shadowlands. They seem pretty wary of you."
-	},
+/mob/living/basic/ghost/swarm/shadowlands,
 /turf/open/floor/city/factory,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "ZP" = (
@@ -10570,11 +10073,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "ZV" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/transfer_point_vamp/umbral{
-	id = "umb_shadowlands";
-	name = "Moon Path";
-	desc = "A shimmering pathway of moonlight, guiding you to another umbral realm..."
-	},
+/obj/transfer_point_vamp/umbral/moon_path,
 /turf/open/misc/dirt/rails,
 /area/vtm/interior/penumbra/shadowlands)
 "ZW" = (
@@ -12148,7 +11647,7 @@ Ze
 Ze
 Ze
 Jt
-dt
+aU
 Kk
 Kk
 Kk
@@ -12347,7 +11846,7 @@ bx
 jm
 hp
 cT
-rx
+sR
 sR
 HP
 sR
@@ -12454,7 +11953,7 @@ bi
 bx
 oX
 cT
-rx
+sR
 sR
 UX
 UX
@@ -12496,7 +11995,7 @@ IS
 sR
 sR
 UX
-AI
+es
 es
 es
 Fb
@@ -12588,7 +12087,7 @@ kB
 SX
 wc
 rZ
-hE
+VU
 VU
 HW
 NY
@@ -13597,10 +13096,10 @@ Jr
 Lb
 wf
 dW
-He
+nB
 dd
 OR
-ro
+OR
 dd
 Hw
 rP
@@ -14212,7 +13711,7 @@ ZQ
 rP
 rP
 ti
-WB
+sR
 uS
 OX
 hp
@@ -14319,7 +13818,7 @@ ZQ
 rP
 rP
 ti
-WB
+sR
 uS
 PU
 hp
@@ -14349,7 +13848,7 @@ yM
 dd
 dd
 Jf
-cd
+OR
 XN
 Hw
 rP
@@ -16465,7 +15964,7 @@ TS
 TS
 TS
 TS
-wd
+Ri
 Vg
 PR
 jC
@@ -18043,7 +17542,7 @@ wf
 wf
 wf
 wf
-vM
+UL
 MG
 sR
 sR
@@ -18839,7 +18338,7 @@ kB
 VH
 kB
 UX
-pI
+sR
 sR
 Xo
 pj
@@ -19323,7 +18822,7 @@ aq
 aq
 SV
 aq
-KL
+rP
 rP
 rP
 wf
@@ -20763,7 +20262,7 @@ WG
 xK
 GU
 UX
-PX
+Kl
 Kl
 Bx
 nS
@@ -20815,8 +20314,8 @@ Ze
 ZQ
 sB
 sB
-qe
-qe
+hD
+hD
 sB
 sB
 Jr
@@ -20828,8 +20327,8 @@ Jr
 Jr
 sB
 sB
-qe
-qe
+hD
+hD
 sB
 sB
 ja
@@ -21141,11 +20640,11 @@ sR
 RK
 sR
 nY
-gN
+sR
 sR
 jU
 sR
-gN
+sR
 mt
 hQ
 Vp

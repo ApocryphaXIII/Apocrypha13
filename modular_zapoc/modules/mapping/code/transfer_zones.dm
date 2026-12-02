@@ -1,5 +1,5 @@
 /obj/transfer_point_vamp/umbral/nihil
-	name = "Nihil"
+	name = "nihil"
 	desc = "A tear in the Shroud that facilitates travel between the land of the Quick and the land of the Dead. It emanates a dreadful chill..."
 	icon = 'icons/obj/machines/engine/singularity.dmi'
 	icon_state = "dark_matter_s1"
@@ -9,6 +9,17 @@
 /obj/transfer_point_vamp/umbral/nihil/Initialize(mapload)
 	. = ..()
 	set_light(0)
+
+/obj/transfer_point_vamp/umbral/nihil/hospitalley
+	id = "hospitalley"
+
+/obj/transfer_point_vamp/umbral/moon_path
+	name = "moon path"
+	desc = "A shimmering pathway of moonlight, guiding you to another umbral realm..."
+	id = "umb_shadowlands"
+
+/obj/transfer_point_vamp/umbral/moon_path/to_shadowlands
+	desc = "A shimmering pathway of moonlight, guiding you to another umbral realm...this one emanates an unwelcoming chill and unearthly wails."
 
 /obj/transfer_point_vamp/forest
 	name = "forest transfer point"

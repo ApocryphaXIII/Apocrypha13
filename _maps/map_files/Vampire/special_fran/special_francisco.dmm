@@ -26330,8 +26330,7 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/apartment)
 "oHc" = (
-/obj/transfer_point_vamp/umbral/nihil{
-	id = "hospitalley";
+/obj/transfer_point_vamp/umbral/nihil/hospitalley{
 	pixel_x = -6;
 	pixel_y = 16
 	},

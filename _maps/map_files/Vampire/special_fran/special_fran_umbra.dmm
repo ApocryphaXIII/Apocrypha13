@@ -670,11 +670,7 @@
 /turf/open/floor/plating/rough/cave,
 /area/vtm/outside/penumbra)
 "zP" = (
-/obj/transfer_point_vamp/umbral{
-	id = "umb_shadowlands";
-	name = "Moon Path";
-	desc = "A shimmering pathway of moonlight, guiding you to another umbral realm...this one emanates an unwelcoming chill and unearthly wails."
-	},
+/obj/transfer_point_vamp/umbral/moon_path/to_shadowlands,
 /turf/open/misc/dirt/rails,
 /area/vtm/outside/penumbra)
 "Al" = (
