@@ -1953,7 +1953,7 @@
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "gl" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/mob/living/simple_animal/hostile/megafauna/wendigo/noportal/onceborn,
+/obj/effect/spawner/onceborn,
 /turf/open/indestructible/necropolis/air{
 	color = "#676767"
 	},

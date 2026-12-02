@@ -10,8 +10,17 @@
 	melee_damage_lower = 25
 	melee_damage_upper = 25
 
-/mob/living/simple_animal/hostile/megafauna/wendigo/noportal/onceborn
+/obj/effect/spawner/onceborn
 	name = "abyss-tainted onceborn"
-	desc = "A spectre of incredible age that has succumbed to a darkness beyond Creation and Oblivion."
-	loot = list(/obj/structure/closet/crate/necropolis/tendril)
-	guaranteed_butcher_results = list(/obj/item/organ/cyberimp/arm/toolkit/shard/katana = 1, /obj/item/wendigo_skull/onceborn = 1)
+	icon = 'icons/mob/simple/icemoon/64x64megafauna.dmi'
+	icon_state = "wendigo"
+	pixel_x = -16
+
+/obj/effect/spawner/onceborn/Initialize(mapload)
+	. = ..()
+	var/mob/living/simple_animal/hostile/megafauna/wendigo/noportal/onceborn = new(loc)
+	onceborn.name = name
+	onceborn.real_name = name
+	onceborn.desc = "A spectre of incredible age that has succumbed to a darkness beyond Creation and Oblivion."
+	onceborn.loot = list(/obj/structure/closet/crate/necropolis/tendril)
+	onceborn.guaranteed_butcher_results = list(/obj/item/organ/cyberimp/arm/toolkit/shard/katana = 1, /obj/item/wendigo_skull/onceborn = 1)
