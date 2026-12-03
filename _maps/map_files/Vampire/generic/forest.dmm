@@ -1617,6 +1617,10 @@
 "hU" = (
 /turf/open/floor/iron/stairs/black,
 /area/vtm/interior/forest)
+"hW" = (
+/obj/effect/spawner/random/food_or_drink/keg,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/gunrange)
 "hX" = (
 /obj/structure/closet,
 /obj/machinery/light/small/directional/east,
@@ -2064,6 +2068,9 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/forest/bawn_lodge)
+"kb" = (
+/turf/closed/wall/vampwall/rock,
+/area/vtm/interior/gunrange)
 "kc" = (
 /obj/structure/roadsign/parking,
 /turf/open/misc/dirt,
@@ -11901,7 +11908,7 @@ EH
 EH
 EH
 EH
-Fn
+kb
 bW
 km
 km
@@ -12099,7 +12106,7 @@ EH
 EH
 EH
 EH
-Fn
+kb
 Qd
 Di
 Di
@@ -13298,7 +13305,7 @@ Ad
 Ad
 Nl
 CR
-Ad
+hW
 Ad
 Ad
 Ad
