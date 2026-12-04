@@ -136,9 +136,7 @@
 /area/vtm/interior/forest/cave)
 "aE" = (
 /obj/structure/flora/bush/jungle/c/style_random,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest/bawn_lodge)
 "aF" = (
 /obj/structure/railing{
@@ -210,9 +208,7 @@
 	opacity = 1;
 	name = "thick vines"
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "aW" = (
 /obj/effect/turf_decal/darkpack/grass{
@@ -392,9 +388,7 @@
 /area/vtm/interior/forest/cave)
 "bR" = (
 /obj/structure/glowshroom/glowcap,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/space/basic,
 /area/vtm/interior/forest/cave)
 "bS" = (
 /obj/structure/table/wood,
@@ -569,9 +563,7 @@
 /area/vtm/interior/forest/bawn_lodge)
 "cP" = (
 /obj/structure/decoration/rock/pile/second,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "cQ" = (
 /obj/machinery/light/small/pink/directional/north,
@@ -677,9 +669,7 @@
 /obj/structure/decoration/rock{
 	name = "boulder"
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "do" = (
 /obj/structure/railing{
@@ -869,9 +859,7 @@
 	name = "vines"
 	},
 /obj/structure/glowshroom/glowcap,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "dZ" = (
 /obj/effect/turf_decal/darkpack/cave{
@@ -1588,9 +1576,7 @@
 /obj/effect/turf_decal/darkpack/rough{
 	dir = 1
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest/bawn_lodge)
 "hj" = (
 /obj/structure/flora/bush/sparsegrass/style_random{
@@ -1607,12 +1593,6 @@
 	},
 /obj/structure/flora/bush/style_random,
 /turf/open/water/beach/vamp,
-/area/vtm/interior/forest/cave)
-"hl" = (
-/obj/structure/glowshroom,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
 /area/vtm/interior/forest/cave)
 "hm" = (
 /mob/living/basic/cockroach/apoc,
@@ -1655,9 +1635,7 @@
 /obj/effect/turf_decal/darkpack/rough{
 	dir = 8
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "hw" = (
 /obj/effect/decal/coastline/corner{
@@ -1776,9 +1754,7 @@
 	name = "vines"
 	},
 /obj/effect/decal/garou_glyph/kinfolk,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "ib" = (
 /obj/effect/turf_decal/darkpack/dirt{
@@ -1836,9 +1812,7 @@
 /obj/structure/decoration/rock/pile/jungle/fifth{
 	name = "jungle rocks"
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "il" = (
 /obj/effect/turf_decal/siding/wood/dark{
@@ -2145,9 +2119,7 @@
 "jE" = (
 /obj/effect/turf_decal/darkpack/grass,
 /obj/structure/flora/bush/fullgrass/style_random,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/space/basic,
 /area/vtm/outside/forest)
 "jF" = (
 /obj/effect/turf_decal/darkpack/cave{
@@ -2205,9 +2177,7 @@
 /area/vtm/outside/forest)
 "jU" = (
 /obj/effect/turf_decal/darkpack/grass,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "jV" = (
 /obj/structure/bed/maint,
@@ -2235,9 +2205,7 @@
 	name = "thick vines"
 	},
 /obj/structure/glowshroom,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "kc" = (
 /obj/structure/roadsign/parking,
@@ -2290,9 +2258,7 @@
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 4
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "kr" = (
 /obj/structure/table/wood,
@@ -2329,9 +2295,7 @@
 /obj/structure/decoration/rock/pile/second{
 	name = "rock pile"
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest/bawn_lodge)
 "kH" = (
 /obj/effect/turf_decal/darkpack/rough{
@@ -2996,9 +2960,7 @@
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 6
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/space/basic,
 /area/vtm/outside/forest)
 "os" = (
 /obj/effect/turf_decal/darkpack/dirt{
@@ -3141,9 +3103,7 @@
 /area/vtm/interior/forest)
 "oY" = (
 /obj/item/flashlight/lantern/on,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "oZ" = (
 /obj/effect/turf_decal/darkpack/rough/corner{
@@ -3494,9 +3454,7 @@
 /obj/effect/turf_decal/darkpack/rough{
 	dir = 1
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "qS" = (
 /obj/structure/flora/rock/pile/darkpack,
@@ -4196,9 +4154,7 @@
 /obj/structure/spacevine{
 	name = "vines"
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/space/basic,
 /area/vtm/interior/forest/cave)
 "ul" = (
 /turf/open/misc/grass,
@@ -4272,12 +4228,6 @@
 /obj/effect/realistic_fog/dense,
 /turf/open/water/river,
 /area/vtm/interior/forest/cave)
-"uy" = (
-/obj/structure/flora/bush/large/style_random,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
-/area/vtm/interior/forest/cave)
 "uz" = (
 /turf/closed/wall/vampwall/rock,
 /area/vtm/interior/forest/sept)
@@ -4318,14 +4268,6 @@
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/forest/bawn_lodge)
-"uG" = (
-/obj/effect/turf_decal/darkpack/rough{
-	dir = 5
-	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
-/area/vtm/interior/forest/cave)
 "uH" = (
 /obj/effect/turf_decal/darkpack/dirt,
 /obj/effect/turf_decal/darkpack/grass/corner{
@@ -4393,9 +4335,7 @@
 	desc = "STOP. PREVENT YOUR DEATH! THERE'S NOTHING IN THIS CAVE WORTH DYING FOR!";
 	sign_change_name = "Warning - Underwater Cave"
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "uW" = (
 /obj/effect/turf_decal/darkpack/cave{
@@ -4594,9 +4534,7 @@
 "vO" = (
 /obj/structure/flora/bush/large/style_random,
 /obj/effect/turf_decal/darkpack/rough/corner,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "vP" = (
 /obj/effect/turf_decal/darkpack/cave{
@@ -4816,9 +4754,7 @@
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 4
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "wG" = (
 /obj/structure/chair/stool/bar/darkpack/red,
@@ -5059,9 +4995,7 @@
 	opacity = 1;
 	name = "thick vines"
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "yb" = (
 /obj/structure/closet/cabinet,
@@ -5149,9 +5083,7 @@
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 1
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest/bawn_lodge)
 "yB" = (
 /obj/structure/table/countertop/black,
@@ -5265,11 +5197,6 @@
 	},
 /turf/open/misc/dirt,
 /area/vtm/outside/forest)
-"zc" = (
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
-/area/vtm/outside/forest)
 "ze" = (
 /obj/structure/flora/bush/flowers_yw/style_random,
 /turf/open/misc/grass,
@@ -5379,18 +5306,14 @@
 	name = "vines"
 	},
 /obj/structure/glowshroom,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "zE" = (
 /obj/effect/turf_decal/darkpack/rough/corner,
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 4
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "zF" = (
 /mob/living/basic/pet/dog/wolf/kinfolk/black{
@@ -5501,9 +5424,7 @@
 /obj/effect/turf_decal/darkpack/rough/corner{
 	dir = 8
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "Ap" = (
 /obj/effect/turf_decal/darkpack/dirt{
@@ -5715,9 +5636,7 @@
 /area/vtm/interior/forest/cave)
 "Br" = (
 /obj/effect/turf_decal/darkpack/rough,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest/bawn_lodge)
 "Bs" = (
 /obj/structure/curtain/bounty,
@@ -6359,9 +6278,7 @@
 /obj/structure/decoration/rock/pile/jungle/first{
 	name = "jungle rocks"
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "DS" = (
 /obj/effect/turf_decal/darkpack/grass/corner,
@@ -6538,9 +6455,7 @@
 	dir = 9
 	},
 /obj/structure/flora/rock/darkpack_big,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/space/basic,
 /area/vtm/outside/forest)
 "EK" = (
 /obj/effect/turf_decal/darkpack/grass{
@@ -6577,9 +6492,7 @@
 /obj/structure/decoration/rock/pile/second{
 	name = "rock pile"
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "EX" = (
 /turf/open/floor/plating/rough,
@@ -6793,15 +6706,6 @@
 /obj/machinery/light/small/directional/east,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/forest/bawn_shelter)
-"Gc" = (
-/obj/structure/spacevine{
-	opacity = 1;
-	name = "thick vines"
-	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
-/area/vtm/interior/forest/cave)
 "Gd" = (
 /obj/machinery/light/small/directional/west,
 /obj/effect/turf_decal/siding/brown{
@@ -6908,9 +6812,7 @@
 	name = "post";
 	density = 0
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "Gz" = (
 /obj/effect/turf_decal/darkpack/cave{
@@ -7001,12 +6903,6 @@
 	},
 /turf/open/water/beach/vamp,
 /area/vtm/interior/forest/cave)
-"GR" = (
-/obj/structure/flora/bush/jungle/c/style_random,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
-/area/vtm/outside/forest)
 "GS" = (
 /obj/effect/turf_decal/darkpack/dirt,
 /obj/effect/turf_decal/darkpack/dirt,
@@ -7395,9 +7291,7 @@
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 4
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "IE" = (
 /obj/structure/table/wood,
@@ -7709,9 +7603,7 @@
 	name = "rock pile"
 	},
 /obj/effect/turf_decal/darkpack/rough,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "Ks" = (
 /mob/living/basic/mouse/vampire,
@@ -7975,9 +7867,7 @@
 /obj/effect/turf_decal/darkpack/grass/corner{
 	dir = 4
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "LG" = (
 /obj/structure/closet/cabinet,
@@ -8145,9 +8035,7 @@
 /obj/effect/turf_decal/darkpack/grass/corner{
 	dir = 1
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "MA" = (
 /obj/effect/decal/coastline{
@@ -8271,9 +8159,7 @@
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 6
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "MW" = (
 /obj/effect/landmark/start/darkpack/forest_wolves/council,
@@ -8295,9 +8181,7 @@
 /area/vtm/outside/forest/sept)
 "Nb" = (
 /obj/effect/turf_decal/darkpack/rough,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "Ne" = (
 /obj/effect/turf_decal/darkpack/sand{
@@ -8343,9 +8227,7 @@
 /turf/open/floor/carpet/darkpack/orangesilver,
 /area/vtm/interior/forest/bawn_lodge)
 "Nr" = (
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/space/basic,
 /area/vtm/interior/forest/cave)
 "Ns" = (
 /obj/effect/turf_decal/darkpack/dirt{
@@ -8514,9 +8396,7 @@
 /obj/structure/bed{
 	icon_state = "bedroll"
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "Oj" = (
 /obj/effect/turf_decal/darkpack/cave/corner,
@@ -8535,14 +8415,6 @@
 /obj/structure/dresser,
 /turf/open/floor/carpet/darkpack/greengold,
 /area/vtm/interior/forest/bawn_lodge)
-"On" = (
-/obj/effect/turf_decal/darkpack/rough/corner{
-	dir = 1
-	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
-/area/vtm/interior/forest/cave)
 "Ot" = (
 /obj/structure/stairs/west,
 /turf/open/floor/carpet/darkpack/redsilver,
@@ -8937,9 +8809,7 @@
 	opacity = 1;
 	name = "thick vines"
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "Qd" = (
 /obj/machinery/light/small/directional/east,
@@ -9248,9 +9118,7 @@
 	dir = 6
 	},
 /obj/structure/flora/bush/fullgrass/style_random,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "RJ" = (
 /obj/effect/turf_decal/darkpack/rough/corner{
@@ -9448,9 +9316,7 @@
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/sept)
 "SJ" = (
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/space/basic,
 /area/vtm/outside/forest/bawn_lodge)
 "SK" = (
 /turf/open/floor/plating/concrete,
@@ -9463,9 +9329,7 @@
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 6
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "SO" = (
 /obj/effect/turf_decal/darkpack/sand,
@@ -9562,9 +9426,7 @@
 	dir = 4
 	},
 /obj/structure/flora/bush/large/style_random,
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "Tw" = (
 /obj/effect/turf_decal/darkpack/rough/corner{
@@ -9802,9 +9664,7 @@
 /obj/effect/turf_decal/darkpack/grass/corner{
 	dir = 4
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "Uu" = (
 /obj/effect/turf_decal/darkpack/dirt,
@@ -10482,9 +10342,7 @@
 /obj/effect/turf_decal/darkpack/grass/corner{
 	dir = 4
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "XR" = (
 /obj/structure/platform/lowwall/wood,
@@ -10702,9 +10560,7 @@
 /obj/structure/spacevine{
 	name = "vines"
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "YN" = (
 /obj/effect/turf_decal/darkpack/dirt{
@@ -10804,9 +10660,7 @@
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 5
 	},
-/turf/open/floor/plating/rough/cave{
-	icon_state = "cave3"
-	},
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "Zp" = (
 /turf/open/floor/plating/rough/cave,
@@ -32490,8 +32344,8 @@ xO
 EH
 EH
 EH
-bR
-Nr
+de
+Zp
 EH
 EH
 EH
@@ -32688,8 +32542,8 @@ xO
 EH
 bi
 gV
-Gc
-Gc
+Gs
+Gs
 EH
 DW
 EH
@@ -32885,7 +32739,7 @@ xO
 xO
 EH
 bi
-uG
+MR
 LE
 SN
 Qh
@@ -35243,7 +35097,7 @@ jC
 AC
 LL
 kF
-SJ
+LL
 Br
 ad
 EH
@@ -35440,8 +35294,8 @@ bi
 aL
 uB
 Hh
-On
-uk
+KI
+Vq
 dY
 EH
 EH
@@ -35647,7 +35501,7 @@ EH
 bi
 ov
 Qc
-Gc
+Gs
 EH
 cp
 SN
@@ -35836,7 +35690,7 @@ bi
 NV
 uE
 sE
-uk
+Vq
 EH
 EH
 EH
@@ -35845,7 +35699,7 @@ EH
 bi
 fN
 qQ
-zc
+Gg
 zK
 MU
 Pc
@@ -36025,15 +35879,15 @@ Zp
 CY
 YA
 Cd
-Nr
+Zp
 EH
 EH
 EH
 EH
 EH
 bi
-uk
-uk
+Vq
+Vq
 EH
 EH
 EH
@@ -36223,9 +36077,9 @@ Zp
 Zp
 CY
 pp
-Nr
-Nr
-hl
+Zp
+Zp
+Sq
 EH
 EH
 EH
@@ -36419,15 +36273,15 @@ EH
 EH
 EH
 fs
-Nr
-Nr
-Nr
+Zp
+Zp
+Zp
 cP
-Nr
+Zp
 zg
 Fz
 bi
-Nr
+Zp
 EV
 dm
 Nb
@@ -36620,10 +36474,10 @@ Zp
 jF
 tF
 yh
-Nr
-Nr
-Nr
-Nr
+Zp
+Zp
+Zp
+Zp
 uV
 IC
 IC
@@ -36819,9 +36673,9 @@ zg
 vJ
 Hm
 yh
-Nr
-uy
-Nr
+Zp
+Wv
+Zp
 SN
 Qh
 Qh
@@ -37013,12 +36867,12 @@ ye
 ye
 gN
 Zp
-Nr
+Zp
 zg
 Ff
 Fz
-Nr
-Nr
+Zp
+Zp
 SN
 Qh
 Qh
@@ -37211,11 +37065,11 @@ ye
 Rg
 gN
 Zp
-Nr
-Nr
-Nr
-Nr
-GR
+Zp
+Zp
+Zp
+Zp
+jg
 jU
 Qh
 Qh
@@ -37413,7 +37267,7 @@ EH
 bR
 bR
 Nr
-zc
+Gg
 jE
 Bk
 Qh
@@ -52490,7 +52344,7 @@ EH
 EH
 EH
 Oi
-hl
+Sq
 EH
 EH
 EH
@@ -52686,9 +52540,9 @@ Sy
 xO
 EH
 bi
-hl
+Sq
 oY
-Nr
+Zp
 EH
 EH
 EH
@@ -52884,7 +52738,7 @@ Sy
 xO
 EH
 bi
-Nr
+Zp
 Mk
 Mk
 EH
@@ -53279,7 +53133,7 @@ xO
 Sa
 xO
 bi
-Gc
+Gs
 Mk
 vv
 vv
