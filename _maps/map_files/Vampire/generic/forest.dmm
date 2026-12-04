@@ -175,7 +175,7 @@
 /area/vtm/interior/forest/cabin)
 "aO" = (
 /obj/effect/realistic_fog/dense,
-/obj/structure/werewolf_totem/generic,
+/obj/structure/werewolf_totem/generic/gaia,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/sept)
 "aP" = (
@@ -316,7 +316,7 @@
 	dir = 6;
 	color = "#50331a"
 	},
-/turf/open/floor/wood/parquet,
+/turf/open/floor/wood/herring,
 /area/vtm/interior/forest/bawn_lodge)
 "bF" = (
 /obj/effect/turf_decal/darkpack/cave/corner{
@@ -1149,7 +1149,6 @@
 "fX" = (
 /obj/structure/table/countertop/black,
 /obj/machinery/reagentgrinder/kitchen{
-	pixel_x = 0;
 	pixel_y = 9
 	},
 /turf/open/floor/iron/checker,
@@ -1874,7 +1873,7 @@
 	dir = 8;
 	color = "#50331a"
 	},
-/turf/open/floor/wood/parquet,
+/turf/open/floor/wood/herring,
 /area/vtm/interior/forest/bawn_lodge)
 "jx" = (
 /obj/structure/spacevine{
@@ -1927,7 +1926,7 @@
 /obj/effect/turf_decal/siding/brown{
 	color = "#50331a"
 	},
-/turf/open/floor/wood/parquet,
+/turf/open/floor/wood/herring,
 /area/vtm/interior/forest/bawn_lodge)
 "jH" = (
 /obj/effect/decal/pallet,
@@ -2680,8 +2679,7 @@
 "nR" = (
 /obj/structure/platform/lowwall/wood,
 /obj/structure/lectern{
-	pixel_y = 13;
-	density = 0
+	pixel_y = 13
 	},
 /turf/open/misc/dirt,
 /area/vtm/outside/forest/sept)
@@ -2815,7 +2813,7 @@
 /obj/effect/turf_decal/siding/brown{
 	color = "#50331a"
 	},
-/turf/open/floor/wood/parquet,
+/turf/open/floor/wood/herring,
 /area/vtm/interior/forest/bawn_lodge)
 "oz" = (
 /obj/effect/turf_decal/darkpack/grass/corner{
@@ -3500,7 +3498,7 @@
 	dir = 4;
 	color = "#50331a"
 	},
-/turf/open/floor/wood/parquet,
+/turf/open/floor/wood/herring,
 /area/vtm/interior/forest/bawn_lodge)
 "rL" = (
 /turf/open/floor/iron/stairs/black{
@@ -6467,7 +6465,7 @@
 	dir = 1;
 	color = "#50331a"
 	},
-/turf/open/floor/wood/parquet,
+/turf/open/floor/wood/herring,
 /area/vtm/interior/forest/bawn_lodge)
 "Ge" = (
 /obj/effect/turf_decal/darkpack/dirt/corner{
@@ -6985,12 +6983,6 @@
 	},
 /turf/open/misc/dirt,
 /area/vtm/outside/forest)
-"Iz" = (
-/obj/effect/turf_decal/darkpack/grass{
-	dir = 10
-	},
-/turf/closed/wall/vampwall/wood,
-/area/vtm/interior/forest/sept)
 "IA" = (
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 5
@@ -7297,7 +7289,7 @@
 	color = "#50331a"
 	},
 /obj/machinery/light/small/directional/east,
-/turf/open/floor/wood/parquet,
+/turf/open/floor/wood/herring,
 /area/vtm/interior/forest/bawn_lodge)
 "Kk" = (
 /turf/open/floor/plating/sidewalk,
@@ -8227,7 +8219,7 @@
 	dir = 4;
 	color = "#50331a"
 	},
-/turf/open/floor/wood/parquet,
+/turf/open/floor/wood/herring,
 /area/vtm/interior/forest/bawn_lodge)
 "Pn" = (
 /obj/effect/decal/pallet,
@@ -9281,7 +9273,7 @@
 	dir = 1;
 	color = "#50331a"
 	},
-/turf/open/floor/wood/parquet,
+/turf/open/floor/wood/herring,
 /area/vtm/interior/forest/bawn_lodge)
 "UP" = (
 /turf/open/misc/grass/random,
@@ -9484,7 +9476,7 @@
 	dir = 5;
 	color = "#50331a"
 	},
-/turf/open/floor/wood/parquet,
+/turf/open/floor/wood/herring,
 /area/vtm/interior/forest/bawn_lodge)
 "VV" = (
 /mob/living/basic/deer,
@@ -9790,7 +9782,6 @@
 /obj/structure/closet/secure_closet/freezer/fridge/all_access,
 /obj/item/storage/box/ingredients/american,
 /obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/sweets,
 /obj/item/storage/box/ingredients/wildcard,
 /obj/item/storage/box/ingredients/wildcard,
 /obj/item/storage/box/ingredients/wildcard,
@@ -33478,7 +33469,7 @@ LP
 LP
 Rc
 Rc
-Iz
+nA
 Jr
 ZN
 so
