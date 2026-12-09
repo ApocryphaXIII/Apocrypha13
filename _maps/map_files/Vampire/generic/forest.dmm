@@ -6677,9 +6677,12 @@
 /turf/open/misc/dirt,
 /area/vtm/outside/forest)
 "FD" = (
-/obj/item/bouquet/poppy{
-	pixel_y = 32
+/obj/structure/closet/crate/grave/fancy,
+/obj/structure/railing/wooden_fence{
+	dir = 8;
+	pixel_x = -2
 	},
+/obj/item/bouquet/poppy,
 /turf/open/misc/dirt,
 /area/vtm/outside/forest/sept)
 "FF" = (
@@ -33605,8 +33608,8 @@ EH
 EH
 lZ
 zz
-sz
 FD
+Rc
 ny
 LP
 LP
