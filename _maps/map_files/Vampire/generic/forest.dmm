@@ -253,7 +253,7 @@
 "bh" = (
 /obj/effect/turf_decal/darkpack/grass,
 /obj/structure/flora/bush/fullgrass/style_random,
-/turf/open/space/basic,
+/turf/open/misc/grass,
 /area/vtm/outside/forest)
 "bi" = (
 /obj/structure/spacevine{
@@ -3742,12 +3742,6 @@
 	},
 /turf/open/floor/wood/herring,
 /area/vtm/interior/forest/bawn_lodge)
-"rQ" = (
-/obj/structure/spacevine{
-	name = "vines"
-	},
-/turf/open/space/basic,
-/area/vtm/interior/forest/cave)
 "rR" = (
 /obj/effect/turf_decal/darkpack/rough/corner{
 	dir = 4
@@ -6446,7 +6440,7 @@
 	dir = 9
 	},
 /obj/structure/flora/rock/darkpack_big,
-/turf/open/space/basic,
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "Ew" = (
 /obj/effect/turf_decal/darkpack/dirt/corner{
@@ -9998,7 +9992,7 @@
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 6
 	},
-/turf/open/space/basic,
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "Wa" = (
 /obj/effect/turf_decal/darkpack/cave/corner{
@@ -55885,7 +55879,7 @@ BB
 GH
 EH
 EH
-rQ
+bi
 vv
 vv
 vv
