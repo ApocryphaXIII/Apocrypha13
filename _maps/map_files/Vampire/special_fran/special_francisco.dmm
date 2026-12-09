@@ -6900,12 +6900,6 @@
 /obj/effect/decal/carpet,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/police)
-"dYm" = (
-/obj/effect/turf_decal/siding/thinplating/dark{
-	dir = 5
-	},
-/turf/closed/wall/vampwall/painted,
-/area/vtm/interior/clinic)
 "dYF" = (
 /obj/structure/table/wood/fancy/royalblack,
 /turf/open/floor/wood/smooth,
@@ -44387,7 +44381,7 @@ hUM
 hUM
 hUM
 hUM
-dYm
+nlL
 mZw
 uCc
 iqm
