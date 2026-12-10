@@ -83,10 +83,7 @@
 /turf/open/floor/carpet/darkpack/blackgold,
 /area/vtm/interior/millennium_tower/f4)
 "abK" = (
-/obj/structure/bed/dogbed{
-	desc = "The Don's luxurious bed. He's finally home.";
-	name = "cat bed"
-	},
+/obj/structure/bed/dogbed,
 /mob/living/basic/pet/cat/darkpack{
 	icon_state = "cat4";
 	name = "Captain"
@@ -2006,10 +2003,7 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/outside/park)
 "biP" = (
-/obj/structure/bed/dogbed{
-	desc = "The Don's luxurious bed. He's finally home.";
-	name = "cat bed"
-	},
+/obj/structure/bed/dogbed,
 /mob/living/basic/pet/cat/darkpack{
 	name = "Mr Chef"
 	},
@@ -3916,10 +3910,7 @@
 /turf/open/water/vamp_sewer,
 /area/vtm/interior/sewer)
 "cjW" = (
-/obj/structure/bed/dogbed{
-	desc = "The Don's luxurious bed. He's finally home.";
-	name = "cat bed"
-	},
+/obj/structure/bed/dogbed,
 /mob/living/basic/pet/cat/darkpack{
 	name = "Zloopus"
 	},
@@ -10412,8 +10403,7 @@
 "fVk" = (
 /mob/living/basic/pet/cat/darkpack/don,
 /obj/structure/bed/dogbed{
-	desc = "The Don's luxurious bed. He's finally home.";
-	name = "cat bed"
+	desc = "The Don's luxurious bed. He's finally home."
 	},
 /turf/open/floor/plating/granite/black,
 /area/vtm/interior/commerce_tower/last_bank)
@@ -18324,10 +18314,7 @@
 /turf/open/floor/wood/herring,
 /area/vtm/interior/voivodate)
 "klI" = (
-/obj/structure/bed/dogbed{
-	desc = "The Don's luxurious bed. He's finally home.";
-	name = "cat bed"
-	},
+/obj/structure/bed/dogbed,
 /turf/open/openspace,
 /area/vtm/outside/chinatown/rooftops)
 "klR" = (
@@ -25169,10 +25156,7 @@
 /area/vtm/interior/clinic)
 "obF" = (
 /obj/effect/decal/cleanable/trash,
-/obj/structure/bed/dogbed{
-	desc = "The Don's luxurious bed. He's finally home.";
-	name = "cat bed"
-	},
+/obj/structure/bed/dogbed,
 /obj/effect/turf_decal/siding/white{
 	dir = 9;
 	color = "#636363"
@@ -28756,10 +28740,7 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/gang)
 "pXY" = (
-/obj/structure/bed/dogbed{
-	desc = "The Don's luxurious bed. He's finally home.";
-	name = "cat bed"
-	},
+/obj/structure/bed/dogbed,
 /mob/living/basic/pet/cat/darkpack{
 	icon_state = "cat4";
 	name = "Vlorpitz"
@@ -32214,10 +32195,7 @@
 /turf/open/floor/city/circled/large,
 /area/vtm/interior/police/fed)
 "rIT" = (
-/obj/structure/bed/dogbed{
-	desc = "The Don's luxurious bed. He's finally home.";
-	name = "cat bed"
-	},
+/obj/structure/bed/dogbed,
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/interior/endron_facility/restricted)
 "rIU" = (
@@ -33257,10 +33235,7 @@
 /area/vtm/interior/church/staff)
 "snE" = (
 /obj/item/toy/beach_ball,
-/obj/structure/bed/dogbed{
-	desc = "The Don's luxurious bed. He's finally home.";
-	name = "cat bed"
-	},
+/obj/structure/bed/dogbed,
 /mob/living/basic/pet/dog/corgi/puppy{
 	real_name = "wasabi"
 	},
@@ -37782,10 +37757,7 @@
 /turf/open/floor/city/plating,
 /area/vtm/interior/voivodate)
 "uEA" = (
-/obj/structure/bed/dogbed{
-	desc = "The Don's luxurious bed. He's finally home.";
-	name = "cat bed"
-	},
+/obj/structure/bed/dogbed,
 /turf/open/floor/city/plating_stone,
 /area/vtm/interior/apartment)
 "uEQ" = (
@@ -42858,10 +42830,7 @@
 /turf/open/floor/city/plating,
 /area/vtm/interior/endron_facility/restricted)
 "xFk" = (
-/obj/structure/bed/dogbed{
-	desc = "The Don's luxurious bed. He's finally home.";
-	name = "cat bed"
-	},
+/obj/structure/bed/dogbed,
 /turf/open/floor/wood/smooth,
 /area/vtm/interior/vet)
 "xFK" = (
