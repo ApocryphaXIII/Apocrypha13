@@ -17461,11 +17461,6 @@
 	},
 /turf/open/floor/iron/grimy,
 /area/vtm/interior/millennium_tower/f4)
-"jOl" = (
-/obj/effect/decal/cleanable/trash,
-/obj/effect/spawner/random/stray_animal,
-/turf/open/floor/carpet/darkpack/blackgold,
-/area/vtm/interior/gang)
 "jOL" = (
 /obj/structure/table/wood/fancy/royalblack,
 /obj/effect/turf_decal/bordur{
@@ -60083,7 +60078,7 @@ cHI
 dST
 fxA
 vmd
-jOl
+rrs
 dST
 qwe
 hFq
