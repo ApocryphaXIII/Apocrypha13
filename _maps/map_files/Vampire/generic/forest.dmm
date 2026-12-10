@@ -2841,10 +2841,6 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
-"nO" = (
-/obj/effect/realistic_fog/bawn/gaia,
-/turf/open/floor/plating/rough/cave,
-/area/vtm/interior/forest/cave)
 "nQ" = (
 /obj/structure/flora/bush/flowers_yw/style_random,
 /obj/structure/flora/bush/flowers_br/style_random,
@@ -4026,6 +4022,10 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest/bawn_lodge)
+"tl" = (
+/obj/effect/realistic_fog/bawn/gaia,
+/turf/open/floor/plating/rough/cave,
+/area/vtm/interior/forest/cave)
 "tr" = (
 /obj/machinery/light/small/directional/west,
 /turf/open/floor/wood/smooth/old,
@@ -9151,6 +9151,10 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/sept)
+"RI" = (
+/obj/effect/landmark/bawn_entrance/gaia,
+/turf/open/floor/plating/rough,
+/area/vtm/interior/forest/cave)
 "RK" = (
 /obj/effect/turf_decal/bordur{
 	dir = 4
@@ -36653,7 +36657,7 @@ yh
 Nr
 dS
 Py
-ye
+RI
 uG
 On
 Nr
@@ -39994,7 +39998,7 @@ FK
 FK
 ZF
 Bx
-nO
+tl
 aU
 EH
 EH
@@ -40193,8 +40197,8 @@ ZF
 FK
 Wa
 yh
-nO
-nO
+tl
+tl
 hh
 hl
 uT
@@ -40394,7 +40398,7 @@ Wa
 tF
 vw
 aU
-nO
+tl
 jF
 Lz
 Fz
