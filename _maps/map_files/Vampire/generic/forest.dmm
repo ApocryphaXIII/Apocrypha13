@@ -292,7 +292,7 @@
 	light_on = 1;
 	start_on = 14
 	},
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/forest/cave)
 "by" = (
@@ -1526,7 +1526,7 @@
 /area/vtm/interior/forest/bawn_shelter)
 "hh" = (
 /obj/structure/glowshroom,
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "hj" = (
@@ -2560,7 +2560,7 @@
 /obj/effect/turf_decal/darkpack/cave{
 	dir = 8
 	},
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/water/river,
 /area/vtm/interior/forest/cave)
 "mD" = (
@@ -2841,6 +2841,10 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
+"nO" = (
+/obj/effect/realistic_fog/bawn/gaia,
+/turf/open/floor/plating/rough/cave,
+/area/vtm/interior/forest/cave)
 "nQ" = (
 /obj/structure/flora/bush/flowers_yw/style_random,
 /obj/structure/flora/bush/flowers_br/style_random,
@@ -2880,7 +2884,7 @@
 /area/vtm/interior/forest/cave)
 "nZ" = (
 /obj/structure/glowshroom/single,
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/forest/cave)
 "ob" = (
@@ -3533,7 +3537,7 @@
 /obj/effect/turf_decal/darkpack/rough{
 	dir = 1
 	},
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/water/river,
 /area/vtm/interior/forest/cave)
 "qY" = (
@@ -4308,7 +4312,7 @@
 /area/vtm/interior/forest/sept)
 "ux" = (
 /obj/effect/turf_decal/darkpack/cave/corner,
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/water/river,
 /area/vtm/interior/forest/cave)
 "uy" = (
@@ -4402,7 +4406,7 @@
 /area/vtm/interior/forest/cave)
 "uT" = (
 /obj/structure/flora/rock/darkpack,
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "uX" = (
@@ -4515,7 +4519,7 @@
 /obj/effect/turf_decal/darkpack/cave{
 	dir = 10
 	},
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/water/river,
 /area/vtm/interior/forest/cave)
 "vy" = (
@@ -5345,7 +5349,7 @@
 /area/vtm/interior/forest)
 "zp" = (
 /obj/structure/flora/rock/darkpack_big,
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/forest/cave)
 "zq" = (
@@ -6166,7 +6170,7 @@
 "CZ" = (
 /obj/effect/turf_decal/darkpack/cave,
 /obj/effect/turf_decal/darkpack/rough/corner,
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/water/river,
 /area/vtm/interior/forest/cave)
 "Da" = (
@@ -7870,7 +7874,7 @@
 	dir = 4
 	},
 /obj/effect/turf_decal/darkpack/cave/corner,
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/water/river,
 /area/vtm/interior/forest/cave)
 "LA" = (
@@ -8323,7 +8327,7 @@
 /obj/effect/turf_decal/darkpack/rough/corner{
 	dir = 1
 	},
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/water/river,
 /area/vtm/interior/forest/cave)
 "NE" = (
@@ -9127,7 +9131,7 @@
 	dir = 4
 	},
 /obj/effect/turf_decal/darkpack/rough/corner,
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/water/river,
 /area/vtm/interior/forest/cave)
 "RC" = (
@@ -9298,7 +9302,7 @@
 /obj/effect/turf_decal/darkpack/rough{
 	dir = 5
 	},
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/water/river,
 /area/vtm/interior/forest/cave)
 "Sx" = (
@@ -9537,7 +9541,7 @@
 /obj/effect/turf_decal/darkpack/rough{
 	dir = 4
 	},
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/water/river,
 /area/vtm/interior/forest/cave)
 "TG" = (
@@ -10001,7 +10005,7 @@
 /obj/effect/turf_decal/darkpack/cave/corner{
 	dir = 8
 	},
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/water/river,
 /area/vtm/interior/forest/cave)
 "Wc" = (
@@ -10454,7 +10458,7 @@
 /turf/closed/wall/vampwall/rock,
 /area/vtm/interior/forest/cave)
 "Ys" = (
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/forest/cave)
 "Yu" = (
@@ -10742,7 +10746,7 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/outside/forest)
 "ZF" = (
-/obj/effect/realistic_fog/dense,
+/obj/effect/realistic_fog/bawn/gaia,
 /turf/open/water/river,
 /area/vtm/interior/forest/cave)
 "ZG" = (
@@ -39990,7 +39994,7 @@ FK
 FK
 ZF
 Bx
-Wf
+nO
 aU
 EH
 EH
@@ -40189,8 +40193,8 @@ ZF
 FK
 Wa
 yh
-Wf
-Nr
+nO
+nO
 hh
 hl
 uT
@@ -40390,7 +40394,7 @@ Wa
 tF
 vw
 aU
-Wf
+nO
 jF
 Lz
 Fz
@@ -40586,7 +40590,7 @@ FK
 ZF
 FK
 ZF
-Hm
+Wa
 mB
 tF
 ux
@@ -40982,7 +40986,7 @@ CO
 TD
 Sb
 ZF
-FK
+ZF
 ZF
 FK
 ZF
