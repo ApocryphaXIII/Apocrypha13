@@ -295,8 +295,8 @@
 /turf/open/floor/city/plating_stone,
 /area/vtm/interior/apartment/fishermanswharf)
 "bP" = (
-/obj/effect/landmark/npcwall,
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
+/obj/effect/landmark/ai_avoid_turf,
 /obj/effect/turf_decal/siding/wood{
 	dir = 4
 	},
@@ -1101,7 +1101,7 @@
 /obj/structure/chair/plastic{
 	dir = 8
 	},
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
 "he" = (
@@ -1681,7 +1681,7 @@
 /turf/open/floor/plating/sidewalk/old,
 /area/vtm/outside/fishermanswharf)
 "ld" = (
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /obj/effect/turf_decal/bordur{
 	dir = 6
 	},
@@ -1895,7 +1895,7 @@
 /turf/closed/indestructible/the_matrix,
 /area/vtm/outside/fishermanswharf)
 "mE" = (
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /obj/fake_platform/stone,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
@@ -2105,7 +2105,7 @@
 /area/vtm/interior/apartment/fishermanswharf)
 "ob" = (
 /obj/effect/decal/shadow,
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /turf/open/water/beach/vamp,
 /area/vtm/outside/northbeach)
 "oe" = (
@@ -2458,7 +2458,7 @@
 "qF" = (
 /obj/effect/turf_decal/siding/wood,
 /obj/structure/railing,
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
 "qG" = (
@@ -2549,7 +2549,7 @@
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
 "rD" = (
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /obj/effect/turf_decal/bordur{
 	dir = 5
 	},
@@ -2576,7 +2576,7 @@
 /turf/open/floor/wood/smooth,
 /area/vtm/interior/apartment/fishermanswharf)
 "rN" = (
-/mob/living/carbon/human/npc/walkby,
+/mob/living/carbon/human/npc/average,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/ghetto)
 "rO" = (
@@ -2754,7 +2754,7 @@
 /turf/open/misc/beach/vamp,
 /area/vtm/interior/caves/beach)
 "tj" = (
-/mob/living/carbon/human/npc/walkby,
+/mob/living/carbon/human/npc/average,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
 "tm" = (
@@ -3037,7 +3037,7 @@
 /turf/open/floor/plating/rough,
 /area/vtm/outside/northbeach)
 "vD" = (
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
 "vE" = (
@@ -3499,7 +3499,7 @@
 /turf/open/floor/carpet/darkpack/purplegold,
 /area/vtm/interior/apartment/fishermanswharf)
 "yE" = (
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
 "yH" = (
@@ -3947,7 +3947,7 @@
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
 "Cd" = (
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 8
 	},
@@ -4205,7 +4205,7 @@
 /area/vtm/interior/ghetto/fishermanswharf)
 "DE" = (
 /obj/machinery/light/floor/lamppost/sidewalk,
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /obj/effect/turf_decal/bordur{
 	dir = 5
 	},
@@ -4562,7 +4562,7 @@
 /obj/effect/decal/coastline{
 	dir = 4
 	},
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
 "Gq" = (
@@ -4754,7 +4754,7 @@
 /turf/closed/wall/vampwall/rich,
 /area/vtm)
 "HS" = (
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /turf/open/water/beach/vamp,
 /area/vtm/outside/northbeach)
 "HW" = (
@@ -5796,7 +5796,7 @@
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "Pc" = (
 /obj/effect/landmark/npcability,
-/mob/living/carbon/human/npc/walkby,
+/mob/living/carbon/human/npc/average,
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
 "Pj" = (
@@ -6018,7 +6018,7 @@
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/ghetto/fishermanswharf)
 "Qs" = (
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
 "Qw" = (
@@ -6081,7 +6081,7 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/shop)
 "QL" = (
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /obj/structure/railing{
 	dir = 8
 	},
@@ -6142,7 +6142,7 @@
 	dir = 6
 	},
 /obj/structure/railing,
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
 "QZ" = (
@@ -6155,7 +6155,7 @@
 /area/vtm/interior/apartment/fishermanswharf)
 "Rb" = (
 /obj/effect/decal/shadow,
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
 "Rg" = (
@@ -6372,7 +6372,7 @@
 /obj/effect/turf_decal/siding/wood{
 	dir = 4
 	},
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
 "Sy" = (
@@ -6550,7 +6550,7 @@
 /obj/effect/turf_decal/bordur/corner{
 	dir = 8
 	},
-/mob/living/carbon/human/npc/walkby,
+/mob/living/carbon/human/npc/average,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
 "TI" = (
@@ -6919,7 +6919,7 @@
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
 "Wd" = (
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /obj/effect/turf_decal/siding/wood{
 	dir = 4
 	},
@@ -6930,7 +6930,7 @@
 	dir = 4
 	},
 /obj/effect/decal/shadow,
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
 "Wg" = (
@@ -7433,7 +7433,7 @@
 /area/vtm/interior/apartment/fishermanswharf)
 "YB" = (
 /obj/effect/decal/support,
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
 "YC" = (

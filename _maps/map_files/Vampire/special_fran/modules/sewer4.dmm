@@ -145,7 +145,7 @@
 /turf/closed/wall/vampwall/rustbad,
 /area/vtm/interior/sewer)
 "tZ" = (
-/obj/effect/landmark/npcwall,
+/obj/effect/landmark/ai_avoid_turf,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/sewer)
 "ua" = (
