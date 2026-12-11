@@ -7063,7 +7063,6 @@
 "edG" = (
 /obj/machinery/door/poddoor/shutters{
 	damage_deflection = 60;
-	name = "parking shutter";
 	id = "camarilla garage"
 	},
 /obj/effect/landmark/npcwall,
@@ -26819,7 +26818,6 @@
 "oTu" = (
 /obj/machinery/door/poddoor/shutters{
 	damage_deflection = 60;
-	name = "parking shutter";
 	id = "camarilla garage"
 	},
 /obj/effect/landmark/npcwall,
@@ -38296,7 +38294,6 @@
 "uVL" = (
 /obj/machinery/door/poddoor/shutters{
 	damage_deflection = 60;
-	name = "parking shutter";
 	id = "camarilla garage"
 	},
 /obj/effect/landmark/npcwall,
