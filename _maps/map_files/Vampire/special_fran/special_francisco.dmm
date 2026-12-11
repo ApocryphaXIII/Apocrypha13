@@ -10823,10 +10823,14 @@
 /turf/open/floor/city/toilet/large,
 /area/vtm/interior/mallunderground)
 "ggT" = (
+/obj/effect/decal/pallet{
+	pixel_y = 8
+	},
+/obj/structure/lattice,
 /obj/structure/railing{
 	dir = 4
 	},
-/turf/open/floor/wood/old,
+/turf/open/floor/wood/rough,
 /area/vtm/outside/unionsquare/rooftops)
 "gha" = (
 /turf/open/floor/iron/stairs/medium{
@@ -12316,10 +12320,15 @@
 /turf/open/misc/grass/nosmooth,
 /area/vtm/outside/financialdistrict)
 "gWj" = (
+/obj/effect/decal/pallet{
+	pixel_x = 3;
+	pixel_y = -1
+	},
+/obj/structure/lattice,
 /obj/structure/railing{
 	dir = 8
 	},
-/turf/open/floor/wood/old,
+/turf/open/floor/wood/rough,
 /area/vtm/outside/unionsquare/rooftops)
 "gWx" = (
 /obj/effect/turf_decal/siding/wood{
@@ -18308,9 +18317,16 @@
 /turf/open/floor/wood/herring,
 /area/vtm/interior/voivodate)
 "klI" = (
-/obj/structure/bed/dogbed,
-/turf/open/openspace,
-/area/vtm/outside/chinatown/rooftops)
+/obj/effect/decal/pallet{
+	pixel_x = -1;
+	pixel_y = 6
+	},
+/obj/structure/lattice,
+/obj/structure/railing{
+	dir = 4
+	},
+/turf/open/floor/wood/rough,
+/area/vtm/outside/unionsquare/rooftops)
 "klR" = (
 /obj/structure/table/wood,
 /obj/item/folder/red{
@@ -32832,11 +32848,16 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto)
 "scU" = (
-/obj/effect/turf_decal/bordur{
-	dir = 1
+/obj/effect/decal/pallet{
+	pixel_x = 3;
+	pixel_y = 1
 	},
-/turf/closed/wall/vampwall/painted,
-/area/vtm/interior/commerce_tower/last_bank)
+/obj/structure/lattice,
+/obj/structure/railing{
+	dir = 8
+	},
+/turf/open/floor/wood/rough,
+/area/vtm/outside/unionsquare/rooftops)
 "scX" = (
 /obj/structure/reagent_dispensers/cleaningfluid,
 /turf/open/floor/city/toilet/large,
@@ -34015,6 +34036,7 @@
 	id = "bianchi";
 	pixel_y = -3
 	},
+/obj/structure/curtain/bounty,
 /turf/open/floor/plating/granite/black,
 /area/vtm/interior/commerce_tower/last_bank)
 "sFR" = (
@@ -67700,7 +67722,7 @@ lUl
 lUl
 lUl
 gWj
-gWj
+scU
 gCo
 xus
 mXc
@@ -67806,7 +67828,7 @@ jse
 eTp
 jse
 xWH
-ggT
+klI
 ggT
 gCo
 mXc
@@ -70671,7 +70693,7 @@ iHe
 iHe
 iHe
 puM
-scU
+ozf
 ozf
 ozf
 ozf
@@ -71409,7 +71431,7 @@ iHe
 iHe
 iHe
 iHe
-klI
+iHe
 wJa
 dST
 jdd
