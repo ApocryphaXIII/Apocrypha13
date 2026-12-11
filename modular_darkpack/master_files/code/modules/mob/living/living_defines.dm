@@ -28,6 +28,8 @@
 	var/masquerade_score = 5
 
 	var/killed_count = 0
+
+	/// Cops will beat the shit out of you.
 	var/warrant = FALSE
 	var/ignores_warrant = FALSE
 
@@ -35,13 +37,8 @@
 	/// Multiplier for how efficently bloodpool is spent for BLOODPOWER SPECIFICLY
 	var/blood_efficiency = 1
 	var/thaum_damage_plus = 0
-	// DARKPACK TODO - FRENZY - (This never did FUCK anything.)
-	var/frenzy_chance_boost = 10
 
 	var/resistant_to_disciplines = FALSE
-
-	// dogshit.
-	var/dancing = FALSE
 
 	//beastmaster
 	var/list/beastmaster_minions = list()

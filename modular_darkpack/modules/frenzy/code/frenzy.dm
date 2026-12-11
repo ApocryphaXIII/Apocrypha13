@@ -30,6 +30,8 @@
 	addtimer(CALLBACK(src, PROC_REF(exit_frenzy_mode)), 1 SCENES)
 
 /mob/living/proc/exit_frenzy_mode()
+	if(HAS_TRAIT(src, TRAIT_PERMANENT_FRENZY))
+		return
 	if(!HAS_TRAIT(src, TRAIT_IN_FRENZY))
 		return
 	log_message("exited frenzy.", LOG_ATTACK, color="red")
@@ -46,6 +48,11 @@
 	roll_output_type = ROLL_FLAG_ROLLER|ROLL_FLAG_TARGET
 	numerical = TRUE
 
+/datum/storyteller_roll/frenzy/using_difficulty(mob/living/roller, atom/target)
+	. = ..()
+	if(HAS_TRAIT(roller, TRAIT_FRENZY_RESISTANT))
+		. -= 1
+
 /datum/storyteller_roll/frenzy/rotschreck
 	bumper_text = "rotschrek"
 	applicable_stats = list(STAT_COURAGE)
@@ -58,6 +65,8 @@
 	// V20 p.51
 	if(HAS_TRAIT(roller, TRAIT_DIFFICULT_FRENZY))
 		. += 2
+	if(get_shifter_splat(roller))	//Abominations have difficulty resisting frenzy
+		. += 1
 	if(HAS_TRAIT(roller, TRAIT_UNCONTROLLABLE))
 		. = 10
 

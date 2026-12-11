@@ -482,10 +482,10 @@ Used by the AI doomsday and the self-destruct nuke.
 
 	// DARKPACK EDIT CHANGE START - UMBRA
 	if(current_map.minetype == MINETYPE_LAVALAND)
-		LoadGroup(FailedZs, "Umbra", current_map.umbra_map_path, current_map.umbra_map_file, default_traits = ZTRAITS_UMBRA)
+		LoadGroup(FailedZs, "Umbra", current_map.umbra_map_path || "map_files/Vampire/westfield_mall", current_map.umbra_map_file || "westfield_umbra.dmm", default_traits = ZTRAITS_UMBRA)
 	// APOC EDIT ADD START - (Special Fran)
 	else if(current_map.minetype == MINETYPE_UMBRA_AND_EXTRA)
-		LoadGroup(FailedZs, "Umbra", current_map.umbra_map_path, current_map.umbra_map_file, default_traits = ZTRAITS_UMBRA)
+		LoadGroup(FailedZs, "Umbra", current_map.umbra_map_path || "map_files/Vampire/westfield_mall", current_map.umbra_map_file || "westfield_umbra.dmm", default_traits = ZTRAITS_UMBRA)
 		LoadGroup(FailedZs, "Forest", "map_files/Vampire/generic", "forest.dmm", default_traits = ZTRAITS_STATION)
 		LoadGroup(FailedZs, "Neighborhood", "map_files/Vampire/special_fran", "residential.dmm", default_traits = ZTRAITS_STATION)
 		LoadGroup(FailedZs, "Facility", "map_files/Vampire/special_fran", "endron_ruin.dmm", default_traits = ZTRAITS_STATION)
