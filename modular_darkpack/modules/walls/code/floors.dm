@@ -149,8 +149,8 @@
 	icon_state = "cave1"
 
 /turf/open/floor/plating/rough/cave/Initialize(mapload)
-	. = ..()
 	icon_state = "cave[rand(1, 7)]"
+	. = ..()
 
 /turf/open/floor/plating/stone
 	name = "rough floor"
