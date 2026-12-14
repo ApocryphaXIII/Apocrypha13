@@ -370,6 +370,10 @@
 /obj/item/clothing/head/vampire/cowboy,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/forest/sept)
+"bT" = (
+/obj/machinery/light/small/directional/west,
+/turf/open/floor/plating/sidewalk,
+/area/vtm/interior/forest/bawn_lodge)
 "bX" = (
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 8
@@ -383,7 +387,7 @@
 /obj/effect/turf_decal/siding/beige{
 	dir = 6
 	},
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "ca" = (
 /turf/closed/wall/vampwall/wood,
@@ -1801,7 +1805,7 @@
 	dir = 1
 	},
 /obj/effect/mapping_helpers/door/lock,
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "ie" = (
 /obj/structure/chair/sofa/booth_seat/left{
@@ -2261,7 +2265,7 @@
 "kk" = (
 /obj/effect/decal/cleanable/trash,
 /obj/effect/turf_decal/siding/beige,
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "km" = (
 /obj/effect/turf_decal/siding/wood/end{
@@ -2874,7 +2878,7 @@
 /area/vtm/outside/forest/sept)
 "np" = (
 /obj/structure/stairs/north,
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "nq" = (
 /obj/structure/railing{
@@ -3042,6 +3046,9 @@
 /obj/effect/realistic_fog/dense,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/forest/cave)
+"oa" = (
+/turf/open/floor/plating/sidewalk,
+/area/vtm/outside/forest/bawn_lodge)
 "ob" = (
 /obj/structure/flora/bush/flowers_yw/style_random,
 /obj/structure/flora/bush/flowers_yw/style_random,
@@ -3238,7 +3245,7 @@
 	dir = 8
 	},
 /obj/machinery/light/small/directional/east,
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "oT" = (
 /obj/effect/turf_decal/darkpack/grass{
@@ -3544,7 +3551,7 @@
 /area/vtm/interior/forest/hotsprings)
 "qg" = (
 /obj/effect/turf_decal/siding/beige,
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "qh" = (
 /obj/effect/turf_decal/darkpack/rough,
@@ -7340,7 +7347,7 @@
 /obj/structure/fireplace{
 	dir = 4
 	},
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "Gv" = (
 /obj/effect/turf_decal/darkpack/grass/corner{
@@ -7412,7 +7419,7 @@
 	dir = 8;
 	pixel_x = 27
 	},
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "GK" = (
 /obj/effect/turf_decal/darkpack/rough{
@@ -8974,6 +8981,9 @@
 	},
 /turf/open/water/beach/vamp/deep,
 /area/vtm/outside/forest)
+"Ob" = (
+/turf/open/floor/plating/sidewalk,
+/area/vtm/interior/forest/bawn_lodge)
 "Od" = (
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 9
@@ -9499,7 +9509,7 @@
 /obj/effect/turf_decal/siding/beige{
 	dir = 4
 	},
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "Qy" = (
 /obj/effect/decal/coastline{
@@ -9643,7 +9653,7 @@
 /area/vtm/outside/forest/sept)
 "Rm" = (
 /obj/structure/hedge,
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "Rn" = (
 /obj/machinery/light/small/directional/south,
@@ -9977,6 +9987,12 @@
 /obj/effect/spawner/random/trash/cigbutt,
 /turf/open/misc/grass/random/grass,
 /area/vtm/outside/forest)
+"SM" = (
+/obj/structure/railing{
+	dir = 1
+	},
+/turf/open/floor/plating/sidewalk,
+/area/vtm/interior/forest/bawn_lodge)
 "SN" = (
 /obj/machinery/light/warm/directional/north,
 /turf/open/floor/plating/sidewalk/rich,
@@ -10615,7 +10631,7 @@
 /obj/effect/turf_decal/siding/beige{
 	dir = 5
 	},
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "VF" = (
 /obj/effect/turf_decal/darkpack/grass/corner{
@@ -11015,6 +11031,12 @@
 	},
 /turf/open/misc/dirt,
 /area/vtm/interior/forest/cave)
+"XC" = (
+/obj/structure/railing{
+	dir = 8
+	},
+/turf/open/floor/plating/sidewalk,
+/area/vtm/interior/forest/bawn_lodge)
 "XD" = (
 /obj/machinery/light/warm/directional/south,
 /turf/open/floor/wood/herring,
@@ -11197,7 +11219,7 @@
 /obj/effect/turf_decal/siding/dark,
 /obj/machinery/shower/directional/south,
 /obj/structure/fluff/grate/drain,
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_shelter)
 "YB" = (
 /obj/effect/decal/pallet,
@@ -11257,7 +11279,7 @@
 /obj/structure/railing/corner/end{
 	dir = 8
 	},
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "YP" = (
 /obj/structure/chair/wood/darkpack{
@@ -11363,7 +11385,7 @@
 /obj/effect/turf_decal/siding/beige{
 	dir = 1
 	},
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "Zj" = (
 /obj/effect/spawner/random/trash/grime,
@@ -12243,9 +12265,9 @@ NH
 OJ
 ms
 np
-lr
-tr
-lr
+Ob
+bT
+Ob
 Jk
 EH
 EH
@@ -12441,9 +12463,9 @@ sV
 OJ
 ms
 np
-lr
-lr
-lr
+Ob
+Ob
+Ob
 Jk
 EH
 EH
@@ -32639,7 +32661,7 @@ DM
 kk
 ON
 ON
-nH
+SM
 DM
 QA
 QA
@@ -32827,7 +32849,7 @@ lS
 QK
 UL
 Zi
-lr
+Ob
 qg
 oy
 QK
@@ -32837,7 +32859,7 @@ DM
 GI
 ON
 ON
-nH
+SM
 DM
 vr
 vr
@@ -33032,13 +33054,13 @@ QK
 Ok
 lr
 Xi
-lr
-HO
+Ob
+XC
 oS
 YO
 ic
-XW
-XW
+oa
+oa
 Fa
 Sy
 Sy
