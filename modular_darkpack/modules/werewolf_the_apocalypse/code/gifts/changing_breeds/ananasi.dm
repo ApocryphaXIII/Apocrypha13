@@ -379,6 +379,7 @@
 	icon_state = "default"
 
 /datum/status_effect/blood_of_pain
+	id = "blood_of_pain"
 	duration = 3 MINUTES
 	tick_interval = 5 SECONDS
 	status_type = STATUS_EFFECT_UNIQUE
