@@ -1149,9 +1149,6 @@
 /turf/open/misc/dirt,
 /area/vtm/outside/forest/bawn_lodge)
 "ff" = (
-/obj/structure/stairs/stone{
-	dir = 8
-	},
 /obj/structure/stairs/wood{
 	dir = 8
 	},
@@ -1593,9 +1590,6 @@
 /obj/structure/railing/wooden_fence{
 	dir = 1;
 	pixel_y = 7
-	},
-/obj/structure/stairs/stone{
-	dir = 8
 	},
 /obj/structure/stairs/wood{
 	dir = 8
@@ -4707,9 +4701,6 @@
 /obj/effect/turf_decal/darkpack/sand{
 	dir = 1
 	},
-/obj/structure/stairs/stone{
-	dir = 4
-	},
 /obj/structure/stairs/wood{
 	dir = 4
 	},
@@ -6268,9 +6259,6 @@
 /turf/open/misc/grass/random/grass,
 /area/vtm/outside/forest)
 "BP" = (
-/obj/structure/stairs/stone{
-	dir = 4
-	},
 /obj/structure/stairs/wood{
 	dir = 4
 	},
@@ -8060,9 +8048,6 @@
 /obj/effect/turf_decal/darkpack/dirt/corner,
 /obj/structure/railing/wooden_fence,
 /obj/effect/turf_decal/darkpack/sand,
-/obj/structure/stairs/stone{
-	dir = 4
-	},
 /obj/structure/stairs/wood{
 	dir = 4
 	},
@@ -10332,9 +10317,6 @@
 "Um" = (
 /obj/structure/railing/wooden_fence,
 /obj/effect/turf_decal/darkpack/sand,
-/obj/structure/stairs/stone{
-	dir = 8
-	},
 /obj/structure/stairs/wood{
 	dir = 8
 	},
