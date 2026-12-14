@@ -8152,6 +8152,7 @@
 #include "modular_darkpack\modules\ritual_necromancy\code\necromancy_rune_drawing_action.dm"
 #include "modular_darkpack\modules\ritual_necromancy\code\necromancy_tome.dm"
 #include "modular_darkpack\modules\ritual_necromancy\code\rituals\__necrorune.dm"
+#include "modular_darkpack\modules\ritual_necromancy\code\rituals\artifact_identification.dm"
 #include "modular_darkpack\modules\ritual_necromancy\code\rituals\callthehungrydead.dm"
 #include "modular_darkpack\modules\ritual_necromancy\code\rituals\death.dm"
 #include "modular_darkpack\modules\ritual_necromancy\code\rituals\fireprotection.dm"
