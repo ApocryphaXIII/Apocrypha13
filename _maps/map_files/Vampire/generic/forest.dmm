@@ -2017,7 +2017,7 @@
 /obj/item/assembly/mousetrap,
 /obj/item/assembly/mousetrap,
 /obj/item/assembly/mousetrap,
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "jd" = (
 /obj/effect/turf_decal/darkpack/grass,
@@ -3446,7 +3446,7 @@
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 6
 	},
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "pI" = (
 /obj/effect/decal/coastline{
@@ -5771,7 +5771,7 @@
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 4
 	},
-/turf/open/floor/wood/smooth/old,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
 "zz" = (
 /obj/effect/turf_decal/darkpack/cave{
