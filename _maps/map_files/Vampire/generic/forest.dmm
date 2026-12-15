@@ -1616,9 +1616,11 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/forest/cabin)
 "gV" = (
-/obj/structure/table{
-	is_flipped = 1;
-	dir = 4
+/obj/structure/roadblock/alt{
+	dir = 4;
+	pixel_x = 14;
+	pixel_y = 0;
+	density = 0
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/gunrange)
@@ -9388,9 +9390,11 @@
 /area/vtm/outside/forest)
 "Pw" = (
 /obj/effect/decal/cleanable/ash/large,
-/obj/structure/table{
-	is_flipped = 1;
-	dir = 4
+/obj/structure/roadblock/alt{
+	dir = 4;
+	pixel_x = 14;
+	pixel_y = 0;
+	density = 0
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/gunrange)
