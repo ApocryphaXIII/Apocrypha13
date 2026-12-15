@@ -388,16 +388,7 @@
 /obj/structure/safe,
 /obj/machinery/light/broken/directional/north,
 /obj/effect/decal/cleanable/dirt/dust,
-/obj/item/coin/iron/obolus,
-/obj/item/coin/iron/obolus,
-/obj/item/coin/iron/obolus,
-/obj/item/coin/iron/obolus,
-/obj/item/coin/iron/obolus,
-/obj/item/coin/iron/obolus,
-/obj/item/coin/iron/obolus,
-/obj/item/coin/iron/obolus,
-/obj/item/coin/iron/obolus,
-/obj/item/coin/iron/obolus,
+/obj/effect/spawner/random/occult/artifact/klaive,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/penumbra/shadowlands/sheltered)
 "bn" = (
@@ -18261,7 +18252,7 @@ VU
 jw
 Fd
 rH
-Eq
+Fd
 sR
 Jj
 uy
