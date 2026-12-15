@@ -616,6 +616,10 @@
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 8
 	},
+/obj/structure/spacevine{
+	opacity = 1;
+	name = "thick vines"
+	},
 /turf/closed/wall/vampwall/wood,
 /area/vtm/outside/forest)
 "cK" = (
@@ -1988,6 +1992,10 @@
 	},
 /area/vtm/outside/forest)
 "iz" = (
+/obj/structure/spacevine{
+	opacity = 1;
+	name = "thick vines"
+	},
 /turf/closed/wall/vampwall/wood,
 /area/vtm/outside/forest)
 "iA" = (
@@ -7799,6 +7807,13 @@
 /obj/machinery/light/small/directional/south,
 /turf/open/openspace,
 /area/vtm/interior/forest/bawn_lodge)
+"Im" = (
+/obj/structure/spacevine{
+	opacity = 1;
+	name = "thick vines"
+	},
+/turf/open/water/river,
+/area/vtm/interior/forest/cave)
 "In" = (
 /obj/effect/turf_decal/darkpack/grass/corner,
 /turf/open/misc/dirt,
@@ -9743,6 +9758,10 @@
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 4
 	},
+/obj/structure/spacevine{
+	opacity = 1;
+	name = "thick vines"
+	},
 /turf/closed/wall/vampwall/wood,
 /area/vtm/outside/forest)
 "Rg" = (
@@ -10021,6 +10040,10 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/forest)
 "Sm" = (
+/obj/structure/spacevine{
+	opacity = 1;
+	name = "thick vines"
+	},
 /turf/open/water/river/deep,
 /area/vtm/interior/forest/cave)
 "Sn" = (
@@ -40571,9 +40594,9 @@ je
 OO
 Uz
 Rf
-FK
+Im
 Sm
-FK
+Im
 iz
 Ar
 OX
@@ -41363,9 +41386,9 @@ xG
 je
 LC
 cI
-FK
+Im
 Sm
-FK
+Im
 iz
 Sn
 RR
