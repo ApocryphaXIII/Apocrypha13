@@ -7518,6 +7518,13 @@
 /obj/structure/flora/grass/jungle,
 /turf/open/misc/grass/random/grass,
 /area/vtm/interior/forest/cave)
+"Hf" = (
+/obj/structure/curtain/bounty{
+	pixel_y = 8
+	},
+/obj/structure/platform/lowwall/wood/window/reinforced,
+/turf/open/floor/plating/sidewalk,
+/area/vtm/interior/forest/bawn_lodge)
 "Hi" = (
 /obj/structure/table,
 /obj/item/food/burger/plain{
@@ -34243,9 +34250,9 @@ lr
 lr
 DM
 DM
-MC
-MC
-MC
+Hf
+Hf
+Hf
 DM
 eZ
 bt
