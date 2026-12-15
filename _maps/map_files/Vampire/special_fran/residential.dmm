@@ -277,15 +277,6 @@
 	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
-"bS" = (
-/obj/effect/turf_decal/bordur/corner{
-	dir = 4
-	},
-/obj/structure/railing{
-	dir = 6
-	},
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "bT" = (
 /obj/machinery/light/small/directional/north,
 /turf/open/floor/plating/sidewalk,
@@ -1107,15 +1098,6 @@
 /obj/item/pen/fourcolor,
 /turf/open/floor/carpet/darkpack/blackgold,
 /area/vtm/interior/apartment/fishermanswharf)
-"gz" = (
-/obj/effect/turf_decal/bordur/corner{
-	dir = 8
-	},
-/obj/structure/railing{
-	dir = 8
-	},
-/turf/open/floor/plating/sidewalk,
-/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "gB" = (
 /obj/structure/chair/wood/darkpack{
 	dir = 1
@@ -1219,11 +1201,6 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm)
-"hr" = (
-/obj/effect/turf_decal/bordur/corner,
-/obj/structure/railing,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "hs" = (
 /obj/effect/turf_decal/bordur{
 	dir = 4
@@ -1237,11 +1214,6 @@
 /obj/effect/turf_decal/bordur/corner,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/suburbs/rooftops)
-"hx" = (
-/obj/effect/turf_decal/bordur,
-/obj/structure/railing,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "hz" = (
 /obj/effect/turf_decal/siding/wood{
 	dir = 1
@@ -2257,15 +2229,6 @@
 "nK" = (
 /turf/closed/wall/vampwall/rock,
 /area/vtm/interior/caves/beach)
-"nP" = (
-/obj/effect/turf_decal/bordur{
-	dir = 4
-	},
-/obj/structure/railing{
-	dir = 4
-	},
-/turf/open/floor/plating/sidewalk,
-/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "nX" = (
 /obj/structure/closet/secure_closet/freezer/fridge/all_access,
 /obj/item/storage/box/ingredients/american,
@@ -2603,11 +2566,6 @@
 	dir = 4
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/vtm/outside/fishermanswharf/ghetto/rooftops)
-"qu" = (
-/obj/effect/turf_decal/bordur,
-/obj/structure/railing,
-/turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "qy" = (
 /obj/effect/turf_decal/siding/white{
@@ -2981,15 +2939,9 @@
 /area/vtm/outside/fishermanswharf/suburbs)
 "tw" = (
 /obj/structure/bonfire/prelit/alt2,
-/obj/structure/railing/wooden_fence{
-	dir = 9;
-	resistance_flags = 2
+/turf/open/misc/beach/vamp{
+	density = 1
 	},
-/obj/structure/railing/wooden_fence{
-	dir = 6;
-	resistance_flags = 2
-	},
-/turf/open/misc/beach/vamp,
 /area/vtm/interior/caves/beach)
 "ty" = (
 /obj/structure/table/wood,
@@ -3976,15 +3928,6 @@
 /obj/structure/table/countertop/beige,
 /turf/open/floor/wood/old,
 /area/vtm/interior/shop/wharf_shop)
-"Aq" = (
-/obj/effect/turf_decal/bordur{
-	dir = 8
-	},
-/obj/structure/railing{
-	dir = 8
-	},
-/turf/open/floor/plating/sidewalk,
-/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "Ar" = (
 /turf/open/floor/plating/asphalt,
 /area/vtm/interior/apartment/fishermanswharf)
@@ -4116,13 +4059,6 @@
 /obj/item/kirbyplants/darkpack/random,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
-"Ba" = (
-/obj/effect/turf_decal/bordur/corner,
-/obj/structure/railing{
-	dir = 10
-	},
-/turf/open/floor/plating/sidewalk,
-/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "Bb" = (
 /obj/structure/table/wood,
 /obj/item/instrument/piano_synth,
@@ -5412,15 +5348,6 @@
 	},
 /turf/open/floor/wood/ornate,
 /area/vtm/interior/apartment/fishermanswharf)
-"JG" = (
-/obj/effect/turf_decal/bordur{
-	dir = 4
-	},
-/obj/structure/railing{
-	dir = 4
-	},
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "JI" = (
 /obj/effect/decal/coastline{
 	dir = 8
@@ -7424,15 +7351,6 @@
 	},
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/interior/apartment/fishermanswharf)
-"VV" = (
-/obj/effect/turf_decal/bordur/corner{
-	dir = 1
-	},
-/obj/structure/railing{
-	dir = 4
-	},
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "VW" = (
 /turf/closed/wall/vampwall/rock,
 /area/vtm/interior/caves/ghetto)
@@ -8001,15 +7919,6 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
-"YO" = (
-/obj/effect/turf_decal/bordur/corner{
-	dir = 1
-	},
-/obj/structure/railing{
-	dir = 4
-	},
-/turf/open/floor/plating/sidewalk,
-/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "YR" = (
 /obj/effect/decal/wallpaper/paper/stripe,
 /turf/closed/wall/vampwall/rich,
@@ -25390,19 +25299,19 @@ wP
 wP
 wP
 wP
-gz
-Aq
-Aq
-Aq
-Aq
-Aq
-Aq
-Aq
-Aq
-Aq
-Aq
-Aq
-Ba
+Uy
+CD
+CD
+CD
+CD
+CD
+CD
+CD
+CD
+CD
+Pa
+CD
+ki
 YG
 YG
 YG
@@ -25510,7 +25419,7 @@ Pa
 Pa
 Pa
 NN
-Ba
+ki
 YG
 YG
 YG
@@ -25617,7 +25526,7 @@ Pa
 Pa
 Pa
 Pa
-qu
+uu
 YG
 YG
 YG
@@ -25724,7 +25633,7 @@ Pa
 Pa
 Pa
 Pa
-qu
+uu
 gp
 gp
 gp
@@ -25831,7 +25740,7 @@ Pa
 Pa
 Pa
 Pa
-qu
+uu
 gp
 gp
 gp
@@ -25938,7 +25847,7 @@ Pa
 Pa
 Pa
 Pa
-qu
+uu
 gp
 gp
 gp
@@ -26045,7 +25954,7 @@ Pa
 Pa
 Pa
 Pa
-qu
+uu
 gp
 gp
 gp
@@ -26152,7 +26061,7 @@ Pa
 Pa
 Pa
 Pa
-qu
+uu
 gp
 gp
 gp
@@ -26259,7 +26168,7 @@ fy
 fy
 fy
 fy
-hr
+UV
 gp
 gp
 gp
@@ -26366,7 +26275,7 @@ GU
 GU
 GU
 GU
-hx
+EX
 gp
 gp
 gp
@@ -26473,7 +26382,7 @@ GU
 GU
 GU
 GU
-hx
+EX
 gp
 gp
 gp
@@ -26580,7 +26489,7 @@ GU
 GU
 GU
 Jr
-hx
+EX
 gp
 gp
 gp
@@ -26687,7 +26596,7 @@ GU
 GU
 GU
 GU
-hx
+EX
 gp
 gp
 gp
@@ -26794,7 +26703,7 @@ GU
 GU
 GU
 dg
-bS
+az
 gp
 gp
 gp
@@ -26888,19 +26797,19 @@ gv
 wP
 wP
 wP
-YO
-nP
-nP
-nP
-VV
-JG
-JG
-JG
-JG
-JG
-JG
-JG
-bS
+Nt
+hs
+hs
+hs
+Lv
+OP
+OP
+OP
+OP
+OP
+OP
+OP
+az
 gp
 gp
 gp

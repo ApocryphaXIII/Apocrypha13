@@ -2964,14 +2964,6 @@
 	density = 1
 	},
 /obj/effect/realistic_fog/dense,
-/obj/structure/railing/wooden_fence{
-	dir = 6;
-	resistance_flags = 2
-	},
-/obj/structure/railing/wooden_fence{
-	dir = 9;
-	resistance_flags = 2
-	},
 /turf/open/misc/dirt,
 /area/vtm/interior/forest)
 "pu" = (
