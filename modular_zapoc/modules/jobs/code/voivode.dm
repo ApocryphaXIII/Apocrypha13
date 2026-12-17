@@ -19,13 +19,6 @@
 
 	description = "You belong to the Seer's Voivodate, a resurgance of the pre-existing California Voivodate. Above all you must respect the Hospitality, and the Voivodes."
 
-	known_contacts = list(
-		JOB_VOIVODE,
-		JOB_BOGATYR_CAPTAIN,
-		JOB_BOGATYR,
-		JOB_ZADRUGA
-	)
-
 /datum/outfit/job/vampire/voivodate_citizen
 	name = JOB_VOIVODATE_CITIZEN
 	jobtype = /datum/job/vampire/voivodate_citizen
@@ -33,7 +26,7 @@
 	suit = /obj/item/clothing/suit/vampire/trench/voivode
 	shoes = /obj/item/clothing/shoes/vampire/jackboots
 	l_pocket = /obj/item/smartphone/voivodate_citizen
-	backpack_contents = list(/obj/item/vamp/keys/voivodate = 1, /obj/item/passport = 1, /obj/item/flashlight = 1, /obj/item/card/credit/elder = 1)
+	backpack_contents = list(/obj/item/vamp/keys/voivodate = 1, /obj/item/identification/passport = 1, /obj/item/flashlight = 1, /obj/item/card/credit/elder = 1)
 
 /obj/item/smartphone/voivodate_citizen
 	contact_networks_pre_init = list(
@@ -50,18 +43,6 @@
 	description = "Captain of the Bogatyri, protectors of the Seer's Voivodate. You lead them in the protection of your family and the Voivode-in-Waiting who sleeps in the basement. Serve the Voivodes, and enforce the Hospitality on your family's lands."
 
 	display_order = JOB_DISPLAY_ORDER_BOGATYR_CAPTAIN
-
-	known_contacts = list(
-		JOB_PRINCE,
-		JOB_BARON,
-		JOB_SHERIFF,
-		JOB_EMISSARY,
-		JOB_SENESCHAL,
-		JOB_VOIVODE,
-		JOB_BOGATYR,
-		JOB_ZADRUGA,
-		JOB_VOIVODATE_CITIZEN,
-	)
 
 /datum/outfit/job/vampire/bogatyr/captain
 	name = "Bogatyr Captain"

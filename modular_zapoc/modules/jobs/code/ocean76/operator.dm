@@ -15,7 +15,6 @@
 		/datum/job_department/ocean,
 	)
 
-	known_contacts = list("Handler")
 	description = "This city should belong to those who live in it. Run the streets the way they're supposed to be run."
 	minimum_masquerade = 0
 
