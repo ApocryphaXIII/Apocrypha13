@@ -29,14 +29,6 @@
 	glasses = /obj/item/clothing/glasses/vampire/sun
 	mask = /obj/item/clothing/mask/gas/explorer/pentex/endron
 
-/obj/effect/mob_spawn/corpse/human/garou
-	outfit = /datum/outfit/job/vampire/guardian
-	outfit_override = list("r_pocket" = /obj/item/stack/dollar/rand)
-
-/obj/effect/mob_spawn/corpse/human/garou/create(mob/mob_possessor, newname, apply_prefs)
-	new /obj/effect/mapping_helpers/splat_applicator/garou(get_turf(src))
-	. = ..()
-
 /obj/effect/mob_spawn/corpse/human/gray_masses
 	brute_damage = 1000
 
@@ -88,4 +80,3 @@
 // GENERIC
 /obj/effect/mob_spawn/corpse/human/police
 	outfit = /datum/outfit/job/vampire/police_officer
-	outfit_override = list("r_pocket" = /obj/item/stack/dollar/rand)
