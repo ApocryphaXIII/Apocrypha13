@@ -80,4 +80,3 @@
 // GENERIC
 /obj/effect/mob_spawn/corpse/human/police
 	outfit = /datum/outfit/job/vampire/police_officer
-	outfit_override = list("r_pocket" = /obj/item/stack/dollar/rand)
