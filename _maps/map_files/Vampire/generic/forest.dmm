@@ -386,10 +386,6 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
-"bR" = (
-/obj/structure/glowshroom/glowcap,
-/turf/open/space/basic,
-/area/vtm/interior/forest/cave)
 "bS" = (
 /obj/structure/table/wood,
 /obj/item/flashlight/flare/candle/infinite,
@@ -2119,7 +2115,7 @@
 "jE" = (
 /obj/effect/turf_decal/darkpack/grass,
 /obj/structure/flora/bush/fullgrass/style_random,
-/turf/open/space/basic,
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "jF" = (
 /obj/effect/turf_decal/darkpack/cave{
@@ -2960,7 +2956,7 @@
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 6
 	},
-/turf/open/space/basic,
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "os" = (
 /obj/effect/turf_decal/darkpack/dirt{
@@ -4150,12 +4146,6 @@
 	icon_state = "sand3"
 	},
 /area/vtm/outside/forest)
-"uk" = (
-/obj/structure/spacevine{
-	name = "vines"
-	},
-/turf/open/space/basic,
-/area/vtm/interior/forest/cave)
 "ul" = (
 /turf/open/misc/grass,
 /area/vtm/interior/forest/bawn_lodge)
@@ -6455,7 +6445,7 @@
 	dir = 9
 	},
 /obj/structure/flora/rock/darkpack_big,
-/turf/open/space/basic,
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "EK" = (
 /obj/effect/turf_decal/darkpack/grass{
@@ -8226,9 +8216,6 @@
 /obj/item/bedsheet/red/double,
 /turf/open/floor/carpet/darkpack/orangesilver,
 /area/vtm/interior/forest/bawn_lodge)
-"Nr" = (
-/turf/open/space/basic,
-/area/vtm/interior/forest/cave)
 "Ns" = (
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 8
@@ -9315,9 +9302,6 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/sept)
-"SJ" = (
-/turf/open/space/basic,
-/area/vtm/outside/forest/bawn_lodge)
 "SK" = (
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/forest)
@@ -32112,7 +32096,7 @@ wy
 PK
 PK
 EH
-SJ
+LL
 zn
 RC
 RC
@@ -32310,7 +32294,7 @@ PK
 PK
 PK
 bi
-SJ
+LL
 Jk
 Fg
 RC
@@ -32344,7 +32328,7 @@ xO
 EH
 EH
 EH
-de
+Zp
 Zp
 EH
 EH
@@ -37264,9 +37248,9 @@ nO
 EH
 EH
 EH
-bR
-bR
-Nr
+de
+de
+Zp
 Gg
 jE
 Bk
@@ -53140,9 +53124,9 @@ vv
 vv
 vv
 vv
-vv
-vv
-vv
+Gg
+Gg
+Gg
 EH
 EH
 EH
@@ -53339,8 +53323,8 @@ vv
 vv
 vv
 vv
-vv
-vv
+Gg
+Gg
 vv
 vv
 vv
@@ -53537,7 +53521,7 @@ vv
 vv
 vv
 vv
-vv
+Gg
 vv
 vv
 vv
@@ -55898,7 +55882,7 @@ gV
 Sf
 EH
 EH
-uk
+Vq
 vv
 vv
 vv
