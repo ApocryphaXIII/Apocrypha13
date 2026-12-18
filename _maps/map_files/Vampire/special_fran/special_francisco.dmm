@@ -10864,7 +10864,6 @@
 	dir = 8
 	},
 /turf/open/floor/plating/roofwalk,
-/area/space,
 /area/vtm/outside/financialdistrict/rooftops)
 "fZk" = (
 /turf/open/floor/carpet/royalblack,
