@@ -787,6 +787,15 @@
 	},
 /turf/open/floor/plating/sidewalkalt,
 /area/vtm/outside/fishermanswharf/suburbs/rooftops)
+"ew" = (
+/obj/effect/spawner/random/bedsheet/any/double{
+	dir = 1
+	},
+/obj/item/pillow/random,
+/obj/item/pillow/random,
+/obj/structure/closet/cabinet,
+/turf/open/floor/carpet/darkpack/blackgold,
+/area/vtm/interior/apartment/fishermanswharf)
 "ex" = (
 /obj/machinery/light/directional/west,
 /turf/open/floor/plating/concrete,
@@ -1698,6 +1707,7 @@
 /turf/closed/wall/vampwall/rich/old,
 /area/vtm/interior)
 "kl" = (
+/obj/structure/bed/double,
 /obj/item/bedsheet/double,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
@@ -3349,15 +3359,6 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/fishermanswharf/ghetto)
-"vR" = (
-/obj/structure/closet/cabinet,
-/obj/item/pillow/random,
-/obj/item/pillow/random,
-/obj/effect/spawner/random/bedsheet/any/double{
-	dir = 1
-	},
-/turf/open/floor/carpet/darkpack/blackgold,
-/area/vtm/interior/apartment/fishermanswharf)
 "vS" = (
 /obj/structure/sink/directional/south,
 /obj/structure/mirror/directional/north,
@@ -5152,11 +5153,6 @@
 "GU" = (
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
-"GY" = (
-/obj/effect/decal/graffiti,
-/obj/structure/closet/crate/dumpster,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/outside/fishermanswharf/ghetto)
 "GZ" = (
 /obj/structure/table,
 /obj/machinery/processor{
@@ -15047,7 +15043,7 @@ TB
 TB
 IV
 LP
-vR
+TB
 oe
 wP
 wP
@@ -15368,7 +15364,7 @@ oe
 bh
 TB
 TB
-TB
+ew
 oe
 wP
 Hp
@@ -19229,7 +19225,7 @@ nk
 XK
 NH
 hu
-GY
+mt
 ok
 os
 os

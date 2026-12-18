@@ -135,10 +135,6 @@
 	},
 /turf/open/misc/dirt,
 /area/vtm/outside/forest)
-"aC" = (
-/obj/structure/railing/wooden_fence,
-/turf/open/misc/grass/random/grass,
-/area/vtm/outside/forest)
 "aD" = (
 /obj/structure/flora/bush/large/style_random,
 /turf/open/misc/dirt,
@@ -409,13 +405,6 @@
 /obj/effect/turf_decal/darkpack/rough,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest/sept)
-"cd" = (
-/obj/structure/railing/wooden_fence{
-	dir = 9;
-	resistance_flags = 2
-	},
-/turf/open/misc/grass/random/grass,
-/area/vtm/outside/forest)
 "ce" = (
 /obj/structure/bed/dogbed{
 	name = "The wolf's bed"
@@ -3239,16 +3228,6 @@
 	},
 /turf/open/water/hot_spring,
 /area/vtm/interior/forest/hotsprings)
-"pA" = (
-/obj/effect/turf_decal/darkpack/grass{
-	dir = 1
-	},
-/obj/structure/railing/wooden_fence{
-	dir = 8;
-	pixel_x = -2
-	},
-/turf/open/misc/grass/random/grass,
-/area/vtm/outside/forest)
 "pC" = (
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 6
@@ -4205,13 +4184,6 @@
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/forest)
-"tY" = (
-/obj/effect/turf_decal/darkpack/grass/corner{
-	dir = 1
-	},
-/obj/structure/railing/wooden_fence,
-/turf/open/misc/grass/random/grass,
-/area/vtm/outside/forest)
 "tZ" = (
 /obj/structure/sign/warning/docking{
 	pixel_y = 18;
@@ -5407,13 +5379,6 @@
 "ze" = (
 /obj/structure/flora/bush/flowers_yw/style_random,
 /turf/open/misc/grass,
-/area/vtm/outside/forest)
-"zf" = (
-/obj/structure/railing/wooden_fence{
-	dir = 8;
-	pixel_x = -2
-	},
-/turf/open/misc/grass/random/grass,
 /area/vtm/outside/forest)
 "zg" = (
 /obj/effect/turf_decal/darkpack/cave{
@@ -7614,12 +7579,6 @@
 /obj/structure/closet/crate,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/sept)
-"Jw" = (
-/obj/structure/railing/wooden_fence{
-	dir = 1
-	},
-/turf/open/misc/grass/random/grass,
-/area/vtm/outside/forest)
 "Jx" = (
 /obj/structure/flora/rock/pile/darkpack,
 /turf/open/misc/grass/random/grass,
@@ -7632,13 +7591,6 @@
 /obj/item/seeds/cannabis,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/forest/cave)
-"JB" = (
-/obj/structure/railing/wooden_fence{
-	dir = 6;
-	resistance_flags = 2
-	},
-/turf/open/misc/grass/random/grass,
-/area/vtm/outside/forest)
 "JC" = (
 /obj/effect/turf_decal/darkpack/sand{
 	dir = 5
@@ -10212,12 +10164,6 @@
 /obj/effect/holodeck_effect/cards,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
-"WA" = (
-/obj/structure/railing/wooden_fence{
-	dir = 4
-	},
-/turf/open/misc/grass/random/grass,
-/area/vtm/outside/forest)
 "WC" = (
 /obj/effect/decal/coastline/corner{
 	dir = 8
@@ -32516,7 +32462,7 @@ EH
 EH
 EH
 Pc
-WA
+Pc
 Pc
 NT
 NT
@@ -32712,10 +32658,10 @@ EH
 EH
 EH
 Pc
-WA
-JB
+Pc
+Pc
 vv
-Jw
+Pc
 NT
 NT
 NT
@@ -32909,11 +32855,11 @@ Dn
 Dn
 Dn
 Dn
-tY
+UE
 vv
 vv
 vv
-Jw
+Pc
 NT
 NT
 NT
@@ -33111,7 +33057,7 @@ JP
 tC
 vv
 vv
-Jw
+Pc
 NT
 NT
 NT
@@ -33305,10 +33251,10 @@ LB
 LB
 LB
 Pc
-aC
+Pc
 vv
 vv
-cd
+Pc
 Pc
 NT
 NT
@@ -33504,8 +33450,8 @@ jV
 LB
 Pc
 Pc
-pA
-zf
+cv
+Pc
 Pc
 NT
 NT
