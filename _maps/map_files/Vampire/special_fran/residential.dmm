@@ -1,19 +1,22 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
-"aa" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 1
+"am" = (
+/obj/structure/table/wood,
+/obj/item/flashlight/lamp{
+	pixel_y = 14;
+	pixel_x = -10
 	},
-/obj/structure/vampdoor{
-	dir = 1
+/obj/item/modular_computer/laptop/preset{
+	pixel_x = 0;
+	pixel_y = 4
 	},
-/turf/open/floor/plating/sidewalk/rich,
+/turf/open/floor/carpet/darkpack/purplegold,
 /area/vtm/interior/apartment/fishermanswharf)
 "an" = (
 /obj/effect/landmark/npcability,
 /obj/effect/turf_decal/bordur{
 	dir = 8
 	},
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "ao" = (
 /obj/structure/fence/door,
@@ -60,11 +63,6 @@
 "aw" = (
 /turf/closed/indestructible/the_matrix,
 /area/vtm/outside/fishermanswharf/ghetto)
-"ay" = (
-/obj/structure/closet/cardboard,
-/obj/effect/decal/cleanable/trash,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/outside/fishermanswharf/ghetto)
 "az" = (
 /obj/effect/turf_decal/bordur/corner{
 	dir = 4
@@ -84,16 +82,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
-"aH" = (
-/obj/structure/vampdoor/wood{
-	dir = 4
-	},
-/obj/effect/turf_decal/siding/wood{
-	color = "#4a3925";
-	dir = 4
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/interior/apartment/fishermanswharf)
 "aJ" = (
 /obj/structure/chair/sofa/corp/right{
 	dir = 4;
@@ -112,16 +100,6 @@
 	},
 /turf/open/floor/carpet/darkpack/blackgold,
 /area/vtm/interior/ghetto/fishermanswharf)
-"aQ" = (
-/obj/effect/turf_decal/siding/white{
-	color = "#434343";
-	dir = 1
-	},
-/obj/structure/vampdoor/wood,
-/obj/effect/mapping_helpers/door/access/claimable,
-/obj/effect/mapping_helpers/door/lock,
-/turf/open/floor/wood,
-/area/vtm/interior/apartment/fishermanswharf)
 "aR" = (
 /obj/effect/turf_decal/bordur/corner,
 /turf/open/floor/plating/asphalt,
@@ -166,16 +144,6 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
-"bf" = (
-/obj/structure/vampdoor{
-	dir = 8
-	},
-/obj/effect/turf_decal/siding/white{
-	dir = 8;
-	color = "#636363"
-	},
-/turf/open/floor/plating/asphalt,
-/area/vtm/interior/apartment/fishermanswharf)
 "bg" = (
 /obj/structure/railing/darkpack/wood/ending{
 	dir = 1
@@ -187,6 +155,13 @@
 /obj/effect/decal/wallpaper/red,
 /turf/closed/wall/vampwall/rich/old,
 /area/vtm/interior/apartment/fishermanswharf)
+"bi" = (
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 8
+	},
+/obj/machinery/light/floor,
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "bj" = (
 /obj/structure/hedge,
 /obj/structure/flora/bush/flowers_br/style_random,
@@ -201,6 +176,14 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
+"bm" = (
+/obj/structure/table,
+/obj/machinery/processor{
+	pixel_x = 0;
+	pixel_y = 12
+	},
+/turf/open/floor/city/bacotell,
+/area/vtm/interior/apartment/fishermanswharf)
 "bn" = (
 /obj/effect/turf_decal/bordur{
 	dir = 8
@@ -220,18 +203,22 @@
 /turf/open/floor/plating/rough,
 /area/vtm/interior/ghetto/fishermanswharf)
 "bq" = (
+/obj/transfer_point_vamp{
+	id = "residential_3"
+	},
 /turf/open/floor/plating/asphalt{
 	density = 1
 	},
-/area/vtm)
-"bt" = (
-/turf/open/floor/iron/stairs/left{
-	dir = 4
-	},
-/area/vtm/outside/fishermanswharf/suburbs)
+/area/vtm/outside/fishermanswharf)
 "bv" = (
 /obj/effect/decal/wallpaper/light,
 /turf/closed/wall/vampwall/rich/old,
+/area/vtm/interior/apartment/fishermanswharf)
+"bw" = (
+/obj/structure/curtain/bounty,
+/turf/open/floor/iron/stairs/left{
+	dir = 8
+	},
 /area/vtm/interior/apartment/fishermanswharf)
 "bx" = (
 /obj/effect/decal/wallpaper/paper/darkred,
@@ -267,6 +254,10 @@
 /obj/machinery/light/small/directional/north,
 /turf/open/floor/carpet/darkpack/orangesilver,
 /area/vtm/interior/ghetto/fishermanswharf)
+"bI" = (
+/obj/effect/turf_decal/bordur,
+/turf/closed/wall/vampwall/rich,
+/area/vtm/outside/fishermanswharf)
 "bJ" = (
 /turf/closed/wall/vampwall/rock,
 /area/vtm/outside/fishermanswharf/ghetto)
@@ -285,15 +276,6 @@
 /obj/structure/bonfire/fire_barrel,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
-"bO" = (
-/obj/structure/vampdoor{
-	dir = 1
-	},
-/obj/effect/turf_decal/siding/white{
-	color = "#636363"
-	},
-/turf/open/floor/city/plating_stone,
-/area/vtm/interior/apartment/fishermanswharf)
 "bP" = (
 /obj/effect/landmark/npcwall,
 /obj/effect/landmark/npcwall,
@@ -315,8 +297,17 @@
 	dir = 1
 	},
 /obj/machinery/light/floor/lamppost/one,
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
+"cb" = (
+/obj/structure/chair/comfy/darkpack{
+	color = "#CD5C5C";
+	dir = 1;
+	pixel_x = 0;
+	pixel_y = 12
+	},
+/turf/open/floor/carpet/darkpack/blackgold,
+/area/vtm/interior/apartment/fishermanswharf)
 "cc" = (
 /obj/effect/turf_decal/siding/white{
 	color = "#434343";
@@ -328,19 +319,14 @@
 /obj/structure/spacevine,
 /turf/closed/wall/vampwall/rock,
 /area/vtm)
-"ce" = (
-/obj/machinery/light/prince/directional/west,
-/obj/item/kirbyplants/darkpack/random,
-/turf/open/floor/carpet/darkpack/cyan,
-/area/vtm/interior/apartment/fishermanswharf)
 "cf" = (
 /obj/effect/turf_decal/bordur{
 	dir = 9
 	},
-/obj/structure/railing/corner{
+/obj/structure/parapet/corner{
 	dir = 1
 	},
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "cg" = (
 /obj/structure/railing{
@@ -352,18 +338,37 @@
 /obj/effect/turf_decal/bordur{
 	dir = 4
 	},
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "co" = (
 /obj/effect/decal/shadow,
 /turf/cordon,
 /area/misc/cordon)
+"cp" = (
+/obj/effect/turf_decal/darkpack/grass/corner{
+	dir = 4
+	},
+/turf/open/floor/iron/stairs/left{
+	dir = 4
+	},
+/area/vtm/outside/fishermanswharf/suburbs)
 "cv" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 8
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
+"cx" = (
+/obj/effect/decal/wallpaper/paper/darkred/low,
+/obj/structure/table,
+/obj/machinery/light/prince/directional/west,
+/obj/structure/platform/lowwall/rich,
+/obj/machinery/reagentgrinder/kitchen{
+	pixel_y = 15;
+	pixel_x = -1
+	},
+/turf/open/floor/plating/rough,
+/area/vtm/interior/apartment/fishermanswharf)
 "cz" = (
 /obj/effect/turf_decal/bordur/corner,
 /turf/open/floor/plating/sidewalkalt,
@@ -374,6 +379,14 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
+"cB" = (
+/obj/structure/curtain/cloth/fancy/mechanical/luxurious{
+	id = "se rich estate";
+	pixel_y = 15
+	},
+/obj/structure/platform/lowwall/rich/old/window,
+/turf/open/floor/plating/rough,
+/area/vtm/interior/apartment/fishermanswharf)
 "cD" = (
 /obj/effect/turf_decal/bordur/inverse,
 /turf/open/floor/plating/asphalt,
@@ -382,6 +395,21 @@
 /obj/structure/railing,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
+"cF" = (
+/obj/structure/fluff/tv/nature{
+	dir = 8;
+	pixel_x = 1;
+	pixel_y = 12
+	},
+/obj/structure/table/modern,
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/apartment/fishermanswharf)
+"cG" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 9
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
 "cH" = (
 /obj/structure/table,
 /obj/machinery/microwave{
@@ -416,6 +444,15 @@
 /obj/item/kirbyplants/darkpack/random,
 /turf/open/floor/wood/smooth,
 /area/vtm/interior/apartment/fishermanswharf)
+"cQ" = (
+/obj/machinery/door/poddoor/shutters{
+	id = 80
+	},
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 4
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/apartment/fishermanswharf)
 "cR" = (
 /obj/effect/mapping_helpers/door/lock,
 /obj/structure/vampdoor/wood{
@@ -443,6 +480,25 @@
 	},
 /turf/open/floor/carpet/darkpack,
 /area/vtm/interior/apartment/fishermanswharf)
+"db" = (
+/obj/structure/chair/sofa/city_bench/wood/right,
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 12
+	},
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 1
+	},
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
+"dd" = (
+/obj/structure/table,
+/obj/machinery/light/prince/directional/east,
+/obj/machinery/processor{
+	pixel_x = 1;
+	pixel_y = 8
+	},
+/turf/open/floor/city/plating_stone,
+/area/vtm/interior/apartment/fishermanswharf)
 "de" = (
 /obj/structure/table/wood,
 /obj/effect/decal/wallpaper/stone/low,
@@ -468,6 +524,17 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
+"dh" = (
+/obj/structure/bath/sabbatbath{
+	name = "Bathtub";
+	desc = "A tub large enough to comfortably soak in. Relaxing!"
+	},
+/obj/machinery/shower/directional/south,
+/obj/structure/curtain{
+	opaque_closed = 1
+	},
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/interior/apartment/fishermanswharf)
 "di" = (
 /obj/item/kirbyplants/darkpack/random,
 /turf/open/floor/carpet/darkpack/greengold,
@@ -487,17 +554,33 @@
 	},
 /turf/open/floor/carpet/darkpack/blackgold,
 /area/vtm/interior/apartment/fishermanswharf)
+"dl" = (
+/obj/structure/closet/secure_closet/freezer/fridge/all_access,
+/obj/item/storage/box/ingredients/american,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/reagent_containers/condiment/milk,
+/turf/open/floor/city/bacotell,
+/area/vtm/interior/apartment/fishermanswharf)
 "dn" = (
 /obj/effect/turf_decal/bordur{
 	dir = 5
 	},
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "dr" = (
 /obj/structure/sink/directional/south,
 /obj/structure/mirror/directional/north,
 /turf/open/floor/city/toilet/large,
 /area/vtm/interior/ghetto/fishermanswharf)
+"ds" = (
+/obj/structure/parapet,
+/turf/open/floor/iron/stairs/right{
+	dir = 8
+	},
+/area/vtm/outside/northbeach)
 "dt" = (
 /obj/structure/toilet{
 	dir = 4;
@@ -506,6 +589,20 @@
 /obj/machinery/light/prince/directional/west,
 /turf/open/floor/city/clinic,
 /area/vtm/interior/apartment/fishermanswharf)
+"du" = (
+/obj/structure/closet/cabinet,
+/obj/item/pillow/random,
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/ghetto/fishermanswharf)
+"dv" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 9
+	},
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 4
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
 "dw" = (
 /obj/machinery/light/small/directional/west,
 /turf/open/floor/wood/smooth/old,
@@ -525,7 +622,7 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/apartment/fishermanswharf)
 "dC" = (
-/obj/structure/closet/crate/bin{
+/obj/structure/closet/crate/bin/undense{
 	pixel_x = 8;
 	pixel_y = 20;
 	density = 0
@@ -546,6 +643,12 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
+"dJ" = (
+/obj/effect/decal/cleanable/cardboard,
+/obj/effect/decal/cleanable/garbage,
+/obj/effect/decal/cleanable/trash,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/outside/fishermanswharf/ghetto)
 "dO" = (
 /obj/item/clothing/mask/gas/explorer/pentex/endron{
 	desc = "An intimidating gas mask with an Endron logo on the filters. A reminder of how far someone has come.";
@@ -575,21 +678,12 @@
 /obj/effect/turf_decal/siding/wood/corner{
 	dir = 8
 	},
-/obj/structure/railing/corner{
-	dir = 8
-	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
 "dT" = (
 /obj/machinery/light/small/directional/south,
 /turf/open/floor/wood,
 /area/vtm/interior/apartment/fishermanswharf)
-"dW" = (
-/obj/effect/turf_decal/weather/dirt{
-	dir = 6
-	},
-/turf/open/misc/beach/vamp,
-/area/vtm/outside/northbeach)
 "dX" = (
 /obj/structure/stairs/ramp/east,
 /turf/open/floor/plating/sidewalk/poor,
@@ -599,6 +693,9 @@
 /turf/open/floor/city/toilet/large,
 /area/vtm/interior/apartment/fishermanswharf)
 "eb" = (
+/obj/structure/parapet{
+	dir = 1
+	},
 /turf/open/floor/iron/stairs/left{
 	dir = 8
 	},
@@ -609,6 +706,12 @@
 	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
+"ee" = (
+/obj/effect/turf_decal/bordur{
+	dir = 1
+	},
+/turf/closed/wall/vampwall/rich,
+/area/vtm/outside/fishermanswharf)
 "ef" = (
 /obj/effect/turf_decal/siding/white{
 	dir = 1
@@ -631,6 +734,13 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/suburbs/rooftops)
+"ek" = (
+/obj/structure/closet/cabinet,
+/obj/effect/spawner/random/bedsheet/double,
+/obj/item/pillow/random,
+/obj/item/pillow/random,
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/ghetto/fishermanswharf)
 "el" = (
 /obj/structure/chair/sofa/corp/corner{
 	dir = 4
@@ -677,6 +787,15 @@
 	},
 /turf/open/floor/plating/sidewalkalt,
 /area/vtm/outside/fishermanswharf/suburbs/rooftops)
+"ew" = (
+/obj/effect/spawner/random/bedsheet/any/double{
+	dir = 1
+	},
+/obj/item/pillow/random,
+/obj/item/pillow/random,
+/obj/structure/closet/cabinet,
+/turf/open/floor/carpet/darkpack/blackgold,
+/area/vtm/interior/apartment/fishermanswharf)
 "ex" = (
 /obj/machinery/light/directional/west,
 /turf/open/floor/plating/concrete,
@@ -696,17 +815,12 @@
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/apartment/fishermanswharf)
 "eE" = (
-/obj/effect/decal/cleanable/cardboard,
-/obj/effect/decal/cleanable/trash,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/outside/fishermanswharf/ghetto)
-"eG" = (
-/obj/structure/railing,
-/obj/effect/turf_decal/bordur,
-/turf/open/floor/plating/sidewalk/old,
-/area/vtm)
+/turf/open/floor/plating/asphalt{
+	density = 1
+	},
+/area/vtm/outside/fishermanswharf)
 "eI" = (
-/obj/structure/closet/crate/bin{
+/obj/structure/closet/crate/bin/undense{
 	pixel_x = -8
 	},
 /turf/open/floor/city/clinic,
@@ -717,21 +831,6 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/suburbs/rooftops)
-"eK" = (
-/obj/structure/vampdoor{
-	dir = 1
-	},
-/obj/effect/turf_decal/siding/white{
-	color = "#434343";
-	dir = 1
-	},
-/turf/open/floor/plating/asphalt,
-/area/vtm/interior/apartment/fishermanswharf)
-"eO" = (
-/obj/structure/platform/lowwall/city/window,
-/obj/structure/curtain/bounty,
-/turf/open/floor/plating/rough,
-/area/vtm/interior/ghetto/fishermanswharf)
 "eP" = (
 /obj/structure/table/countertop/red,
 /turf/open/floor/city/bacotell,
@@ -755,6 +854,13 @@
 /obj/item/bedsheet/rd,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
+"eT" = (
+/obj/structure/vampdoor{
+	dir = 1;
+	lock_id = "ResHighEnd4"
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/apartment/fishermanswharf)
 "eV" = (
 /obj/effect/decal/pallet,
 /obj/item/grown/log/tree,
@@ -782,9 +888,17 @@
 /area/vtm/interior/ghetto/fishermanswharf)
 "eY" = (
 /obj/effect/turf_decal/siding/wood,
-/obj/structure/railing,
+/obj/structure/railing/wooden_fence,
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
+"fa" = (
+/obj/effect/decal/wallpaper/red/low,
+/obj/structure/platform/lowwall/rich/window,
+/obj/structure/curtain/cloth/fancy/mechanical/luxurious{
+	id = "nw rich estate"
+	},
+/turf/open/floor/plating/rough,
+/area/vtm/interior/apartment/fishermanswharf)
 "fc" = (
 /obj/machinery/light/prince/directional/north,
 /turf/open/floor/carpet/darkpack/redsilver,
@@ -906,11 +1020,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
-"fG" = (
-/obj/machinery/light/prince/directional/west,
-/obj/structure/table/wood,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/interior/apartment/fishermanswharf)
 "fH" = (
 /obj/structure/bookcase/random/nonfiction{
 	pixel_y = 22;
@@ -951,19 +1060,24 @@
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "fZ" = (
-/obj/structure/bed/double,
-/obj/item/bedsheet/double,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/interior/ghetto/fishermanswharf)
-"ga" = (
-/obj/effect/turf_decal/weather/dirt{
-	dir = 9
+/obj/effect/turf_decal/bordur/corner{
+	dir = 1
 	},
-/turf/open/misc/dirt,
-/area/vtm/outside/northbeach)
+/obj/structure/parapet{
+	dir = 4
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "gb" = (
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/shop)
+"gd" = (
+/obj/structure/platform/lowwall/city/window,
+/obj/structure/curtain/bounty{
+	pixel_y = 15
+	},
+/turf/open/floor/plating/rough,
+/area/vtm/interior/ghetto/fishermanswharf)
 "gh" = (
 /obj/fake_platform/stone/easyclimb,
 /turf/open/floor/plating/sidewalk/poor,
@@ -983,7 +1097,7 @@
 /area/vtm/interior/shop/gummaguts)
 "gk" = (
 /obj/effect/landmark/npcability,
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "gl" = (
 /obj/structure/railing/corner{
@@ -1004,6 +1118,12 @@
 "gp" = (
 /turf/open/openspace,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
+"gr" = (
+/obj/effect/decal/cleanable/blood/oil/slippery,
+/obj/structure/extinguisher_cabinet/directional/north,
+/obj/machinery/washing_machine,
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/apartment/fishermanswharf)
 "gs" = (
 /obj/structure/chair/wood/darkpack,
 /turf/open/floor/wood/smooth,
@@ -1063,32 +1183,30 @@
 /obj/item/newspaper,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
-"gM" = (
-/obj/structure/vampdoor{
-	dir = 1
-	},
-/obj/effect/turf_decal/siding/white{
-	dir = 1;
-	color = "#636363"
-	},
-/turf/open/floor/carpet/darkpack/blackgold,
-/area/vtm/interior/apartment/fishermanswharf)
-"gR" = (
-/obj/effect/turf_decal/siding/wood{
-	color = "#4a3925";
-	dir = 4
-	},
-/obj/structure/vampdoor{
-	dir = 8
-	},
-/turf/open/floor/city/toilet/large,
-/area/vtm/interior/apartment/fishermanswharf)
+"gN" = (
+/obj/effect/decal/cleanable/cardboard,
+/obj/item/reagent_containers/cup/soda_cans/vampirecola,
+/obj/effect/decal/cleanable/trash,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/outside/fishermanswharf/ghetto)
 "gT" = (
 /obj/structure/platform/lowwall/city/window,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/ghetto/fishermanswharf)
+"gV" = (
+/obj/machinery/washing_machine,
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/apartment/fishermanswharf)
+"gX" = (
+/obj/effect/decal/cleanable/trash,
+/obj/structure/closet/cardboard,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/outside/fishermanswharf/ghetto)
 "gZ" = (
 /obj/effect/turf_decal/siding/wood{
+	dir = 9
+	},
+/obj/structure/parapet{
 	dir = 9
 	},
 /turf/open/floor/wood/old,
@@ -1131,12 +1249,6 @@
 /obj/structure/platform/lowwall/rich/old/window,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/shop/wharf_shop)
-"hq" = (
-/obj/transfer_point_vamp{
-	id = "residential_2"
-	},
-/turf/open/floor/plating/asphalt,
-/area/vtm)
 "hs" = (
 /obj/effect/turf_decal/bordur{
 	dir = 4
@@ -1146,10 +1258,6 @@
 "hu" = (
 /turf/closed/wall/vampwall/city,
 /area/vtm/interior/ghetto/fishermanswharf)
-"hv" = (
-/obj/effect/decal/cleanable/blood/splatter/oil,
-/turf/open/floor/plating/asphalt,
-/area/vtm/interior/apartment/fishermanswharf)
 "hw" = (
 /obj/effect/turf_decal/bordur/corner,
 /turf/open/floor/plating/sidewalk/poor,
@@ -1159,8 +1267,9 @@
 	dir = 1
 	},
 /obj/structure/chair/sofa/city_bench/metal/left,
-/obj/structure/railing{
-	dir = 1
+/obj/structure/railing/wooden_fence{
+	dir = 1;
+	pixel_y = 8
 	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
@@ -1180,16 +1289,6 @@
 	pixel_y = 5
 	},
 /turf/open/floor/carpet/darkpack/redsilver,
-/area/vtm/interior/apartment/fishermanswharf)
-"hH" = (
-/obj/structure/closet/secure_closet/freezer/fridge/all_access,
-/obj/item/storage/box/ingredients/american,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/reagent_containers/condiment/milk,
-/turf/open/floor/city/bacotell,
 /area/vtm/interior/apartment/fishermanswharf)
 "hI" = (
 /obj/effect/turf_decal/siding/wood/corner{
@@ -1214,16 +1313,35 @@
 /area/vtm/interior/apartment/fishermanswharf)
 "hM" = (
 /obj/machinery/light/small/directional/west,
-/obj/structure/closet/crate/bin{
+/obj/structure/closet/crate/bin/undense{
 	pixel_x = -8
 	},
 /turf/open/floor/city/toilet/large,
 /area/vtm/interior/shop)
+"hP" = (
+/obj/effect/decal/wallpaper/red,
+/obj/machinery/button/curtain{
+	id = "sw rich estate";
+	pixel_x = 0;
+	pixel_y = -4
+	},
+/turf/closed/wall/vampwall/rich/old,
+/area/vtm/interior/apartment/fishermanswharf)
 "hV" = (
 /obj/effect/decal/cleanable/garbage,
 /obj/structure/closet/cardboard,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
+"hX" = (
+/obj/structure/closet/secure_closet/freezer/fridge/all_access{
+	pixel_x = 7;
+	pixel_y = 0;
+	density = 0
+	},
+/obj/item/reagent_containers/condiment/milk,
+/obj/item/storage/box/ingredients/american,
+/turf/open/floor/city/plating_stone,
+/area/vtm/interior/apartment/fishermanswharf)
 "hY" = (
 /obj/effect/turf_decal/bordur{
 	dir = 8
@@ -1235,7 +1353,10 @@
 /area/vtm/interior/caves/ghetto)
 "ic" = (
 /obj/machinery/light/floor/lamppost/sidewalk,
-/turf/open/floor/plating/sidewalk/old,
+/obj/structure/parapet{
+	dir = 8
+	},
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "id" = (
 /obj/effect/turf_decal/bordur/corner{
@@ -1307,11 +1428,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
-"it" = (
-/obj/structure/closet/cabinet,
-/obj/effect/spawner/random/bedsheet/double,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/interior/ghetto/fishermanswharf)
 "iu" = (
 /obj/structure/table/countertop/red,
 /obj/machinery/processor{
@@ -1321,22 +1437,12 @@
 /area/vtm/interior/shop/gummaguts)
 "iv" = (
 /obj/machinery/light/small/directional/east,
-/obj/structure/closet/crate/bin{
+/obj/structure/closet/crate/bin/undense{
 	pixel_x = 6;
 	pixel_y = 9
 	},
 /turf/open/floor/city/toilet/large,
 /area/vtm/interior/ghetto/fishermanswharf)
-"iw" = (
-/obj/effect/turf_decal/weather/dirt,
-/turf/open/misc/dirt,
-/area/vtm/outside/northbeach)
-"iy" = (
-/obj/structure/vampdoor{
-	dir = 1
-	},
-/turf/open/floor/carpet/darkpack/blackgold,
-/area/vtm/interior/apartment/fishermanswharf)
 "iD" = (
 /obj/item/knife/kitchen{
 	pixel_y = 5;
@@ -1371,6 +1477,9 @@
 /obj/effect/turf_decal/bordur{
 	dir = 8
 	},
+/obj/structure/table{
+	alpha = 0
+	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/northbeach)
 "iL" = (
@@ -1381,9 +1490,6 @@
 /obj/machinery/light/small/directional/east,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
-"iM" = (
-/turf/open/misc/dirt,
-/area/vtm/outside/fishermanswharf/suburbs)
 "iN" = (
 /obj/structure/table,
 /obj/machinery/reagentgrinder/kitchen,
@@ -1418,19 +1524,14 @@
 "ja" = (
 /turf/open/water/beach/vamp,
 /area/vtm/outside/northbeach)
-"jb" = (
-/obj/structure/table/wood,
-/obj/item/flashlight/lamp/green{
-	pixel_x = 5;
-	pixel_y = 15
+"je" = (
+/obj/effect/turf_decal/darkpack/grass/corner{
+	dir = 8
 	},
-/obj/item/paper_bin{
-	pixel_x = -7;
-	pixel_y = 6
+/turf/open/floor/iron/stairs/right{
+	dir = 8
 	},
-/obj/item/pen,
-/turf/open/floor/carpet/darkpack,
-/area/vtm/interior/apartment/fishermanswharf)
+/area/vtm/outside/fishermanswharf/suburbs)
 "jg" = (
 /obj/effect/turf_decal/bordur{
 	dir = 4
@@ -1438,6 +1539,13 @@
 /obj/effect/landmark/npcability,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
+"ji" = (
+/obj/structure/platform/lowwall/junk/window,
+/obj/structure/curtain/bounty{
+	pixel_y = 15
+	},
+/turf/open/floor/plating/rough,
+/area/vtm/interior/ghetto/fishermanswharf)
 "jk" = (
 /obj/effect/turf_decal/asphaltline/alt{
 	dir = 8
@@ -1483,6 +1591,13 @@
 "js" = (
 /turf/open/openspace,
 /area/vtm/interior)
+"ju" = (
+/obj/machinery/light/directional/north,
+/obj/effect/turf_decal/siding/wood{
+	dir = 8
+	},
+/turf/open/floor/wood/old,
+/area/vtm/interior/shop/wharf_shop)
 "jv" = (
 /obj/structure/closet/cabinet,
 /turf/open/floor/wood/smooth/old,
@@ -1512,6 +1627,15 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
+"jF" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 10
+	},
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 4
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
 "jI" = (
 /obj/effect/turf_decal/bordur,
 /obj/structure/vampdoor/glass,
@@ -1532,13 +1656,45 @@
 /obj/item/kirbyplants/darkpack/random,
 /turf/open/floor/carpet/darkpack/blackgold,
 /area/vtm/interior/apartment/fishermanswharf)
+"jS" = (
+/obj/structure/closet/crate/bin/undense{
+	pixel_x = 7;
+	pixel_y = 0
+	},
+/turf/open/floor/city/plating_stone,
+/area/vtm/interior/apartment/fishermanswharf)
 "jT" = (
 /turf/open/misc/grass/random/grass,
 /area/vtm/outside/fishermanswharf/suburbs)
+"jU" = (
+/obj/structure/curtain/cloth/fancy/mechanical/luxurious{
+	id = "nw rich estate";
+	pixel_y = 15
+	},
+/obj/structure/platform/lowwall/rich/old/window,
+/turf/open/floor/plating/rough,
+/area/vtm/interior/apartment/fishermanswharf)
 "jV" = (
 /obj/machinery/light/small/directional/south,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
+"jZ" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 1
+	},
+/obj/transfer_point_vamp{
+	id = "residential_4"
+	},
+/turf/open/floor/plating/asphalt{
+	density = 1
+	},
+/area/vtm/outside/fishermanswharf)
+"kd" = (
+/obj/structure/bed,
+/obj/structure/bed/double,
+/obj/effect/spawner/random/bedsheet/any/double,
+/turf/open/floor/carpet/darkpack/purplegold,
+/area/vtm/interior/apartment/fishermanswharf)
 "ki" = (
 /obj/effect/turf_decal/bordur/corner,
 /turf/open/floor/plating/sidewalk,
@@ -1550,16 +1706,11 @@
 "kk" = (
 /turf/closed/wall/vampwall/rich/old,
 /area/vtm/interior)
-"km" = (
-/obj/structure/vampdoor{
-	dir = 4
-	},
-/obj/effect/turf_decal/siding/wood{
-	color = "#4a3925";
-	dir = 4
-	},
-/turf/open/floor/plating/asphalt,
-/area/vtm/interior/apartment/fishermanswharf)
+"kl" = (
+/obj/structure/bed/double,
+/obj/item/bedsheet/double,
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/ghetto/fishermanswharf)
 "kr" = (
 /obj/structure/chair/plastic/darkpack,
 /turf/open/misc/beach/vamp,
@@ -1583,6 +1734,15 @@
 /obj/machinery/light/floor/lamppost/four,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
+"kB" = (
+/obj/machinery/door/poddoor/shutters{
+	id = 81
+	},
+/obj/effect/turf_decal/bordur{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/apartment/fishermanswharf)
 "kF" = (
 /obj/effect/decal/cleanable/garbage,
 /obj/effect/turf_decal/bordur{
@@ -1618,6 +1778,15 @@
 /obj/effect/mapping_helpers/door/lock,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/ghetto/fishermanswharf)
+"kO" = (
+/obj/structure/table/modern,
+/obj/structure/fluff/tv/news{
+	pixel_y = 8;
+	dir = 1;
+	pixel_x = 0
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/apartment/fishermanswharf)
 "kP" = (
 /obj/effect/turf_decal/siding/wood{
 	dir = 1
@@ -1654,13 +1823,13 @@
 /obj/item/storage/ashtray,
 /turf/open/floor/wood,
 /area/vtm/interior/ghetto/fishermanswharf)
-"kW" = (
-/obj/transfer_point_vamp{
-	id = "residential_1"
-	},
-/obj/effect/turf_decal/bordur/inverse,
-/turf/open/floor/plating/asphalt,
-/area/vtm)
+"kX" = (
+/obj/structure/closet/cabinet,
+/obj/effect/spawner/random/bedsheet/any/double,
+/obj/item/pillow/random,
+/obj/item/pillow/random,
+/turf/open/floor/carpet/darkpack/greengold,
+/area/vtm/interior/apartment/fishermanswharf)
 "kY" = (
 /obj/structure/flora/tree/jungle/small,
 /turf/open/misc/grass,
@@ -1678,7 +1847,7 @@
 	dir = 6
 	},
 /obj/effect/landmark/npcability,
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "ld" = (
 /obj/effect/landmark/npcwall,
@@ -1693,6 +1862,15 @@
 	},
 /turf/open/floor/carpet/darkpack,
 /area/vtm/interior/apartment/fishermanswharf)
+"lg" = (
+/obj/effect/turf_decal/bordur/corner{
+	dir = 8
+	},
+/obj/structure/parapet{
+	dir = 8
+	},
+/turf/open/floor/plating/sidewalk,
+/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "li" = (
 /obj/structure/chair/wood/darkpack{
 	dir = 8
@@ -1753,12 +1931,6 @@
 /obj/structure/roofstuff/alt2,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
-"lA" = (
-/obj/structure/curtain/bounty,
-/obj/effect/decal/wallpaper/red/low,
-/obj/structure/platform/lowwall/rich/window,
-/turf/open/floor/plating/rough,
-/area/vtm/interior/apartment/fishermanswharf)
 "lB" = (
 /obj/effect/turf_decal/siding/white{
 	dir = 4
@@ -1767,6 +1939,13 @@
 	dir = 4
 	},
 /turf/open/floor/wood/smooth/old,
+/area/vtm/interior/ghetto/fishermanswharf)
+"lC" = (
+/obj/structure/vampdoor/wood{
+	dir = 4;
+	lock_id = "ResLowEnd1"
+	},
+/turf/open/floor/city/toilet/large,
 /area/vtm/interior/ghetto/fishermanswharf)
 "lJ" = (
 /obj/machinery/light/small/directional/east,
@@ -1783,6 +1962,16 @@
 /obj/fake_platform/stone/easyclimb,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
+"lN" = (
+/obj/structure/vampdoor{
+	dir = 1;
+	lock_id = "ResHighEnd4"
+	},
+/obj/effect/turf_decal/siding/wood{
+	color = "#4a3925"
+	},
+/turf/open/floor/carpet/darkpack/purplegold,
+/area/vtm/interior/apartment/fishermanswharf)
 "lO" = (
 /obj/structure/table/wood,
 /obj/vampire_computer,
@@ -1809,25 +1998,29 @@
 "lW" = (
 /turf/closed/wall/vampwall/junk,
 /area/vtm/interior/ghetto/fishermanswharf)
-"ma" = (
-/obj/structure/closet/secure_closet/freezer/fridge/all_access,
-/obj/item/storage/box/ingredients/american,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/reagent_containers/condiment/milk,
-/obj/item/storage/box/donkpockets,
-/obj/item/food/pie/meatpie,
-/turf/open/floor/city/bacotell,
-/area/vtm/interior/ghetto/fishermanswharf)
-"mb" = (
-/obj/fake_platform/stone/double/noclimb,
-/obj/effect/turf_decal/weather/dirt{
-	dir = 4
+"lX" = (
+/obj/effect/turf_decal/siding/wood{
+	color = "#4a3925"
 	},
-/turf/open/misc/beach/vamp,
-/area/vtm/outside/northbeach)
+/obj/structure/vampdoor{
+	dir = 1;
+	lock_id = "ResHighEnd4"
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/apartment/fishermanswharf)
+"lY" = (
+/obj/structure/table/wood{
+	density = 0
+	},
+/obj/item/reagent_containers/cup/glass/mug{
+	pixel_x = -8
+	},
+/obj/item/paperwork{
+	icon_state = "docs_verified";
+	pixel_y = 15
+	},
+/turf/open/floor/carpet/darkpack,
+/area/vtm/interior/apartment/fishermanswharf)
 "mc" = (
 /obj/structure/rack/clothing_hanger{
 	pixel_y = 10
@@ -1853,6 +2046,14 @@
 "mi" = (
 /turf/open/floor/stone,
 /area/vtm/interior/shop)
+"mj" = (
+/obj/structure/chair/sofa/corp/corner{
+	dir = 4;
+	color = "#CD5C5C"
+	},
+/obj/machinery/light/prince/directional/north,
+/turf/open/floor/carpet/darkpack,
+/area/vtm/interior/apartment/fishermanswharf)
 "mk" = (
 /obj/machinery/light/small/directional/west,
 /obj/machinery/griddle,
@@ -1885,6 +2086,26 @@
 /obj/structure/closet/crate/dumpster,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
+"mu" = (
+/obj/structure/vampdoor/wood{
+	dir = 4;
+	lock_id = "ResHighEnd2"
+	},
+/obj/effect/turf_decal/siding/wood{
+	color = "#4a3925";
+	dir = 4
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/apartment/fishermanswharf)
+"mx" = (
+/obj/machinery/door/poddoor/shutters{
+	id = 80
+	},
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/apartment/fishermanswharf)
 "my" = (
 /obj/effect/turf_decal/bordur{
 	dir = 8
@@ -1899,28 +2120,12 @@
 /obj/fake_platform/stone,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
-"mG" = (
-/obj/item/toy/plush/shark,
-/obj/item/clothing/suit/hooded/hoodie,
-/obj/effect/spawner/random/bedsheet/any{
-	pixel_y = 1;
-	pixel_x = 5
-	},
-/obj/structure/closet/cabinet,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/interior/ghetto/fishermanswharf)
 "mH" = (
 /obj/item/mop,
 /obj/item/reagent_containers/cup/bucket,
 /obj/structure/table/wood,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
-"mK" = (
-/obj/transfer_point_vamp{
-	id = "residential_4"
-	},
-/turf/open/floor/plating/asphalt,
-/area/vtm)
 "mN" = (
 /obj/effect/turf_decal/siding/white{
 	color = "#434343";
@@ -1928,16 +2133,6 @@
 	},
 /obj/machinery/griddle,
 /turf/open/floor/city/bacotell,
-/area/vtm/interior/apartment/fishermanswharf)
-"mO" = (
-/obj/structure/bonfire/prelit{
-	density = 1
-	},
-/turf/open/misc/beach/vamp,
-/area/vtm/interior/caves/beach)
-"mP" = (
-/obj/structure/closet/cabinet,
-/turf/open/floor/wood/smooth/old,
 /area/vtm/interior/apartment/fishermanswharf)
 "mS" = (
 /obj/structure/table,
@@ -1950,14 +2145,6 @@
 /obj/machinery/light/prince/directional/north,
 /turf/open/floor/wood,
 /area/vtm/interior/apartment/fishermanswharf)
-"mV" = (
-/obj/machinery/light/small/directional/north,
-/obj/structure/closet/cabinet,
-/obj/item/clothing/shoes/jackboots,
-/obj/item/clothing/suit/costume/wellworn_shirt/graphic/ian,
-/obj/item/clothing/under/vampire/bouncer,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/interior/ghetto/fishermanswharf)
 "mX" = (
 /obj/effect/turf_decal/siding/wood{
 	color = "#4a3925";
@@ -1975,6 +2162,12 @@
 "ne" = (
 /turf/open/floor/carpet/darkpack/greengold,
 /area/vtm/interior/ghetto/fishermanswharf)
+"nj" = (
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 8
+	},
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "nk" = (
 /obj/machinery/light/small/directional/north,
 /obj/machinery/washing_machine{
@@ -1993,6 +2186,14 @@
 /obj/structure/table/wood,
 /turf/open/floor/carpet/darkpack/blacksilver,
 /area/vtm/interior/ghetto/fishermanswharf)
+"nn" = (
+/obj/transfer_point_vamp{
+	id = "residential_2"
+	},
+/turf/open/floor/plating/asphalt{
+	density = 1
+	},
+/area/vtm/outside/fishermanswharf)
 "np" = (
 /obj/structure/chair/sofa/corp/left{
 	color = "#50C878";
@@ -2022,6 +2223,16 @@
 	},
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/shop/gummaguts)
+"nw" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/obj/structure/coclock,
+/obj/structure/bed,
+/obj/effect/spawner/random/bedsheet/any,
+/obj/item/pillow/random,
+/turf/open/floor/carpet/darkpack/greengold,
+/area/vtm/interior/ghetto/fishermanswharf)
 "nx" = (
 /obj/structure/vampdoor/wood{
 	dir = 4
@@ -2057,6 +2268,12 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/apartment/fishermanswharf)
+"nD" = (
+/obj/effect/turf_decal/bordur/inverse,
+/turf/open/floor/plating/asphalt{
+	density = 1
+	},
+/area/vtm/outside/fishermanswharf)
 "nF" = (
 /obj/structure/bed,
 /obj/item/bedsheet/black,
@@ -2070,8 +2287,13 @@
 	dir = 1
 	},
 /obj/structure/city_map,
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
+"nI" = (
+/obj/effect/decal/cleanable/blood/oil/slippery,
+/obj/machinery/washing_machine,
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/apartment/fishermanswharf)
 "nJ" = (
 /obj/structure/table,
 /obj/item/newspaper{
@@ -2096,6 +2318,27 @@
 "nK" = (
 /turf/closed/wall/vampwall/rock,
 /area/vtm/interior/caves/beach)
+"nQ" = (
+/obj/effect/turf_decal/bordur,
+/obj/structure/parapet,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/outside/fishermanswharf/ghetto/rooftops)
+"nS" = (
+/obj/structure/parapet/corner{
+	dir = 8
+	},
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/outside/fishermanswharf)
+"nX" = (
+/obj/structure/closet/secure_closet/freezer/fridge/all_access,
+/obj/item/storage/box/ingredients/american,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/reagent_containers/condiment/milk,
+/turf/open/floor/city/plating_stone,
+/area/vtm/interior/apartment/fishermanswharf)
 "nY" = (
 /obj/structure/chair/sofa/corp/corner{
 	dir = 4;
@@ -2108,6 +2351,15 @@
 /obj/effect/landmark/npcwall,
 /turf/open/water/beach/vamp,
 /area/vtm/outside/northbeach)
+"oc" = (
+/obj/effect/turf_decal/bordur{
+	dir = 1
+	},
+/obj/structure/parapet{
+	dir = 1
+	},
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/outside/fishermanswharf)
 "oe" = (
 /turf/closed/wall/vampwall/rich/old,
 /area/vtm/interior/apartment/fishermanswharf)
@@ -2127,20 +2379,13 @@
 /turf/open/misc/grass,
 /area/vtm/outside/fishermanswharf/suburbs)
 "on" = (
-/obj/structure/closet/secure_closet/freezer/fridge/all_access,
-/obj/item/storage/box/ingredients/american,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/reagent_containers/condiment/milk,
-/obj/effect/turf_decal/siding/white{
-	dir = 4
+/obj/structure/parapet{
+	dir = 1
 	},
-/turf/open/floor/city/bacotell,
-/area/vtm/interior/ghetto/fishermanswharf)
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/outside/fishermanswharf)
 "or" = (
-/obj/structure/closet/crate/bin{
+/obj/structure/closet/crate/bin/undense{
 	pixel_x = -8
 	},
 /obj/machinery/light/small/directional/west,
@@ -2163,15 +2408,8 @@
 /obj/structure/table/countertop/teal,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/shop)
-"oA" = (
-/obj/machinery/light/prince/directional/north,
-/obj/structure/table/wood,
-/obj/effect/spawner/random/occult/artifact,
-/turf/open/floor/carpet/darkpack/blackgold,
-/area/vtm/interior/apartment/fishermanswharf)
 "oG" = (
-/obj/structure/platform/lowwall/rich/old,
-/turf/open/floor/plating/rough,
+/turf/open/misc/beach/vamp,
 /area/vtm/outside/fishermanswharf)
 "oI" = (
 /obj/structure/table,
@@ -2184,6 +2422,14 @@
 /obj/item/food/grown/chili,
 /obj/item/food/grown/garlic,
 /turf/open/floor/city/plating_stone,
+/area/vtm/interior/apartment/fishermanswharf)
+"oK" = (
+/obj/machinery/light/prince/directional/south,
+/obj/structure/chair/sofa/corp{
+	color = "#50C878";
+	dir = 1
+	},
+/turf/open/floor/wood/smooth/old,
 /area/vtm/interior/apartment/fishermanswharf)
 "oL" = (
 /obj/effect/turf_decal/bordur,
@@ -2204,6 +2450,16 @@
 "oQ" = (
 /obj/item/kirbyplants/darkpack/random,
 /turf/open/floor/wood,
+/area/vtm/interior/apartment/fishermanswharf)
+"oR" = (
+/obj/structure/vampdoor{
+	dir = 1;
+	lock_id = "ResHighEnd1"
+	},
+/obj/effect/turf_decal/siding/white{
+	color = "#636363"
+	},
+/turf/open/floor/city/plating_stone,
 /area/vtm/interior/apartment/fishermanswharf)
 "oS" = (
 /obj/structure/closet/secure_closet/freezer/commercial,
@@ -2242,12 +2498,6 @@
 /obj/effect/decal/wallpaper/paper,
 /turf/closed/wall/vampwall/rich/old,
 /area/vtm/interior/apartment/fishermanswharf)
-"pj" = (
-/obj/structure/vampdoor{
-	dir = 1
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/interior/apartment/fishermanswharf)
 "pl" = (
 /obj/effect/turf_decal/bordur{
 	dir = 5
@@ -2260,7 +2510,7 @@
 	dir = 4
 	},
 /obj/effect/decal/shadow,
-/turf/open/misc/dirt,
+/turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
 "pn" = (
 /obj/effect/turf_decal/bordur/corner{
@@ -2279,12 +2529,6 @@
 /obj/item/kirbyplants/darkpack/random,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/apartment/fishermanswharf)
-"px" = (
-/obj/effect/decal/coastline{
-	dir = 4
-	},
-/turf/open/misc/dirt,
-/area/vtm/outside/northbeach)
 "pz" = (
 /obj/structure/rack/clothing_hanger{
 	pixel_y = 10
@@ -2296,6 +2540,15 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
+"pB" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 6
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
+"pC" = (
+/turf/open/openspace,
+/area/vtm/outside/northbeach/ocean)
 "pD" = (
 /obj/effect/spawner/random/structure/billboard/darkpack,
 /turf/open/misc/grass,
@@ -2316,12 +2569,6 @@
 /obj/structure/table/glass,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
-"pL" = (
-/obj/effect/turf_decal/weather/dirt{
-	dir = 5
-	},
-/turf/open/misc/beach/vamp,
-/area/vtm/outside/northbeach)
 "pM" = (
 /turf/open/floor/city/plating_stone,
 /area/vtm/interior/apartment/fishermanswharf)
@@ -2348,6 +2595,15 @@
 /obj/machinery/light/small/directional/north,
 /turf/open/floor/wood,
 /area/vtm/interior/apartment/fishermanswharf)
+"pV" = (
+/obj/effect/turf_decal/bordur{
+	dir = 8
+	},
+/obj/structure/parapet{
+	dir = 8
+	},
+/turf/open/floor/plating/sidewalk,
+/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "pY" = (
 /obj/structure/spacevine,
 /turf/closed/wall/vampwall/rock,
@@ -2394,11 +2650,8 @@
 /turf/open/floor/plating/sidewalkalt,
 /area/vtm/outside/fishermanswharf/suburbs/rooftops)
 "qh" = (
-/obj/structure/railing,
 /obj/effect/turf_decal/bordur,
-/turf/open/floor/plating/sidewalk/old{
-	density = 1
-	},
+/turf/closed/wall/vampwall/rich,
 /area/vtm)
 "ql" = (
 /obj/structure/table/wood,
@@ -2423,7 +2676,13 @@
 /turf/open/floor/plating/sidewalkalt,
 /area/vtm/outside/fishermanswharf/suburbs/rooftops)
 "qr" = (
-/turf/open/floor/plating/sidewalk/old,
+/obj/effect/turf_decal/bordur{
+	dir = 8
+	},
+/obj/effect/turf_decal/crosswalk{
+	dir = 4
+	},
+/turf/open/floor/plating/asphalt,
 /area/vtm/outside/fishermanswharf/suburbs)
 "qt" = (
 /obj/effect/turf_decal/bordur/inverse{
@@ -2457,7 +2716,7 @@
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "qF" = (
 /obj/effect/turf_decal/siding/wood,
-/obj/structure/railing,
+/obj/structure/railing/wooden_fence,
 /obj/effect/landmark/npcwall,
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
@@ -2478,10 +2737,25 @@
 /obj/effect/landmark/npcability,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
+"qI" = (
+/obj/machinery/light/prince/directional/west,
+/obj/structure/table/wood,
+/obj/machinery/button/curtain{
+	id = "nw rich estate";
+	pixel_x = 8;
+	pixel_y = 8
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/apartment/fishermanswharf)
 "qJ" = (
 /obj/effect/decal/cleanable/litter,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
+"qM" = (
+/obj/effect/turf_decal/bordur,
+/obj/structure/parapet,
+/turf/open/floor/plating/sidewalk,
+/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "qU" = (
 /obj/effect/turf_decal/bordur{
 	dir = 4
@@ -2493,6 +2767,15 @@
 /obj/effect/turf_decal/bordur/corner/inverse,
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/fishermanswharf)
+"qY" = (
+/obj/effect/turf_decal/bordur{
+	dir = 4
+	},
+/obj/effect/turf_decal/crosswalk{
+	dir = 4
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
 "ra" = (
 /obj/effect/turf_decal/bordur{
 	dir = 1
@@ -2508,6 +2791,18 @@
 /obj/structure/table/countertop/teal,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/shop)
+"rh" = (
+/obj/structure/closet/secure_closet/freezer/fridge/all_access,
+/obj/item/storage/box/ingredients/american,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/reagent_containers/condiment/milk,
+/obj/item/storage/box/donkpockets,
+/obj/item/food/pie/meatpie,
+/turf/open/floor/city/bacotell,
+/area/vtm/interior/ghetto/fishermanswharf)
 "ri" = (
 /obj/item/kirbyplants/darkpack/random,
 /turf/open/floor/carpet/darkpack/blackgold,
@@ -2525,8 +2820,17 @@
 /obj/item/toy/beach_ball,
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
+"rr" = (
+/obj/effect/turf_decal/bordur/corner{
+	dir = 1
+	},
+/obj/structure/parapet{
+	dir = 4
+	},
+/turf/open/floor/plating/sidewalk,
+/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "rv" = (
-/obj/structure/closet/crate/bin,
+/obj/structure/closet/crate/bin/undense,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
 "ry" = (
@@ -2587,7 +2891,7 @@
 	dir = 5
 	},
 /obj/effect/landmark/npcability,
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "rR" = (
 /obj/effect/turf_decal/bordur/inverse{
@@ -2595,32 +2899,18 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/fishermanswharf)
-"rT" = (
-/obj/effect/turf_decal/siding/wood{
-	color = "#4a3925"
+"rS" = (
+/obj/structure/vampdoor/wood{
+	lock_id = "ResLowEnd1"
 	},
-/obj/structure/vampdoor{
-	dir = 1
-	},
-/turf/open/floor/carpet/darkpack,
-/area/vtm/interior/apartment/fishermanswharf)
-"rU" = (
-/obj/effect/decal/cleanable/trash,
-/obj/effect/turf_decal/weather/dirt{
-	dir = 4
-	},
-/turf/open/misc/beach/vamp,
-/area/vtm/outside/northbeach)
+/obj/effect/mapping_helpers/door/lock,
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/ghetto/fishermanswharf)
 "rV" = (
 /obj/effect/turf_decal/bordur{
 	dir = 1
 	},
-/obj/structure/railing{
-	dir = 1
-	},
-/turf/open/floor/plating/sidewalk/old{
-	density = 1
-	},
+/turf/closed/wall/vampwall/rich,
 /area/vtm)
 "sg" = (
 /obj/structure/table/wood,
@@ -2642,13 +2932,18 @@
 /obj/structure/table/wood,
 /turf/open/misc/grass,
 /area/vtm/outside/fishermanswharf/suburbs)
+"sn" = (
+/obj/effect/decal/wallpaper/paper/darkred,
+/obj/machinery/button/curtain{
+	id = "se rich estate";
+	pixel_x = 9;
+	pixel_y = -3
+	},
+/turf/closed/wall/vampwall/rich/old,
+/area/vtm/interior/apartment/fishermanswharf)
 "sp" = (
 /turf/closed/wall/vampwall/junk,
 /area/vtm/interior/shop)
-"sq" = (
-/obj/effect/decal/cleanable/blood/oil/slippery,
-/turf/open/floor/plating/asphalt,
-/area/vtm/interior/apartment/fishermanswharf)
 "sr" = (
 /obj/structure/railing{
 	dir = 8
@@ -2672,6 +2967,17 @@
 /obj/structure/spacevine,
 /turf/closed/wall/vampwall/rock,
 /area/vtm/interior/caves/beach)
+"sy" = (
+/obj/effect/turf_decal/darkpack/grass,
+/obj/effect/turf_decal/darkpack/grass/corner{
+	dir = 8
+	},
+/obj/effect/turf_decal/darkpack/grass/corner{
+	dir = 3
+	},
+/obj/machinery/light/floor,
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "sz" = (
 /obj/structure/roofstuff/alt1,
 /turf/open/floor/plating/sidewalk/poor,
@@ -2712,11 +3018,6 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
-"sQ" = (
-/obj/effect/decal/wallpaper/red/low,
-/obj/structure/platform/lowwall/rich/old,
-/turf/open/floor/plating/rough,
-/area/vtm/interior/apartment/fishermanswharf)
 "sR" = (
 /turf/open/openspace,
 /area/vtm/outside/fishermanswharf/suburbs/rooftops)
@@ -2724,22 +3025,12 @@
 /obj/machinery/light/small/directional/south,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/ghetto)
-"sY" = (
-/obj/structure/bath{
-	pixel_y = 8
-	},
-/turf/open/floor/city/plating_stone,
-/area/vtm/interior/ghetto/fishermanswharf)
 "tb" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 6
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
-"tc" = (
-/obj/effect/turf_decal/weather/dirt,
-/turf/open/misc/beach/vamp,
-/area/vtm/outside/northbeach)
 "tg" = (
 /obj/effect/turf_decal/bordur{
 	dir = 1
@@ -2759,9 +3050,12 @@
 /area/vtm/outside/fishermanswharf)
 "tm" = (
 /obj/effect/turf_decal/bordur{
-	dir = 1
+	dir = 9
 	},
-/turf/open/floor/plating/sidewalk/old,
+/obj/effect/turf_decal/bordur{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
 /area/vtm/outside/fishermanswharf/suburbs)
 "tn" = (
 /obj/structure/chair/plastic{
@@ -2776,11 +3070,12 @@
 /obj/machinery/light/floor/lamppost/sidewalk,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/suburbs)
-"tv" = (
-/obj/structure/curtain/bounty,
-/obj/structure/platform/lowwall/rich/old/window,
-/turf/open/floor/plating/rough,
-/area/vtm/interior/apartment/fishermanswharf)
+"tw" = (
+/obj/structure/bonfire/prelit/alt2,
+/turf/open/misc/beach/vamp{
+	density = 1
+	},
+/area/vtm/interior/caves/beach)
 "ty" = (
 /obj/structure/table/wood,
 /obj/vampire_computer,
@@ -2802,6 +3097,10 @@
 	},
 /turf/open/water/beach/vamp/deep,
 /area/vtm/outside/northbeach/ocean)
+"tC" = (
+/obj/machinery/hydroponics/soil/rich,
+/turf/open/misc/grass,
+/area/vtm/outside/fishermanswharf/suburbs)
 "tD" = (
 /obj/effect/turf_decal/bordur,
 /turf/open/floor/plating/sidewalk,
@@ -2816,17 +3115,18 @@
 /obj/structure/fluff/beach_umbrella/science,
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
-"tK" = (
-/obj/structure/chair/comfy/darkpack{
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/blackgold,
-/area/vtm/interior/apartment/fishermanswharf)
+"tJ" = (
+/obj/structure/closet/crate/dumpster,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/interior/ghetto/fishermanswharf)
 "tL" = (
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
 "tQ" = (
 /obj/effect/turf_decal/siding/wood{
+	dir = 5
+	},
+/obj/structure/parapet{
 	dir = 5
 	},
 /turf/open/floor/wood/old,
@@ -2835,6 +3135,18 @@
 /obj/machinery/light/small/directional/south,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/ghetto/fishermanswharf)
+"tY" = (
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 4
+	},
+/obj/effect/turf_decal/darkpack/grass/corner{
+	dir = 1
+	},
+/obj/effect/turf_decal/darkpack/grass/corner{
+	dir = 3
+	},
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "uf" = (
 /obj/structure/toilet{
 	dir = 4;
@@ -2846,19 +3158,18 @@
 /obj/effect/decal/support,
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
+"uh" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 5
+	},
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
 "uj" = (
 /turf/open/misc/grass,
 /area/vtm/outside/fishermanswharf/ghetto)
-"uk" = (
-/obj/structure/closet/secure_closet/freezer/fridge/all_access,
-/obj/item/storage/box/ingredients/american,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/reagent_containers/condiment/milk,
-/turf/open/floor/city/bacotell,
-/area/vtm/interior/ghetto/fishermanswharf)
 "ur" = (
 /obj/structure/table/wood,
 /obj/item/flashlight/lamp/green,
@@ -2886,11 +3197,6 @@
 	dir = 8
 	},
 /area/vtm/outside/northbeach)
-"uA" = (
-/obj/structure/closet/cabinet,
-/obj/effect/spawner/random/bedsheet,
-/turf/open/floor/carpet/darkpack/blackgold,
-/area/vtm/interior/apartment/fishermanswharf)
 "uC" = (
 /obj/effect/turf_decal/asphaltline/alt{
 	dir = 8
@@ -2928,26 +3234,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
-"uO" = (
-/obj/structure/table,
-/obj/item/reagent_containers/cup/glass/bottle/wine{
-	pixel_x = -10;
-	pixel_y = 18
-	},
-/obj/item/reagent_containers/cup/glass/drinkingglass/wine_glass{
-	pixel_y = 9;
-	pixel_x = 1
-	},
-/obj/item/reagent_containers/cup/glass/drinkingglass/wine_glass{
-	pixel_x = 8;
-	pixel_y = 7
-	},
-/obj/item/reagent_containers/cup/glass/drinkingglass/wine_glass{
-	pixel_x = 1;
-	pixel_y = 2
-	},
-/turf/open/floor/city/plating_stone,
-/area/vtm/interior/apartment/fishermanswharf)
 "uP" = (
 /obj/structure/table/wood,
 /turf/open/floor/wood,
@@ -2971,20 +3257,6 @@
 "uX" = (
 /turf/open/floor/carpet/darkpack/orangesilver,
 /area/vtm/interior/ghetto/fishermanswharf)
-"uY" = (
-/obj/structure/chair/sofa/corp/right{
-	dir = 4;
-	color = "#CD5C5C"
-	},
-/turf/open/floor/carpet/darkpack/blackgold,
-/area/vtm/interior/apartment/fishermanswharf)
-"uZ" = (
-/obj/structure/bath{
-	pixel_y = 10
-	},
-/obj/machinery/shower/directional/south,
-/turf/open/floor/plating/sidewalk/rich,
-/area/vtm/interior/apartment/fishermanswharf)
 "vd" = (
 /turf/open/floor/carpet/darkpack/purplegold,
 /area/vtm/interior/apartment/fishermanswharf)
@@ -2997,6 +3269,9 @@
 /area/vtm/interior/apartment/fishermanswharf)
 "vl" = (
 /obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/obj/structure/parapet{
 	dir = 4
 	},
 /turf/open/floor/wood/old,
@@ -3024,6 +3299,17 @@
 "vw" = (
 /turf/open/floor/carpet/darkpack/cyan,
 /area/vtm/interior/apartment/fishermanswharf)
+"vy" = (
+/obj/machinery/shower/directional/south,
+/obj/structure/bath/sabbatbath{
+	name = "Bathtub";
+	desc = "A tub large enough to comfortably soak in. Relaxing!"
+	},
+/obj/structure/curtain{
+	opaque_closed = 1
+	},
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/interior/apartment/fishermanswharf)
 "vz" = (
 /obj/effect/decal/wallpaper/red,
 /turf/closed/wall/vampwall/rich,
@@ -3033,8 +3319,10 @@
 /turf/open/floor/carpet/darkpack/blackgold,
 /area/vtm/interior/apartment/fishermanswharf)
 "vC" = (
-/obj/structure/platform/lowwall/rich/old,
-/turf/open/floor/plating/rough,
+/obj/structure/parapet{
+	dir = 1
+	},
+/turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
 "vD" = (
 /obj/effect/landmark/npcwall,
@@ -3123,6 +3411,15 @@
 /obj/structure/hedge,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/suburbs)
+"wf" = (
+/obj/effect/turf_decal/bordur{
+	dir = 10
+	},
+/obj/structure/parapet/corner{
+	dir = 8
+	},
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/outside/fishermanswharf)
 "wj" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 1
@@ -3163,9 +3460,7 @@
 /area/vtm/interior/apartment/fishermanswharf)
 "wv" = (
 /obj/effect/turf_decal/bordur/inverse,
-/turf/open/floor/plating/asphalt{
-	density = 1
-	},
+/turf/closed/wall/vampwall/rich,
 /area/vtm)
 "wy" = (
 /obj/structure/railing{
@@ -3173,6 +3468,18 @@
 	},
 /turf/open/floor/wood/rough,
 /area/vtm/outside/northbeach)
+"wE" = (
+/obj/effect/turf_decal/siding/white{
+	color = "#434343";
+	dir = 8
+	},
+/obj/structure/vampdoor{
+	dir = 8;
+	lock_id = "ResHighEnd3"
+	},
+/obj/effect/mapping_helpers/door/lock,
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/apartment/fishermanswharf)
 "wH" = (
 /obj/machinery/washing_machine{
 	pixel_x = -4;
@@ -3215,12 +3522,28 @@
 /obj/machinery/light/directional/west,
 /turf/open/floor/stone,
 /area/vtm/interior/shop)
+"wR" = (
+/obj/machinery/light/small/directional/west,
+/obj/machinery/washing_machine,
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/apartment/fishermanswharf)
 "wU" = (
 /obj/structure/chair/sofa/right/brown{
 	dir = 1
 	},
 /turf/open/floor/carpet/darkpack/blackgold,
 /area/vtm/interior/ghetto/fishermanswharf)
+"wW" = (
+/obj/structure/vampdoor{
+	dir = 1;
+	lock_id = "ResHighEnd1"
+	},
+/obj/effect/turf_decal/siding/white{
+	dir = 1;
+	color = "#636363"
+	},
+/turf/open/floor/carpet/darkpack/blackgold,
+/area/vtm/interior/apartment/fishermanswharf)
 "xb" = (
 /turf/closed/wall/vampwall/rock,
 /area/vtm)
@@ -3232,10 +3555,6 @@
 /obj/effect/turf_decal/bordur/corner,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/ghetto)
-"xf" = (
-/obj/machinery/light/prince/directional/south,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/interior/apartment/fishermanswharf)
 "xg" = (
 /obj/structure/table/wood,
 /obj/structure/fluff/tv/nature{
@@ -3254,10 +3573,6 @@
 "xm" = (
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
-"xn" = (
-/obj/structure/chair/sofa/city_bench/wood/left,
-/turf/open/misc/grass,
-/area/vtm/outside/fishermanswharf/suburbs)
 "xp" = (
 /obj/structure/railing{
 	dir = 8
@@ -3269,17 +3584,10 @@
 /obj/effect/turf_decal/bordur,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/suburbs)
-"xs" = (
-/obj/structure/bed,
-/obj/effect/spawner/random/bedsheet,
-/turf/open/floor/carpet/darkpack/purplegold,
-/area/vtm/interior/apartment/fishermanswharf)
-"xu" = (
-/obj/transfer_point_vamp{
-	id = "residential_3"
-	},
+"xx" = (
+/obj/structure/extinguisher_cabinet/directional/north,
 /turf/open/floor/plating/asphalt,
-/area/vtm)
+/area/vtm/interior/apartment/fishermanswharf)
 "xy" = (
 /obj/effect/decal/shadow,
 /turf/open/water/beach/vamp,
@@ -3296,6 +3604,12 @@
 "xE" = (
 /turf/closed/wall/vampwall/rock,
 /area/vtm/outside/fishermanswharf)
+"xG" = (
+/obj/structure/closet/cabinet,
+/obj/item/pillow/random,
+/obj/item/pillow/random,
+/turf/open/floor/carpet/darkpack/blackgold,
+/area/vtm/interior/apartment/fishermanswharf)
 "xH" = (
 /obj/structure/table/wood,
 /obj/structure/fluff/tv/nature{
@@ -3367,16 +3681,6 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/ghetto)
-"xY" = (
-/obj/effect/turf_decal/siding/white{
-	dir = 1
-	},
-/obj/structure/bath{
-	pixel_y = 10
-	},
-/obj/machinery/shower/directional/west,
-/turf/open/floor/city/plating_stone,
-/area/vtm/interior/ghetto/fishermanswharf)
 "yb" = (
 /obj/effect/decal/cleanable/cardboard,
 /obj/effect/decal/cleanable/cardboard,
@@ -3390,6 +3694,30 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
+"yc" = (
+/obj/effect/turf_decal/siding/white{
+	color = "#434343";
+	dir = 1
+	},
+/obj/structure/vampdoor/wood{
+	lock_id = "ResHighEnd3"
+	},
+/obj/effect/mapping_helpers/door/access/claimable,
+/obj/effect/mapping_helpers/door/lock,
+/turf/open/floor/wood,
+/area/vtm/interior/apartment/fishermanswharf)
+"yd" = (
+/obj/structure/vampdoor{
+	dir = 8;
+	lock_id = "ResHighEnd1"
+	},
+/obj/effect/turf_decal/siding/white{
+	dir = 8;
+	color = "#636363"
+	},
+/obj/effect/mapping_helpers/door/lock,
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/apartment/fishermanswharf)
 "ye" = (
 /obj/structure/chair/sofa/city_bench/metal/right{
 	dir = 4
@@ -3398,11 +3726,15 @@
 /area/vtm/outside/northbeach)
 "yf" = (
 /obj/structure/barrels/rand/plural,
-/obj/effect/turf_decal/weather/dirt{
-	dir = 6
-	},
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
+"yg" = (
+/obj/structure/bookcase/random/nonfiction{
+	pixel_y = 22;
+	density = 0
+	},
+/turf/open/floor/carpet/darkpack/blackgold,
+/area/vtm/interior/apartment/fishermanswharf)
 "yi" = (
 /obj/item/knife/kitchen{
 	pixel_y = 5;
@@ -3427,15 +3759,6 @@
 	},
 /turf/open/floor/city/plating_stone,
 /area/vtm/interior/apartment/fishermanswharf)
-"yj" = (
-/obj/effect/turf_decal/bordur{
-	dir = 1
-	},
-/obj/structure/railing{
-	dir = 1
-	},
-/turf/open/floor/plating/sidewalk/old,
-/area/vtm/outside/fishermanswharf)
 "yn" = (
 /obj/effect/turf_decal/bordur/inverse,
 /turf/open/floor/plating/sidewalk,
@@ -3480,11 +3803,6 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
-"yy" = (
-/obj/structure/bed,
-/obj/effect/spawner/random/bedsheet,
-/turf/open/floor/carpet/darkpack/greengold,
-/area/vtm/interior/apartment/fishermanswharf)
 "yC" = (
 /obj/structure/hedge,
 /obj/structure/flora/bush/flowers_br/style_random,
@@ -3512,11 +3830,32 @@
 /obj/machinery/griddle,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/apartment/fishermanswharf)
-"yP" = (
-/turf/open/floor/iron/stairs/right{
-	dir = 8
+"yJ" = (
+/obj/structure/vampdoor{
+	dir = 4;
+	lock_id = "ResHighEnd2"
 	},
+/obj/effect/turf_decal/siding/wood{
+	color = "#4a3925";
+	dir = 4
+	},
+/obj/effect/mapping_helpers/door/lock,
+/turf/open/floor/plating/asphalt,
 /area/vtm/interior/apartment/fishermanswharf)
+"yK" = (
+/obj/structure/bath/sabbatbath{
+	name = "Bathtub";
+	desc = "A tub large enough to comfortably soak in. Relaxing!"
+	},
+/obj/machinery/shower/directional/west,
+/obj/structure/curtain{
+	opaque_closed = 1
+	},
+/turf/open/floor/city/clinic,
+/area/vtm/interior/apartment/fishermanswharf)
+"yL" = (
+/turf/closed/wall/vampwall/rich,
+/area/vtm/outside/northbeach/ocean)
 "yS" = (
 /obj/effect/decal/wallpaper/light,
 /turf/closed/wall/vampwall/junk,
@@ -3533,6 +3872,10 @@
 	dir = 4
 	},
 /turf/open/floor/wood,
+/area/vtm/interior/apartment/fishermanswharf)
+"yW" = (
+/obj/machinery/light/prince/directional/west,
+/turf/open/floor/carpet/darkpack/cyan,
 /area/vtm/interior/apartment/fishermanswharf)
 "yY" = (
 /obj/structure/platform/lowwall/junk/window,
@@ -3552,18 +3895,6 @@
 /obj/machinery/hydroponics/soil,
 /turf/open/misc/dirt,
 /area/vtm/outside/fishermanswharf/ghetto)
-"zf" = (
-/obj/structure/closet/cabinet,
-/obj/effect/spawner/random/bedsheet,
-/obj/effect/spawner/random/bedsheet,
-/obj/item/toy/plush/shark,
-/obj/item/toy/plush/beeplushie,
-/obj/item/clothing/suit/jacket/miljacket,
-/obj/item/clothing/under/vampire/turtleneck_skirt/black,
-/obj/item/clothing/under/vampire/suit/female,
-/obj/item/clothing/neck/vampire/scarf/red,
-/turf/open/floor/carpet/darkpack/purplegold,
-/area/vtm/interior/apartment/fishermanswharf)
 "zi" = (
 /turf/closed/wall/vampwall/rich,
 /area/vtm/interior)
@@ -3577,6 +3908,14 @@
 	},
 /turf/open/water/beach/vamp/deep,
 /area/vtm/outside/northbeach/ocean)
+"zn" = (
+/obj/structure/platform/lowwall/rich/window,
+/obj/structure/curtain/cloth/fancy/mechanical/luxurious{
+	id = "nw rich estate";
+	pixel_y = 15
+	},
+/turf/open/floor/plating/rough,
+/area/vtm/interior/apartment/fishermanswharf)
 "zo" = (
 /obj/effect/decal/shadow,
 /turf/open/misc/beach/vamp,
@@ -3611,15 +3950,6 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
-"zw" = (
-/obj/effect/turf_decal/siding/wood{
-	color = "#4a3925"
-	},
-/obj/structure/vampdoor{
-	dir = 1
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/interior/apartment/fishermanswharf)
 "zy" = (
 /obj/effect/turf_decal/bordur,
 /turf/open/floor/plating/sidewalk/poor,
@@ -3628,6 +3958,17 @@
 /obj/structure/closet/crate/wooden/communitygardens/tools,
 /turf/open/misc/grass,
 /area/vtm/outside/fishermanswharf/ghetto)
+"zD" = (
+/obj/item/toy/plush/shark,
+/obj/item/clothing/suit/hooded/hoodie,
+/obj/effect/spawner/random/bedsheet/any{
+	pixel_y = 1;
+	pixel_x = 5
+	},
+/obj/structure/closet/cabinet,
+/obj/item/pillow/random,
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/ghetto/fishermanswharf)
 "zE" = (
 /obj/machinery/light/small/directional/east,
 /turf/open/floor/plating/sidewalk,
@@ -3642,10 +3983,6 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
-"zJ" = (
-/obj/effect/decal/wallpaper/paper/stripe,
-/turf/closed/wall/vampwall/rich/old,
-/area/vtm/interior/apartment/fishermanswharf)
 "zK" = (
 /obj/structure/chair/darkpack/green{
 	dir = 1;
@@ -3673,6 +4010,15 @@
 /obj/effect/landmark/npcability,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
+"zU" = (
+/obj/machinery/light/small/directional/north,
+/obj/structure/closet/cabinet,
+/obj/item/clothing/shoes/jackboots,
+/obj/item/clothing/suit/costume/wellworn_shirt/graphic/ian,
+/obj/item/clothing/under/vampire/bouncer,
+/obj/item/pillow/random,
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/ghetto/fishermanswharf)
 "zV" = (
 /obj/structure/railing{
 	dir = 4
@@ -3698,6 +4044,18 @@
 	},
 /turf/open/misc/beach/vamp,
 /area/vtm/interior/caves/beach)
+"Ak" = (
+/obj/structure/vampdoor{
+	dir = 1;
+	lock_id = "ResHighEnd4"
+	},
+/obj/effect/turf_decal/siding/white{
+	color = "#434343";
+	dir = 1
+	},
+/obj/effect/mapping_helpers/door/lock,
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/apartment/fishermanswharf)
 "Al" = (
 /obj/machinery/light/prince/directional/north,
 /obj/machinery/oven/range,
@@ -3735,6 +4093,13 @@
 	},
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/shop/gummaguts)
+"Az" = (
+/obj/effect/turf_decal/bordur{
+	dir = 6
+	},
+/obj/structure/parapet/corner,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "AA" = (
 /obj/structure/chair/wood/darkpack{
 	dir = 1
@@ -3743,6 +4108,9 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
 "AB" = (
+/obj/structure/parapet{
+	dir = 1
+	},
 /turf/open/floor/iron/stairs/left{
 	dir = 8
 	},
@@ -3755,6 +4123,20 @@
 /area/vtm/interior/shop/gummaguts)
 "AH" = (
 /turf/open/floor/wood/ornate,
+/area/vtm/interior/apartment/fishermanswharf)
+"AM" = (
+/obj/structure/table/wood,
+/obj/effect/decal/wallpaper/stone/low,
+/obj/structure/platform/lowwall/rich/old,
+/obj/machinery/reagentgrinder/kitchen{
+	pixel_x = -104;
+	pixel_y = 18
+	},
+/obj/machinery/processor{
+	pixel_x = 0;
+	pixel_y = 12
+	},
+/turf/open/floor/plating/rough,
 /area/vtm/interior/apartment/fishermanswharf)
 "AN" = (
 /obj/structure/chair/wood/darkpack,
@@ -3779,13 +4161,35 @@
 /obj/effect/decal/wallpaper/paper/darkred,
 /turf/closed/wall/vampwall/rich/old,
 /area/vtm/interior/apartment/fishermanswharf)
+"AS" = (
+/obj/structure/table{
+	density = 0
+	},
+/obj/item/reagent_containers/cup/glass/bottle/wine{
+	pixel_x = -10;
+	pixel_y = 18
+	},
+/obj/item/reagent_containers/cup/glass/drinkingglass/wine_glass{
+	pixel_y = 9;
+	pixel_x = 1
+	},
+/obj/item/reagent_containers/cup/glass/drinkingglass/wine_glass{
+	pixel_x = 8;
+	pixel_y = 7
+	},
+/obj/item/reagent_containers/cup/glass/drinkingglass/wine_glass{
+	pixel_x = 1;
+	pixel_y = 2
+	},
+/turf/open/floor/city/plating_stone,
+/area/vtm/interior/apartment/fishermanswharf)
 "AT" = (
 /obj/structure/dresser,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/apartment/fishermanswharf)
 "AU" = (
 /obj/effect/turf_decal/bordur,
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "AV" = (
 /turf/open/floor/iron/stairs/medium,
@@ -3848,6 +4252,10 @@
 /obj/effect/decal/wallpaper/light/low,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/ghetto/fishermanswharf)
+"Bp" = (
+/obj/structure/closet/crate/bin/undense,
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "Bq" = (
 /obj/effect/decal/cleanable/cardboard,
 /obj/effect/decal/cleanable/garbage,
@@ -3879,6 +4287,20 @@
 "BE" = (
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/ghetto/fishermanswharf)
+"BH" = (
+/turf/open/floor/iron/stairs{
+	dir = 8
+	},
+/area/vtm/outside/northbeach)
+"BI" = (
+/obj/effect/turf_decal/bordur/corner{
+	dir = 4
+	},
+/obj/structure/parapet{
+	dir = 6
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "BK" = (
 /obj/structure/chair/comfy/darkpack{
 	color = "#FFECD5";
@@ -3901,16 +4323,6 @@
 /obj/effect/turf_decal/bordur/inverse,
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/fishermanswharf)
-"BV" = (
-/obj/structure/closet/secure_closet/freezer/fridge/all_access,
-/obj/item/storage/box/ingredients/american,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/storage/box/ingredients/wildcard,
-/obj/item/reagent_containers/condiment/milk,
-/turf/open/floor/city/plating_stone,
-/area/vtm/interior/apartment/fishermanswharf)
 "BW" = (
 /obj/effect/decal/coastline/corner{
 	dir = 4
@@ -3925,10 +4337,10 @@
 /area/vtm/interior/ghetto/fishermanswharf)
 "BY" = (
 /obj/effect/turf_decal/bordur/corner,
-/obj/structure/railing{
-	dir = 8
+/obj/structure/parapet/low{
+	dir = 10
 	},
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "Ca" = (
 /obj/effect/turf_decal/bordur/corner{
@@ -3963,12 +4375,17 @@
 	},
 /turf/open/floor/carpet/darkpack/blacksilver,
 /area/vtm/interior/ghetto/fishermanswharf)
-"Ci" = (
-/obj/structure/vampdoor/wood{
-	dir = 4
+"Ch" = (
+/obj/structure/vampdoor{
+	dir = 8;
+	lock_id = "ResHighEnd1"
 	},
-/turf/open/floor/city/toilet/large,
-/area/vtm/interior/ghetto/fishermanswharf)
+/obj/effect/turf_decal/siding/white{
+	color = "#434343";
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/blackgold,
+/area/vtm/interior/apartment/fishermanswharf)
 "Cj" = (
 /obj/effect/turf_decal/siding/white{
 	dir = 1
@@ -4067,7 +4484,19 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
+"CM" = (
+/obj/structure/vampdoor{
+	dir = 8;
+	lock_id = "ResHighEnd3"
+	},
+/obj/effect/turf_decal/siding/white{
+	color = "#636363";
+	dir = 8
+	},
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/interior/apartment/fishermanswharf)
 "CN" = (
+/obj/structure/parapet,
 /turf/open/floor/iron/stairs/right{
 	dir = 8
 	},
@@ -4083,12 +4512,6 @@
 /obj/machinery/light/floor/lamppost/sidewalk,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/suburbs)
-"CT" = (
-/obj/effect/turf_decal/weather/dirt{
-	dir = 6
-	},
-/turf/open/misc/dirt,
-/area/vtm/outside/northbeach)
 "CU" = (
 /obj/structure/fluff/tram_rail{
 	dir = 4;
@@ -4096,6 +4519,9 @@
 	pixel_y = 8
 	},
 /obj/effect/turf_decal/bordur/end,
+/obj/structure/table{
+	alpha = 0
+	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/northbeach)
 "CW" = (
@@ -4111,16 +4537,19 @@
 /obj/effect/decal/wallpaper/paper/rich,
 /turf/closed/wall/vampwall/rich/old,
 /area/vtm/interior/apartment/fishermanswharf)
-"Da" = (
-/obj/effect/turf_decal/weather/dirt{
-	dir = 1
-	},
-/turf/open/misc/beach/vamp,
-/area/vtm/outside/northbeach)
 "De" = (
 /obj/structure/stairs/ramp/west,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
+"Df" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 9
+	},
+/obj/effect/turf_decal/bordur{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
 "Di" = (
 /obj/effect/landmark/npcbeacon,
 /obj/effect/decal/cleanable/cardboard,
@@ -4130,6 +4559,10 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
+"Dj" = (
+/obj/machinery/light/floor/lamppost/sidewalk,
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/outside/fishermanswharf)
 "Dp" = (
 /obj/effect/turf_decal/bordur,
 /obj/effect/turf_decal/bordur{
@@ -4137,6 +4570,9 @@
 	},
 /obj/structure/fluff/tram_rail{
 	pixel_y = 8
+	},
+/obj/structure/table{
+	alpha = 0
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/northbeach)
@@ -4176,16 +4612,12 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
-"Dy" = (
-/obj/structure/table/wood,
-/obj/effect/decal/wallpaper/stone/low,
-/obj/structure/platform/lowwall/rich/old,
-/obj/machinery/reagentgrinder/kitchen{
-	pixel_x = 4;
-	pixel_y = 10
+"Dx" = (
+/obj/effect/turf_decal/crosswalk{
+	dir = 4
 	},
-/turf/open/floor/plating/rough,
-/area/vtm/interior/apartment/fishermanswharf)
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
 "Dz" = (
 /obj/structure/spacevine,
 /turf/closed/wall/vampwall/rock,
@@ -4195,6 +4627,11 @@
 /obj/structure/platform/lowwall/rich/old,
 /obj/structure/sink/basin/directional/east,
 /turf/open/floor/plating/rough,
+/area/vtm/interior/apartment/fishermanswharf)
+"DC" = (
+/obj/structure/bed/double,
+/obj/effect/spawner/random/bedsheet/any/double,
+/turf/open/floor/carpet/darkpack/cyan,
 /area/vtm/interior/apartment/fishermanswharf)
 "DD" = (
 /obj/effect/turf_decal/siding/wood{
@@ -4217,6 +4654,16 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/fishermanswharf/ghetto)
+"DJ" = (
+/obj/effect/turf_decal/siding/wood{
+	color = "#4a3925"
+	},
+/obj/structure/vampdoor{
+	dir = 1;
+	lock_id = "ResHighEnd3"
+	},
+/turf/open/floor/carpet/darkpack,
+/area/vtm/interior/apartment/fishermanswharf)
 "DK" = (
 /obj/structure/table,
 /obj/machinery/microwave{
@@ -4254,6 +4701,14 @@
 /obj/item/toy/plush/horse,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
+"Eb" = (
+/obj/structure/platform/lowwall/rich/old/window,
+/obj/structure/curtain/cloth/fancy/mechanical/luxurious{
+	id = "sw rich estate";
+	pixel_y = 15
+	},
+/turf/open/floor/plating/rough,
+/area/vtm/interior/apartment/fishermanswharf)
 "Ec" = (
 /obj/structure/table/wood,
 /obj/structure/fluff/tv/analog{
@@ -4294,7 +4749,7 @@
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/ghetto)
 "Eq" = (
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "Es" = (
 /obj/effect/turf_decal/bordur/corner{
@@ -4322,6 +4777,13 @@
 	},
 /turf/open/floor/city/clinic,
 /area/vtm/interior/apartment/fishermanswharf)
+"EA" = (
+/obj/structure/bookcase/random/nonfiction{
+	pixel_y = 22;
+	density = 0
+	},
+/turf/open/floor/carpet/darkpack/cyan,
+/area/vtm/interior/apartment/fishermanswharf)
 "EB" = (
 /obj/effect/turf_decal/bordur{
 	dir = 4
@@ -4340,6 +4802,15 @@
 /obj/machinery/light/small/directional/north,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/ghetto/fishermanswharf)
+"EE" = (
+/obj/effect/turf_decal/bordur/inverse,
+/obj/transfer_point_vamp{
+	id = "residential_1"
+	},
+/turf/open/floor/plating/asphalt{
+	density = 1
+	},
+/area/vtm/outside/fishermanswharf)
 "EK" = (
 /obj/machinery/light/small/directional/south,
 /obj/structure/table,
@@ -4350,6 +4821,22 @@
 /obj/item/paper_bin,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
+"EL" = (
+/obj/structure/bed/double,
+/obj/effect/spawner/random/bedsheet/any/double,
+/turf/open/floor/carpet/darkpack/greengold,
+/area/vtm/interior/apartment/fishermanswharf)
+"EM" = (
+/obj/structure/bath/sabbatbath{
+	name = "Bathtub";
+	desc = "A tub large enough to comfortably soak in. Relaxing!"
+	},
+/obj/machinery/shower/directional/east,
+/obj/structure/curtain{
+	opaque_closed = 1
+	},
+/turf/open/floor/city/toilet/large,
+/area/vtm/interior/apartment/fishermanswharf)
 "EO" = (
 /obj/structure/vampfence/rich,
 /turf/open/misc/grass,
@@ -4377,6 +4864,17 @@
 /obj/machinery/griddle,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/ghetto/fishermanswharf)
+"EZ" = (
+/obj/machinery/shower/directional/west,
+/obj/structure/bath/sabbatbath{
+	name = "Bathtub";
+	desc = "A tub large enough to comfortably soak in. Relaxing!"
+	},
+/obj/structure/curtain{
+	opaque_closed = 1
+	},
+/turf/open/floor/city/toilet/large,
+/area/vtm/interior/ghetto/fishermanswharf)
 "Fa" = (
 /obj/effect/decal/shadow,
 /turf/open/water/beach/vamp/deep,
@@ -4387,16 +4885,17 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/suburbs)
-"Fe" = (
-/obj/structure/closet/cabinet,
-/turf/open/floor/carpet/darkpack/purplegold,
-/area/vtm/interior/apartment/fishermanswharf)
 "Fj" = (
 /turf/open/misc/dirt,
 /area/vtm/interior/caves/ghetto)
 "Fk" = (
-/obj/effect/turf_decal/bordur,
-/turf/open/floor/plating/sidewalk/old,
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 10
+	},
+/obj/effect/turf_decal/bordur{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
 /area/vtm/outside/fishermanswharf/suburbs)
 "Fm" = (
 /obj/structure/railing{
@@ -4424,9 +4923,6 @@
 /area/vtm/interior/ghetto/fishermanswharf)
 "Fw" = (
 /obj/structure/barrels,
-/obj/effect/turf_decal/weather/dirt{
-	dir = 4
-	},
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
 "Fx" = (
@@ -4444,6 +4940,12 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
+"FA" = (
+/obj/structure/parapet{
+	dir = 8
+	},
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/outside/fishermanswharf)
 "FD" = (
 /obj/structure/chair/wood/darkpack{
 	dir = 1;
@@ -4472,12 +4974,6 @@
 /obj/effect/landmark/npcactivity,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
-"FJ" = (
-/obj/effect/decal/cleanable/trash,
-/obj/effect/decal/cleanable/trash,
-/obj/effect/decal/cleanable/garbage,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/interior/ghetto/fishermanswharf)
 "FN" = (
 /obj/effect/decal/wallpaper/paper/darkred/low,
 /obj/structure/table,
@@ -4490,10 +4986,6 @@
 	dir = 10
 	},
 /turf/open/floor/plating/sidewalk/old,
-/area/vtm/interior/apartment/fishermanswharf)
-"FP" = (
-/obj/structure/closet/cabinet,
-/turf/open/floor/carpet/darkpack/cyan,
 /area/vtm/interior/apartment/fishermanswharf)
 "FQ" = (
 /obj/transfer_point_vamp{
@@ -4516,6 +5008,19 @@
 	},
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/shop/gummaguts)
+"FS" = (
+/obj/structure/vampdoor{
+	dir = 1;
+	lock_id = "ResHighEnd3"
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/apartment/fishermanswharf)
+"FT" = (
+/obj/structure/curtain/bounty,
+/turf/open/floor/iron/stairs/right{
+	dir = 8
+	},
+/area/vtm/interior/apartment/fishermanswharf)
 "FW" = (
 /obj/effect/decal/wallpaper/paper/green,
 /obj/effect/decal/wallpaper/light,
@@ -4532,13 +5037,6 @@
 /obj/effect/decal/cleanable/trash,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
-"Gc" = (
-/obj/structure/bath{
-	pixel_y = 10
-	},
-/obj/machinery/shower/directional/east,
-/turf/open/floor/city/toilet/large,
-/area/vtm/interior/apartment/fishermanswharf)
 "Ge" = (
 /obj/effect/landmark/npcactivity,
 /obj/effect/turf_decal/bordur{
@@ -4553,11 +5051,6 @@
 	},
 /turf/open/floor/city/plating_stone,
 /area/vtm/interior/apartment/fishermanswharf)
-"Gk" = (
-/obj/machinery/light/directional/north,
-/obj/structure/platform/lowwall/rich/old,
-/turf/open/floor/plating/rough,
-/area/vtm/interior/shop/wharf_shop)
 "Gp" = (
 /obj/effect/decal/coastline{
 	dir = 4
@@ -4596,6 +5089,25 @@
 "GA" = (
 /turf/open/floor/city/plating_stone,
 /area/vtm/interior/ghetto/fishermanswharf)
+"GB" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/structure/vampdoor{
+	dir = 1;
+	lock_id = "ResHighEnd4"
+	},
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/interior/apartment/fishermanswharf)
+"GD" = (
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 8
+	},
+/obj/effect/turf_decal/darkpack/grass/corner{
+	dir = 1
+	},
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "GF" = (
 /obj/structure/coclock,
 /turf/open/floor/wood/smooth/old,
@@ -4614,6 +5126,13 @@
 /obj/structure/table/countertop/beige,
 /turf/open/floor/wood/old,
 /area/vtm/interior/shop/wharf_shop)
+"GJ" = (
+/obj/structure/closet/cabinet,
+/obj/item/pillow/random,
+/obj/item/pillow/random,
+/obj/effect/spawner/random/bedsheet/any/double,
+/turf/open/floor/carpet/darkpack/cyan,
+/area/vtm/interior/apartment/fishermanswharf)
 "GO" = (
 /obj/structure/dresser,
 /obj/item/book/random{
@@ -4634,9 +5153,18 @@
 "GU" = (
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
-"GY" = (
-/obj/effect/decal/graffiti,
-/obj/structure/closet/crate/dumpster,
+"GZ" = (
+/obj/structure/table,
+/obj/machinery/processor{
+	pixel_x = 1;
+	pixel_y = 13
+	},
+/turf/open/floor/city/plating_stone,
+/area/vtm/interior/apartment/fishermanswharf)
+"Hc" = (
+/obj/effect/decal/cleanable/cardboard,
+/obj/effect/decal/cleanable/trash,
+/obj/structure/bonfire/fire_barrel,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
 "He" = (
@@ -4654,6 +5182,28 @@
 /obj/machinery/light/small/directional/west,
 /turf/open/floor/city/toilet/large,
 /area/vtm/interior/shop)
+"Hi" = (
+/obj/effect/turf_decal/bordur{
+	dir = 4
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
+"Hj" = (
+/obj/structure/closet/cabinet,
+/obj/item/toy/plush/shark,
+/obj/item/toy/plush/beeplushie,
+/obj/item/clothing/neck/vampire/scarf/red,
+/obj/effect/spawner/random/bedsheet/any/double,
+/obj/item/pillow/random,
+/obj/item/pillow/random,
+/turf/open/floor/carpet/darkpack/purplegold,
+/area/vtm/interior/apartment/fishermanswharf)
+"Hk" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
 "Hl" = (
 /obj/structure/coclock{
 	pixel_x = -3
@@ -4665,15 +5215,6 @@
 	dir = 1
 	},
 /area/vtm/outside/fishermanswharf/suburbs)
-"Ho" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 4
-	},
-/obj/structure/coclock,
-/obj/structure/bed,
-/obj/effect/spawner/random/bedsheet/any,
-/turf/open/floor/carpet/darkpack/greengold,
-/area/vtm/interior/ghetto/fishermanswharf)
 "Hp" = (
 /turf/closed/wall/vampwall/junk,
 /area/vtm/interior/shop/gummaguts)
@@ -4684,14 +5225,6 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
-"Ht" = (
-/obj/structure/dresser,
-/obj/item/clothing/suit/vampire/coat/alt,
-/obj/effect/turf_decal/siding/wood{
-	color = "#4a3925"
-	},
-/turf/open/floor/carpet/darkpack,
-/area/vtm/interior/apartment/fishermanswharf)
 "Hw" = (
 /obj/item/knife/kitchen{
 	pixel_y = 5;
@@ -4716,6 +5249,9 @@
 /obj/effect/turf_decal/siding/wood{
 	dir = 10
 	},
+/obj/structure/parapet{
+	dir = 10
+	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/fishermanswharf/rooftops)
 "HC" = (
@@ -4728,6 +5264,18 @@
 /obj/machinery/light/directional/east,
 /turf/open/floor/stone,
 /area/vtm/interior/shop/gummaguts)
+"HH" = (
+/obj/structure/platform/lowwall/rich/old/window,
+/obj/structure/curtain/cloth/fancy/mechanical/luxurious{
+	id = "nw rich estate"
+	},
+/turf/open/floor/plating/rough,
+/area/vtm/interior/apartment/fishermanswharf)
+"HJ" = (
+/obj/effect/turf_decal/bordur/corner,
+/obj/structure/parapet,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "HL" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 10
@@ -4771,14 +5319,20 @@
 "HZ" = (
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/apartment/fishermanswharf)
-"Ia" = (
-/obj/structure/closet/crate/bin,
-/turf/open/misc/dirt,
-/area/vtm/outside/fishermanswharf/suburbs)
 "Ib" = (
 /obj/structure/hedge,
 /obj/structure/flora/bush/flowers_pp/style_random,
 /turf/open/misc/grass,
+/area/vtm/outside/fishermanswharf/suburbs)
+"Ic" = (
+/obj/effect/turf_decal/darkpack/grass/corner{
+	dir = 8
+	},
+/obj/effect/turf_decal/darkpack/grass/corner{
+	dir = 3
+	},
+/obj/machinery/light/floor,
+/turf/open/floor/stone,
 /area/vtm/outside/fishermanswharf/suburbs)
 "Ie" = (
 /obj/effect/turf_decal/bordur/inverse{
@@ -4786,6 +5340,12 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
+"Ih" = (
+/obj/machinery/light/prince/directional/east,
+/obj/effect/spawner/random/bedsheet/any/double,
+/obj/structure/bed/double,
+/turf/open/floor/carpet/darkpack/purplegold,
+/area/vtm/interior/apartment/fishermanswharf)
 "Ik" = (
 /obj/structure/chair/sofa/left/brown{
 	dir = 1
@@ -4801,6 +5361,14 @@
 "Iq" = (
 /turf/open/floor/wood/smooth/old,
 /area/vtm/outside/northbeach)
+"Ir" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 1
+	},
+/turf/open/floor/plating/asphalt{
+	density = 1
+	},
+/area/vtm/outside/fishermanswharf)
 "Is" = (
 /obj/effect/landmark/npcability,
 /turf/open/floor/plating/sidewalk,
@@ -4834,11 +5402,10 @@
 	},
 /turf/open/floor/carpet/darkpack/purplegold,
 /area/vtm/interior/apartment/fishermanswharf)
-"IF" = (
-/obj/machinery/light/prince/directional/north,
-/obj/structure/table/wood,
-/obj/structure/fluff/tv{
-	pixel_y = 12
+"ID" = (
+/obj/structure/chair/sofa/corp/right{
+	color = "#50C878";
+	dir = 1
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/apartment/fishermanswharf)
@@ -4852,29 +5419,42 @@
 /obj/effect/turf_decal/siding/wood{
 	dir = 8
 	},
+/obj/structure/parapet{
+	dir = 8
+	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/fishermanswharf/rooftops)
+"II" = (
+/obj/structure/hoop{
+	dir = 1
+	},
+/turf/open/misc/dirt,
+/area/vtm/outside/fishermanswharf/ghetto)
 "IL" = (
 /obj/structure/railing{
 	dir = 8
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
-"IM" = (
-/obj/effect/decal/cleanable/trash,
-/obj/effect/decal/cleanable/garbage,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/outside/fishermanswharf/ghetto)
 "IO" = (
 /obj/effect/turf_decal/bordur{
 	dir = 8
 	},
 /obj/machinery/light/floor/lamppost/one,
-/obj/structure/railing{
+/obj/structure/parapet{
+	dir = 9
+	},
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/outside/fishermanswharf)
+"IP" = (
+/obj/effect/turf_decal/bordur{
+	dir = 10
+	},
+/obj/structure/parapet/corner{
 	dir = 8
 	},
-/turf/open/floor/plating/sidewalk/old,
-/area/vtm/outside/fishermanswharf)
+/turf/open/floor/plating/sidewalk,
+/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "IR" = (
 /obj/effect/turf_decal/bordur{
 	dir = 9
@@ -4888,36 +5468,10 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/ghetto)
-"IT" = (
-/obj/effect/turf_decal/bordur{
-	dir = 1
-	},
-/obj/structure/railing{
-	dir = 1
-	},
-/turf/open/floor/plating/sidewalk/old,
-/area/vtm)
-"IU" = (
-/obj/structure/table,
-/obj/machinery/light/prince/directional/east,
-/turf/open/floor/city/plating_stone,
-/area/vtm/interior/apartment/fishermanswharf)
 "IV" = (
 /obj/structure/dresser,
 /obj/item/flashlight/lamp{
 	pixel_y = 8
-	},
-/turf/open/floor/carpet/darkpack/blackgold,
-/area/vtm/interior/apartment/fishermanswharf)
-"IW" = (
-/obj/structure/table/wood,
-/obj/item/newspaper{
-	pixel_y = 1;
-	pixel_x = -6
-	},
-/obj/item/flashlight/lamp/green{
-	pixel_x = 5;
-	pixel_y = 15
 	},
 /turf/open/floor/carpet/darkpack/blackgold,
 /area/vtm/interior/apartment/fishermanswharf)
@@ -4974,22 +5528,31 @@
 /obj/structure/roofstuff/alt1,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
-"Js" = (
-/obj/effect/turf_decal/siding/white{
-	color = "#434343";
-	dir = 1
+"Ju" = (
+/obj/machinery/light/directional/north,
+/obj/machinery/atm{
+	pixel_y = 25
 	},
-/obj/structure/vampdoor/wood,
-/obj/effect/mapping_helpers/door/access/claimable,
-/obj/effect/mapping_helpers/door/lock,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/interior/apartment/fishermanswharf)
+/obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/turf/open/floor/wood/old,
+/area/vtm/interior/shop/wharf_shop)
 "Jv" = (
 /obj/structure/chair/wood/darkpack{
 	dir = 1;
 	pixel_y = 4
 	},
 /turf/open/floor/wood/smooth,
+/area/vtm/interior/apartment/fishermanswharf)
+"Jz" = (
+/obj/structure/coclock,
+/obj/structure/rack/clothing_hanger{
+	pixel_x = 0;
+	density = 0;
+	pixel_y = 15
+	},
+/turf/open/floor/carpet/darkpack,
 /area/vtm/interior/apartment/fishermanswharf)
 "JD" = (
 /obj/structure/chair/sofa/city_bench/wood/right,
@@ -5013,6 +5576,18 @@
 /obj/machinery/light/prince/directional/north,
 /turf/open/floor/wood/smooth,
 /area/vtm/interior/apartment/fishermanswharf)
+"JL" = (
+/obj/effect/turf_decal/siding/white{
+	color = "#434343";
+	dir = 1
+	},
+/obj/structure/vampdoor/wood{
+	lock_id = "ResHighEnd4"
+	},
+/obj/effect/mapping_helpers/door/access/claimable,
+/obj/effect/mapping_helpers/door/lock,
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/apartment/fishermanswharf)
 "JM" = (
 /obj/machinery/door/poddoor/shutters{
 	id = 80
@@ -5025,21 +5600,27 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
+"JP" = (
+/obj/structure/vampdoor{
+	dir = 1;
+	lock_id = "ResHighEnd1"
+	},
+/turf/open/floor/carpet/darkpack/blackgold,
+/area/vtm/interior/apartment/fishermanswharf)
 "JQ" = (
 /obj/effect/turf_decal/bordur/corner{
 	dir = 1
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
-"JS" = (
-/obj/structure/vampdoor{
+"JR" = (
+/obj/effect/turf_decal/darkpack/grass,
+/obj/effect/turf_decal/darkpack/grass/corner{
 	dir = 1
 	},
-/obj/effect/turf_decal/siding/wood{
-	color = "#4a3925"
-	},
-/turf/open/floor/carpet/darkpack/purplegold,
-/area/vtm/interior/apartment/fishermanswharf)
+/obj/machinery/light/floor,
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "JV" = (
 /obj/machinery/light/small/directional/north,
 /obj/structure/toilet{
@@ -5055,17 +5636,42 @@
 /obj/effect/decal/cleanable/trash,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/ghetto/fishermanswharf)
+"JX" = (
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 1
+	},
+/obj/effect/turf_decal/darkpack/grass,
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "JZ" = (
 /obj/effect/decal/cleanable/trash,
 /obj/machinery/light/small/directional/south,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
+"Kb" = (
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 4
+	},
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 8
+	},
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "Kc" = (
 /obj/effect/decal/wallpaper/stone/low,
 /obj/structure/table/wood,
 /obj/structure/platform/lowwall/rich/old,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/apartment/fishermanswharf)
+"Kd" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 6
+	},
+/obj/effect/turf_decal/bordur{
+	dir = 4
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
 "Ke" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 9
@@ -5079,16 +5685,15 @@
 /obj/item/reagent_containers/cup/soda_cans/vampirecola,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
-"Kj" = (
-/obj/effect/turf_decal/siding/white{
-	color = "#434343";
-	dir = 8
+"Kk" = (
+/obj/effect/turf_decal/bordur{
+	dir = 5
 	},
-/obj/structure/vampdoor{
-	dir = 8
+/obj/effect/turf_decal/bordur{
+	dir = 4
 	},
 /turf/open/floor/plating/asphalt,
-/area/vtm/interior/apartment/fishermanswharf)
+/area/vtm/outside/fishermanswharf/suburbs)
 "Kl" = (
 /obj/structure/table/wood,
 /obj/item/paper_bin,
@@ -5101,6 +5706,16 @@
 	},
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
+"Ko" = (
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 4
+	},
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 8
+	},
+/obj/machinery/light/floor,
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "Kq" = (
 /obj/structure/table/wood,
 /obj/item/paper_bin,
@@ -5142,8 +5757,15 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/ghetto)
+"KK" = (
+/obj/effect/turf_decal/darkpack/grass,
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 1
+	},
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "KP" = (
-/obj/structure/closet/crate/bin{
+/obj/structure/closet/crate/bin/undense{
 	pixel_x = -8;
 	pixel_y = 1
 	},
@@ -5170,6 +5792,17 @@
 	},
 /turf/open/floor/wood/old,
 /area/vtm/interior/shop/wharf_shop)
+"KX" = (
+/obj/structure/extinguisher_cabinet/directional/west,
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/apartment/fishermanswharf)
+"KY" = (
+/obj/effect/turf_decal/bordur/corner,
+/obj/structure/parapet{
+	dir = 10
+	},
+/turf/open/floor/plating/sidewalk,
+/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "KZ" = (
 /obj/structure/table/wood,
 /obj/machinery/light/small/directional/west,
@@ -5192,10 +5825,6 @@
 "Le" = (
 /turf/open/floor/carpet/purple,
 /area/vtm/interior/ghetto/fishermanswharf)
-"Lf" = (
-/obj/structure/bonfire/prelit,
-/turf/open/misc/beach/vamp,
-/area/vtm/interior/caves/beach)
 "Lg" = (
 /obj/structure/railing{
 	dir = 8;
@@ -5210,12 +5839,6 @@
 "Li" = (
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/apartment/fishermanswharf)
-"Lj" = (
-/obj/effect/turf_decal/weather/dirt{
-	dir = 4
-	},
-/turf/open/misc/dirt,
-/area/vtm/outside/northbeach)
 "Lk" = (
 /obj/effect/turf_decal/bordur,
 /turf/open/floor/plating/asphalt,
@@ -5270,6 +5893,12 @@
 /obj/machinery/light/directional/east,
 /turf/open/floor/stone,
 /area/vtm/interior/shop/gummaguts)
+"LA" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 10
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
 "LC" = (
 /obj/structure/rack/clothing_hanger,
 /turf/open/floor/wood/smooth/old,
@@ -5307,6 +5936,15 @@
 /obj/effect/spawner/random/occult/artifact,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
+"LP" = (
+/obj/structure/bed/double{
+	dir = 1
+	},
+/obj/effect/spawner/random/bedsheet/any/double{
+	dir = 1
+	},
+/turf/open/floor/carpet/darkpack/blackgold,
+/area/vtm/interior/apartment/fishermanswharf)
 "LQ" = (
 /obj/effect/turf_decal/bordur{
 	dir = 4
@@ -5314,17 +5952,12 @@
 /obj/machinery/light/small/directional/south,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/suburbs)
-"LR" = (
-/obj/machinery/shower/directional/west,
-/obj/structure/bath,
-/turf/open/floor/city/toilet/large,
-/area/vtm/interior/ghetto/fishermanswharf)
 "LS" = (
 /obj/effect/landmark/npcability,
 /obj/effect/turf_decal/bordur{
 	dir = 9
 	},
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "LU" = (
 /obj/machinery/light/small/directional/south,
@@ -5340,6 +5973,17 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
+"LW" = (
+/obj/effect/turf_decal/siding/wood{
+	color = "#4a3925";
+	dir = 4
+	},
+/obj/structure/vampdoor{
+	dir = 8;
+	lock_id = "ResHighEnd4"
+	},
+/turf/open/floor/city/toilet/large,
+/area/vtm/interior/apartment/fishermanswharf)
 "LZ" = (
 /obj/item/fishing_rod,
 /obj/structure/chair/plastic/darkpack{
@@ -5347,6 +5991,12 @@
 	},
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
+"Ma" = (
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 4
+	},
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "Mb" = (
 /obj/effect/turf_decal/siding/white{
 	color = "#636363"
@@ -5369,16 +6019,32 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
+"Mh" = (
+/obj/machinery/light/prince/directional/north,
+/obj/structure/table/wood,
+/obj/item/newspaper{
+	pixel_y = 1;
+	pixel_x = -6
+	},
+/obj/item/book/random{
+	pixel_y = 5;
+	pixel_x = 8
+	},
+/turf/open/floor/carpet/darkpack/blackgold,
+/area/vtm/interior/apartment/fishermanswharf)
+"Mk" = (
+/obj/effect/turf_decal/bordur{
+	dir = 4
+	},
+/obj/structure/parapet{
+	dir = 4
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "Ml" = (
 /obj/effect/landmark/npcactivity,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
-"Mn" = (
-/obj/machinery/light/small/directional/west,
-/obj/machinery/washing_machine,
-/obj/item/clothing/under/vampire/brujah,
-/turf/open/floor/plating/asphalt,
-/area/vtm/interior/apartment/fishermanswharf)
 "Mr" = (
 /obj/structure/chair/sofa/corp/left{
 	dir = 1;
@@ -5390,7 +6056,7 @@
 /obj/effect/turf_decal/bordur{
 	dir = 8
 	},
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "Mu" = (
 /obj/structure/chair/plastic/darkpack{
@@ -5404,30 +6070,27 @@
 	},
 /turf/open/floor/plating/sidewalkalt,
 /area/vtm/outside/fishermanswharf/suburbs/rooftops)
+"My" = (
+/obj/structure/curtain/bounty{
+	pixel_y = 15
+	},
+/obj/structure/platform/lowwall/city/window,
+/turf/open/floor/plating/rough,
+/area/vtm/interior/ghetto/fishermanswharf)
 "Mz" = (
-/obj/structure/closet/crate/bin{
+/obj/structure/closet/crate/bin/undense{
 	pixel_x = -8;
 	pixel_y = 1
 	},
 /obj/machinery/light/prince/directional/south,
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/interior/apartment/fishermanswharf)
-"MB" = (
-/turf/open/misc/dirt,
-/area/vtm/outside/northbeach)
 "MD" = (
 /obj/effect/turf_decal/siding/wood{
 	color = "#4a3925";
 	dir = 4
 	},
 /turf/open/floor/wood/smooth,
-/area/vtm/interior/apartment/fishermanswharf)
-"ME" = (
-/obj/darkpack_car/retro{
-	dir = 1;
-	access = "high_income_2"
-	},
-/turf/open/floor/plating/asphalt,
 /area/vtm/interior/apartment/fishermanswharf)
 "MF" = (
 /obj/machinery/light/prince/directional/south,
@@ -5441,6 +6104,9 @@
 /area/vtm/outside/fishermanswharf/suburbs/rooftops)
 "MI" = (
 /obj/effect/turf_decal/siding/wood{
+	dir = 6
+	},
+/obj/structure/parapet{
 	dir = 6
 	},
 /turf/open/floor/wood/old,
@@ -5468,10 +6134,6 @@
 /obj/effect/decal/wallpaper/paper/green,
 /turf/closed/wall/vampwall/city,
 /area/vtm/interior/ghetto/fishermanswharf)
-"MT" = (
-/obj/structure/fence/door,
-/turf/open/misc/grass,
-/area/vtm/outside/fishermanswharf/suburbs)
 "MU" = (
 /obj/structure/filingcabinet/chestdrawer{
 	pixel_y = 12
@@ -5490,10 +6152,6 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
-"Nd" = (
-/obj/effect/decal/shadow,
-/turf/open/misc/dirt,
-/area/vtm/outside/northbeach)
 "Ne" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 6
@@ -5502,11 +6160,14 @@
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "Nf" = (
 /obj/effect/decal/cleanable/wrapping,
-/obj/structure/closet/crate/bin,
+/obj/structure/closet/crate/bin/undense,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
 "Ng" = (
 /obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/structure/parapet{
 	dir = 1
 	},
 /turf/open/floor/wood/old,
@@ -5524,13 +6185,11 @@
 /obj/structure/dresser,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
-"Nl" = (
-/obj/structure/closet/crate/bin{
-	pixel_x = -17;
-	pixel_y = 1
-	},
-/turf/open/floor/city/plating_stone,
-/area/vtm/interior/apartment/fishermanswharf)
+"Nk" = (
+/obj/effect/decal/cleanable/garbage,
+/obj/effect/decal/cleanable/trash,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/outside/fishermanswharf/ghetto)
 "Nq" = (
 /obj/effect/turf_decal/bordur{
 	dir = 6
@@ -5563,13 +6222,8 @@
 /obj/structure/spacevine,
 /turf/open/misc/beach/vamp,
 /area/vtm/interior/caves/beach)
-"Ny" = (
-/obj/structure/table/wood,
-/obj/item/flashlight/lamp/green,
-/turf/open/floor/carpet/darkpack/blackgold,
-/area/vtm/interior/apartment/fishermanswharf)
 "NA" = (
-/obj/structure/closet/crate/bin,
+/obj/structure/closet/crate/bin/undense,
 /turf/open/misc/grass,
 /area/vtm/outside/fishermanswharf/suburbs)
 "NE" = (
@@ -5590,15 +6244,29 @@
 /obj/structure/table/wood,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
+"NH" = (
+/obj/effect/turf_decal/siding/white{
+	dir = 1
+	},
+/obj/structure/bath/sabbatbath{
+	name = "Bathtub";
+	desc = "A tub large enough to comfortably soak in. Relaxing!"
+	},
+/obj/machinery/shower/directional/west,
+/obj/structure/curtain{
+	opaque_closed = 1
+	},
+/turf/open/floor/city/plating_stone,
+/area/vtm/interior/ghetto/fishermanswharf)
 "NI" = (
-/obj/structure/closet/crate/bin,
+/obj/structure/closet/crate/bin/undense,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/suburbs)
 "NL" = (
 /obj/effect/turf_decal/siding/wood{
 	dir = 8
 	},
-/obj/structure/railing{
+/obj/structure/railing/wooden_fence{
 	dir = 8
 	},
 /turf/open/floor/wood/old,
@@ -5646,6 +6314,15 @@
 	},
 /turf/open/floor/wood,
 /area/vtm/interior/ghetto/fishermanswharf)
+"Of" = (
+/obj/effect/turf_decal/bordur{
+	dir = 4
+	},
+/obj/structure/parapet{
+	dir = 4
+	},
+/turf/open/floor/plating/sidewalk,
+/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "Oi" = (
 /obj/structure/chair/wood/darkpack{
 	dir = 1
@@ -5661,8 +6338,10 @@
 /obj/effect/turf_decal/siding/wood{
 	dir = 1
 	},
-/obj/structure/railing{
-	dir = 1
+/obj/structure/railing/wooden_fence{
+	dir = 1;
+	pixel_x = 0;
+	pixel_y = 8
 	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
@@ -5676,6 +6355,13 @@
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/shop)
+"Op" = (
+/obj/structure/curtain/bounty{
+	pixel_y = 15
+	},
+/obj/structure/platform/lowwall/rich/window,
+/turf/open/floor/plating/rough,
+/area/vtm/interior/apartment/fishermanswharf)
 "Oq" = (
 /obj/machinery/light/small/directional/east,
 /turf/open/floor/carpet/darkpack/blacksilver,
@@ -5697,11 +6383,25 @@
 	dir = 1
 	},
 /obj/machinery/light/floor/lamppost/sidewalk,
-/obj/structure/railing{
-	dir = 1
+/obj/structure/railing/wooden_fence{
+	dir = 1;
+	pixel_y = 8
 	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
+"Ov" = (
+/obj/structure/closet/secure_closet/freezer/fridge/all_access,
+/obj/item/storage/box/ingredients/american,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/reagent_containers/condiment/milk,
+/obj/effect/turf_decal/siding/white{
+	dir = 4
+	},
+/turf/open/floor/city/bacotell,
+/area/vtm/interior/ghetto/fishermanswharf)
 "Ox" = (
 /obj/structure/chair/wood/darkpack{
 	dir = 4
@@ -5787,10 +6487,6 @@
 /obj/item/melee/skateboard/improvised,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
-"OZ" = (
-/obj/structure/coclock,
-/turf/open/floor/carpet/darkpack,
-/area/vtm/interior/apartment/fishermanswharf)
 "Pa" = (
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
@@ -5799,6 +6495,11 @@
 /mob/living/carbon/human/npc/walkby,
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
+"Ph" = (
+/obj/effect/turf_decal/bordur,
+/obj/structure/parapet/low,
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/outside/fishermanswharf)
 "Pj" = (
 /obj/structure/chair/sofa/city_bench/metal/left{
 	dir = 4
@@ -5809,7 +6510,7 @@
 /obj/effect/turf_decal/bordur{
 	dir = 1
 	},
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "Pp" = (
 /obj/structure/chair/sofa/right/brown{
@@ -5821,7 +6522,7 @@
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
 "Ps" = (
-/obj/structure/closet/crate/bin{
+/obj/structure/closet/crate/bin/undense{
 	pixel_x = 8;
 	pixel_y = 20;
 	density = 0
@@ -5837,16 +6538,17 @@
 /obj/item/trash/can,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
-"Pw" = (
-/obj/effect/turf_decal/weather/dirt{
-	dir = 1
+"PA" = (
+/obj/structure/bath/sabbatbath{
+	name = "Bathtub";
+	desc = "A tub large enough to comfortably soak in. Relaxing!"
 	},
-/turf/open/misc/dirt,
-/area/vtm/outside/northbeach)
-"Pz" = (
-/obj/structure/closet/cabinet,
-/turf/open/floor/carpet/darkpack/blackgold,
-/area/vtm/interior/apartment/fishermanswharf)
+/obj/structure/curtain{
+	opaque_closed = 1
+	},
+/obj/machinery/shower/directional/west,
+/turf/open/floor/city/plating_stone,
+/area/vtm/interior/ghetto/fishermanswharf)
 "PD" = (
 /obj/structure/roofstuff/alt2,
 /turf/open/floor/plating/sidewalk/poor,
@@ -5868,11 +6570,6 @@
 	},
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/ghetto/fishermanswharf)
-"PI" = (
-/turf/open/floor/iron/stairs/right{
-	dir = 8
-	},
-/area/vtm/outside/fishermanswharf/suburbs)
 "PJ" = (
 /obj/structure/hoop,
 /turf/open/floor/plating/sidewalk/poor,
@@ -5917,36 +6614,36 @@
 /obj/structure/platform/lowwall/rich/old,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/apartment/fishermanswharf)
-"PR" = (
-/obj/structure/vampdoor{
-	dir = 8
+"PV" = (
+/obj/effect/decal/wallpaper/red/low,
+/obj/structure/platform/lowwall/rich/old/window,
+/obj/structure/curtain/cloth/fancy/mechanical/luxurious{
+	id = "sw rich estate"
 	},
-/obj/effect/turf_decal/siding/white{
-	color = "#636363";
-	dir = 8
-	},
-/turf/open/floor/plating/sidewalk/rich,
-/area/vtm/interior/apartment/fishermanswharf)
-"PU" = (
-/obj/structure/vampdoor{
-	dir = 8
-	},
-/obj/effect/turf_decal/siding/white{
-	color = "#434343";
-	dir = 8
-	},
-/turf/open/floor/carpet/darkpack/blackgold,
+/turf/open/floor/plating/rough,
 /area/vtm/interior/apartment/fishermanswharf)
 "PW" = (
 /obj/effect/decal/cleanable/litter,
 /obj/effect/decal/cleanable/cardboard,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
+"PX" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 5
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
 "PY" = (
 /obj/structure/dresser,
 /obj/machinery/light/prince/directional/north,
 /turf/open/floor/carpet/darkpack,
 /area/vtm/interior/apartment/fishermanswharf)
+"Qa" = (
+/obj/effect/turf_decal/bordur{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
 "Qc" = (
 /obj/darkpack_car/retro/rand{
 	dir = 2
@@ -6000,12 +6697,19 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/suburbs/rooftops)
+"Qo" = (
+/obj/structure/chair/sofa/corp/left{
+	color = "#50C878";
+	dir = 1
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/apartment/fishermanswharf)
 "Qp" = (
 /obj/effect/turf_decal/bordur,
 /obj/machinery/light/floor/lamppost/one{
 	dir = 1
 	},
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "Qr" = (
 /obj/effect/turf_decal/siding/white{
@@ -6105,7 +6809,7 @@
 /obj/effect/turf_decal/siding/wood{
 	dir = 10
 	},
-/obj/structure/railing{
+/obj/structure/railing/wooden_fence{
 	dir = 10
 	},
 /obj/machinery/light/floor/lamppost/sidewalk,
@@ -6126,12 +6830,6 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/fishermanswharf/suburbs)
-"QT" = (
-/obj/machinery/light/prince/directional/east,
-/obj/structure/bed,
-/obj/item/bedsheet/ian,
-/turf/open/floor/carpet/darkpack/purplegold,
-/area/vtm/interior/apartment/fishermanswharf)
 "QU" = (
 /obj/structure/table/wood,
 /obj/item/flashlight/lamp/green,
@@ -6141,7 +6839,7 @@
 /obj/effect/turf_decal/siding/wood{
 	dir = 6
 	},
-/obj/structure/railing,
+/obj/structure/railing/wooden_fence,
 /obj/effect/landmark/npcwall,
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
@@ -6166,7 +6864,7 @@
 /area/vtm/interior/ghetto/fishermanswharf)
 "Ri" = (
 /obj/effect/landmark/npcactivity,
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "Rm" = (
 /turf/open/floor/iron/stairs/right,
@@ -6205,6 +6903,15 @@
 "Rv" = (
 /turf/closed/wall/vampwall/rich,
 /area/vtm/interior/apartment/fishermanswharf)
+"Rx" = (
+/obj/effect/decal/wallpaper/paper/rich,
+/obj/machinery/button/curtain{
+	id = "nw rich estate";
+	pixel_x = 0;
+	pixel_y = -7
+	},
+/turf/closed/wall/vampwall/rich,
+/area/vtm/interior/apartment/fishermanswharf)
 "Ry" = (
 /turf/open/misc/dirt,
 /area/vtm/outside/fishermanswharf)
@@ -6215,7 +6922,7 @@
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
 "RA" = (
-/obj/structure/closet/crate/bin{
+/obj/structure/closet/crate/bin/undense{
 	pixel_y = 6
 	},
 /obj/item/reagent_containers/cup/glass/coffee/vampire/robust{
@@ -6237,17 +6944,37 @@
 	},
 /turf/open/floor/stone,
 /area/vtm/interior/shop/gummaguts)
-"RI" = (
-/obj/effect/decal/cleanable/blood/splatter/oil,
-/obj/effect/decal/cleanable/blood/splatter/oil,
-/obj/effect/decal/cleanable/blood/splatter/oil,
-/obj/effect/decal/cleanable/blood/oil/slippery,
+"RE" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/structure/railing/wooden_fence{
+	dir = 1;
+	pixel_y = 8
+	},
+/turf/open/floor/wood/old,
+/area/vtm/outside/northbeach)
+"RF" = (
+/obj/structure/parapet,
+/obj/effect/turf_decal/bordur,
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/outside/fishermanswharf)
+"RH" = (
+/obj/effect/turf_decal/crosswalk{
+	dir = 4
+	},
+/obj/effect/turf_decal/bordur{
+	dir = 4
+	},
 /turf/open/floor/plating/asphalt,
-/area/vtm/interior/apartment/fishermanswharf)
+/area/vtm/outside/fishermanswharf/suburbs)
 "RK" = (
 /obj/machinery/shower/directional/west,
 /obj/effect/turf_decal/siding/white{
 	dir = 9
+	},
+/obj/structure/curtain{
+	opaque_closed = 1
 	},
 /turf/open/floor/city/circled/large,
 /area/vtm/interior/ghetto/fishermanswharf)
@@ -6263,10 +6990,30 @@
 /obj/effect/decal/cleanable/blood/oil,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
+"RS" = (
+/obj/structure/table/wood,
+/obj/item/music_tape/jazz{
+	pixel_x = -8;
+	pixel_y = -4
+	},
+/obj/item/boombox{
+	pixel_x = 0;
+	pixel_y = 11
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/apartment/fishermanswharf)
 "RT" = (
 /obj/effect/turf_decal/siding/wood,
+/obj/structure/parapet,
 /turf/open/floor/wood/old,
 /area/vtm/outside/fishermanswharf/rooftops)
+"RU" = (
+/obj/structure/bookcase/random/nonfiction{
+	pixel_y = 22;
+	density = 0
+	},
+/turf/open/floor/carpet/darkpack/purplegold,
+/area/vtm/interior/apartment/fishermanswharf)
 "RV" = (
 /obj/structure/curtain/bounty,
 /obj/effect/decal/wallpaper/paper/stripe/low,
@@ -6321,19 +7068,13 @@
 "Sh" = (
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/northbeach)
-"Sj" = (
-/obj/structure/bath{
-	pixel_y = 10
-	},
-/obj/machinery/shower/directional/west,
-/turf/open/floor/city/clinic,
-/area/vtm/interior/apartment/fishermanswharf)
 "Sk" = (
 /obj/machinery/light/floor/lamppost/one{
 	dir = 1
 	},
 /obj/effect/turf_decal/bordur,
-/turf/open/floor/plating/sidewalk/old,
+/obj/structure/parapet/low,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "Sl" = (
 /obj/machinery/light/prince/directional/west,
@@ -6415,6 +7156,13 @@
 /obj/effect/turf_decal/crosswalk,
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/fishermanswharf/ghetto)
+"SN" = (
+/obj/structure/closet/crate/bin/undense,
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 1
+	},
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "SP" = (
 /obj/machinery/light/small/directional/west,
 /obj/effect/turf_decal/bordur{
@@ -6422,13 +7170,22 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
-"SR" = (
-/obj/effect/decal/support,
-/obj/effect/turf_decal/weather/dirt{
+"SQ" = (
+/obj/structure/closet/secure_closet/freezer/fridge/all_access,
+/obj/item/storage/box/ingredients/american,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/storage/box/ingredients/wildcard,
+/obj/item/reagent_containers/condiment/milk,
+/turf/open/floor/city/bacotell,
+/area/vtm/interior/ghetto/fishermanswharf)
+"ST" = (
+/obj/effect/turf_decal/bordur/inverse{
 	dir = 4
 	},
-/turf/open/misc/dirt,
-/area/vtm/outside/northbeach)
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
 "SU" = (
 /obj/structure/chair/sofa/city_bench/wood/right{
 	dir = 1
@@ -6458,13 +7215,25 @@
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/shop/gummaguts)
+"Td" = (
+/obj/structure/fence/door,
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 4
+	},
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 8
+	},
+/obj/machinery/light/floor,
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "Te" = (
 /obj/effect/turf_decal/siding/wood{
 	dir = 1
 	},
 /obj/structure/chair/sofa/city_bench/metal/right,
-/obj/structure/railing{
-	dir = 1
+/obj/structure/railing/wooden_fence{
+	dir = 1;
+	pixel_y = 8
 	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
@@ -6508,10 +7277,6 @@
 	},
 /turf/open/misc/grass,
 /area/vtm/outside/fishermanswharf/ghetto)
-"Tq" = (
-/obj/structure/chair/sofa/city_bench/wood/right,
-/turf/open/misc/grass,
-/area/vtm/outside/fishermanswharf/suburbs)
 "Ts" = (
 /obj/structure/fireplace{
 	dir = 8;
@@ -6572,14 +7337,13 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
-"TN" = (
-/obj/structure/chair/sofa/corp/left{
-	alpha = 225;
-	dir = 4;
-	color = "#CD5C5C"
+"TO" = (
+/obj/machinery/light/floor/lamppost/sidewalk,
+/obj/structure/parapet/corner{
+	dir = 1
 	},
-/turf/open/floor/carpet/darkpack/blackgold,
-/area/vtm/interior/apartment/fishermanswharf)
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/outside/fishermanswharf)
 "TQ" = (
 /obj/item/toy/basketball,
 /turf/open/floor/plating/sidewalk/poor,
@@ -6663,6 +7427,10 @@
 /obj/effect/turf_decal/bordur/inverse,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
+"Us" = (
+/obj/machinery/light/prince/directional/east,
+/turf/open/floor/carpet/darkpack/blackgold,
+/area/vtm/interior/apartment/fishermanswharf)
 "Uu" = (
 /obj/structure/chair/wood/darkpack{
 	dir = 1;
@@ -6704,6 +7472,21 @@
 "Uz" = (
 /turf/open/floor/iron/stairs/right,
 /area/vtm/outside/northbeach)
+"UB" = (
+/obj/structure/table/wood{
+	density = 0
+	},
+/obj/item/flashlight/lamp/green{
+	pixel_x = 5;
+	pixel_y = 15
+	},
+/obj/item/paper_bin{
+	pixel_x = -7;
+	pixel_y = 6
+	},
+/obj/item/pen,
+/turf/open/floor/carpet/darkpack,
+/area/vtm/interior/apartment/fishermanswharf)
 "UE" = (
 /obj/effect/turf_decal/bordur{
 	dir = 6
@@ -6714,10 +7497,17 @@
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 1
 	},
-/turf/open/floor/plating/asphalt{
-	density = 1
-	},
+/turf/closed/wall/vampwall/rich,
 /area/vtm)
+"UI" = (
+/obj/machinery/door/poddoor/shutters{
+	id = 81
+	},
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/apartment/fishermanswharf)
 "UJ" = (
 /obj/effect/decal/cleanable/trash,
 /obj/effect/decal/cleanable/cardboard,
@@ -6748,6 +7538,10 @@
 	},
 /turf/open/floor/carpet/darkpack/purplegold,
 /area/vtm/interior/apartment/fishermanswharf)
+"UR" = (
+/obj/structure/roofstuff,
+/turf/open/floor/plating/sidewalkalt,
+/area/vtm/outside/fishermanswharf/suburbs/rooftops)
 "US" = (
 /obj/item/knife/kitchen{
 	pixel_y = 5;
@@ -6766,26 +7560,10 @@
 /obj/item/food/donut/matcha,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/ghetto/fishermanswharf)
-"UU" = (
-/turf/open/floor/iron/stairs/left{
-	dir = 8
-	},
-/area/vtm/interior/apartment/fishermanswharf)
 "UV" = (
 /obj/effect/turf_decal/bordur/corner,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
-"UY" = (
-/obj/structure/table/wood,
-/obj/vampire_computer{
-	icon_state = "computerprince"
-	},
-/obj/item/flashlight/lamp{
-	pixel_y = 14;
-	pixel_x = -10
-	},
-/turf/open/floor/carpet/darkpack/purplegold,
-/area/vtm/interior/apartment/fishermanswharf)
 "Va" = (
 /obj/machinery/light/small/directional/west,
 /obj/structure/toilet{
@@ -6824,6 +7602,9 @@
 	pixel_x = -8;
 	pixel_y = 8
 	},
+/obj/structure/table{
+	alpha = 0
+	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/northbeach)
 "Vo" = (
@@ -6840,11 +7621,6 @@
 /obj/structure/stairs/ramp/south,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/northbeach)
-"VA" = (
-/obj/structure/platform/lowwall/junk/window,
-/obj/structure/curtain/bounty/start_closed,
-/turf/open/floor/plating/rough,
-/area/vtm/interior/ghetto/fishermanswharf)
 "VG" = (
 /obj/structure/curtain/bounty{
 	pixel_y = 32
@@ -6852,11 +7628,20 @@
 /obj/machinery/oven/range,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/ghetto/fishermanswharf)
+"VI" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 6
+	},
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/fishermanswharf/suburbs)
 "VJ" = (
 /obj/effect/turf_decal/bordur{
 	dir = 10
 	},
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "VK" = (
 /turf/open/floor/plating/sidewalk/poor,
@@ -6884,12 +7669,6 @@
 "VO" = (
 /turf/open/floor/iron/stairs/left,
 /area/vtm/outside/fishermanswharf/suburbs)
-"VQ" = (
-/obj/effect/turf_decal/weather/dirt{
-	dir = 4
-	},
-/turf/open/misc/beach/vamp,
-/area/vtm/outside/northbeach)
 "VS" = (
 /obj/structure/toilet{
 	dir = 8;
@@ -6901,11 +7680,6 @@
 "VW" = (
 /turf/closed/wall/vampwall/rock,
 /area/vtm/interior/caves/ghetto)
-"Wa" = (
-/obj/structure/bed,
-/obj/effect/spawner/random/bedsheet,
-/turf/open/floor/carpet/darkpack/cyan,
-/area/vtm/interior/apartment/fishermanswharf)
 "Wb" = (
 /obj/structure/table/wood,
 /obj/vampire_computer,
@@ -6925,6 +7699,13 @@
 	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
+"We" = (
+/obj/structure/closet/cabinet,
+/obj/item/pillow/random,
+/obj/item/pillow/random,
+/obj/effect/spawner/random/bedsheet/any/double,
+/turf/open/floor/carpet/darkpack/purplegold,
+/area/vtm/interior/apartment/fishermanswharf)
 "Wf" = (
 /obj/effect/decal/coastline{
 	dir = 4
@@ -6939,13 +7720,6 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/fishermanswharf)
-"Wi" = (
-/obj/darkpack_car/retro{
-	dir = 1;
-	access = "high_income_1"
-	},
-/turf/open/floor/plating/asphalt,
-/area/vtm/interior/apartment/fishermanswharf)
 "Wl" = (
 /obj/structure/table/wood,
 /obj/item/flashlight/lamp{
@@ -6961,19 +7735,13 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
-"Wp" = (
-/obj/structure/vampdoor{
-	dir = 1
+"Wr" = (
+/obj/structure/table/wood,
+/obj/item/flashlight/lamp/green{
+	pixel_x = -7;
+	pixel_y = 6
 	},
-/obj/effect/turf_decal/siding/white{
-	dir = 1;
-	color = "#636363"
-	},
-/obj/effect/turf_decal/siding/white{
-	dir = 1;
-	color = "#636363"
-	},
-/turf/open/floor/city/plating_stone,
+/turf/open/floor/carpet/darkpack/blackgold,
 /area/vtm/interior/apartment/fishermanswharf)
 "Wt" = (
 /turf/closed/wall/vampwall/dirtywood,
@@ -6991,6 +7759,9 @@
 	pixel_x = 8;
 	pixel_y = 8
 	},
+/obj/structure/table{
+	alpha = 0
+	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/northbeach)
 "WA" = (
@@ -7002,12 +7773,22 @@
 	dir = 4
 	},
 /obj/effect/spawner/random/stray_animal,
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "WE" = (
 /obj/structure/bed,
 /obj/effect/spawner/random/bedsheet,
 /turf/open/floor/carpet/darkpack/blackgold,
+/area/vtm/interior/apartment/fishermanswharf)
+"WG" = (
+/obj/effect/decal/wallpaper/paper/darkred/low,
+/obj/structure/table,
+/obj/structure/platform/lowwall/rich,
+/obj/machinery/processor{
+	pixel_x = -1;
+	pixel_y = 12
+	},
+/turf/open/floor/plating/rough,
 /area/vtm/interior/apartment/fishermanswharf)
 "WH" = (
 /obj/effect/decal/cleanable/trash,
@@ -7027,6 +7808,15 @@
 /obj/machinery/hydroponics/soil/rich,
 /turf/open/misc/dirt,
 /area/vtm/outside/fishermanswharf/ghetto)
+"WM" = (
+/obj/structure/parapet{
+	dir = 8
+	},
+/obj/effect/turf_decal/bordur{
+	dir = 8
+	},
+/turf/open/floor/plating/sidewalk,
+/area/vtm/outside/fishermanswharf/ghetto/rooftops)
 "WN" = (
 /obj/structure/railing,
 /turf/open/floor/wood,
@@ -7076,7 +7866,7 @@
 /obj/effect/turf_decal/bordur{
 	dir = 6
 	},
-/turf/open/floor/plating/sidewalk/old,
+/turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/fishermanswharf)
 "WY" = (
 /obj/effect/decal/cleanable/garbage,
@@ -7196,6 +7986,14 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/ghetto)
+"Xk" = (
+/obj/structure/platform/lowwall/rich/window,
+/obj/structure/curtain/cloth/fancy/mechanical/luxurious{
+	pixel_y = 15;
+	id = "nw rich estate"
+	},
+/turf/open/floor/plating/rough,
+/area/vtm/interior/apartment/fishermanswharf)
 "Xo" = (
 /obj/machinery/light/small/directional/east,
 /turf/open/floor/plating/asphalt,
@@ -7227,16 +8025,6 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
-"Xw" = (
-/obj/effect/decal/wallpaper/paper/darkred/low,
-/obj/structure/table,
-/obj/machinery/light/prince/directional/west,
-/obj/structure/platform/lowwall/rich,
-/obj/machinery/reagentgrinder/kitchen{
-	pixel_y = 10
-	},
-/turf/open/floor/plating/rough,
-/area/vtm/interior/apartment/fishermanswharf)
 "Xx" = (
 /obj/structure/chair/sofa/left/brown,
 /obj/effect/turf_decal/siding/wood{
@@ -7245,6 +8033,16 @@
 	},
 /turf/open/floor/carpet/darkpack/blacksilver,
 /area/vtm/interior/ghetto/fishermanswharf)
+"Xz" = (
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 8
+	},
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 1
+	},
+/obj/machinery/light/floor,
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "XA" = (
 /obj/effect/turf_decal/siding/wood{
 	color = "#4a3925";
@@ -7302,7 +8100,7 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
 "XK" = (
-/obj/structure/closet/crate/bin{
+/obj/structure/closet/crate/bin/undense{
 	pixel_x = 6;
 	pixel_y = 9
 	},
@@ -7313,7 +8111,7 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
 "XM" = (
-/obj/structure/closet/crate/bin{
+/obj/structure/closet/crate/bin/undense{
 	pixel_x = -8;
 	pixel_y = 1
 	},
@@ -7339,6 +8137,17 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
+"Yd" = (
+/obj/effect/decal/pallet,
+/obj/effect/spawner/random/occult/artifact,
+/turf/open/water/beach/vamp/deep,
+/area/vtm/outside/northbeach/ocean)
+"Ye" = (
+/obj/structure/parapet/corner{
+	dir = 1
+	},
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/outside/fishermanswharf)
 "Yf" = (
 /obj/item/knife/kitchen{
 	pixel_y = 5;
@@ -7358,21 +8167,6 @@
 /obj/item/plate,
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/ghetto/fishermanswharf)
-"Yl" = (
-/obj/structure/closet/cardboard,
-/turf/open/floor/plating/sidewalk/poor,
-/area/vtm/interior/ghetto/fishermanswharf)
-"Ym" = (
-/obj/item/kirbyplants/darkpack/random,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/interior/apartment/fishermanswharf)
-"Yp" = (
-/obj/machinery/shower/directional/south,
-/obj/structure/bath{
-	pixel_y = 10
-	},
-/turf/open/floor/plating/sidewalk/rich,
-/area/vtm/interior/apartment/fishermanswharf)
 "Yr" = (
 /obj/structure/table/wood,
 /obj/item/pen,
@@ -7397,17 +8191,6 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/fishermanswharf)
-"Yv" = (
-/obj/structure/table/wood,
-/obj/item/reagent_containers/cup/glass/mug{
-	pixel_x = -8
-	},
-/obj/item/paperwork{
-	icon_state = "docs_verified";
-	pixel_y = 15
-	},
-/turf/open/floor/carpet/darkpack,
-/area/vtm/interior/apartment/fishermanswharf)
 "Yw" = (
 /turf/open/floor/iron/stairs/right,
 /area/vtm/outside/fishermanswharf/suburbs)
@@ -7423,14 +8206,6 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf)
-"YA" = (
-/obj/structure/rack/food{
-	pixel_x = 4;
-	pixel_y = -19;
-	density = 0
-	},
-/turf/open/floor/city/plating_stone,
-/area/vtm/interior/apartment/fishermanswharf)
 "YB" = (
 /obj/effect/decal/support,
 /obj/effect/landmark/npcwall,
@@ -7443,7 +8218,7 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
 "YF" = (
-/obj/structure/closet/crate/bin{
+/obj/structure/closet/crate/bin/undense{
 	pixel_x = -8
 	},
 /turf/open/floor/wood/smooth,
@@ -7492,13 +8267,6 @@
 /obj/effect/decal/wallpaper/paper/stripe,
 /turf/closed/wall/vampwall/rich,
 /area/vtm/interior/apartment/fishermanswharf)
-"YU" = (
-/obj/structure/bed,
-/obj/structure/bed,
-/obj/item/bedsheet/black,
-/obj/structure/sign/poster/city_large/electra/directional/north,
-/turf/open/floor/carpet/darkpack/purplegold,
-/area/vtm/interior/apartment/fishermanswharf)
 "YW" = (
 /obj/machinery/light/prince/directional/north,
 /obj/structure/bed/dogbed,
@@ -7509,11 +8277,6 @@
 /obj/structure/spacevine,
 /turf/closed/wall/vampwall/rock,
 /area/vtm/interior/caves/beach)
-"Zb" = (
-/obj/structure/railing,
-/obj/effect/turf_decal/bordur,
-/turf/open/floor/plating/sidewalk/old,
-/area/vtm/outside/fishermanswharf)
 "Ze" = (
 /obj/effect/decal/cleanable/cardboard,
 /obj/effect/decal/cleanable/cardboard,
@@ -7525,16 +8288,6 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/ghetto/rooftops)
-"Zh" = (
-/obj/effect/turf_decal/siding/wood{
-	color = "#4a3925"
-	},
-/obj/structure/rack/clothing_hanger{
-	pixel_x = -12;
-	density = 0
-	},
-/turf/open/floor/carpet/darkpack,
-/area/vtm/interior/apartment/fishermanswharf)
 "Zi" = (
 /obj/effect/turf_decal/siding/white{
 	color = "#434343";
@@ -7605,10 +8358,6 @@
 	},
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/ghetto/fishermanswharf)
-"ZB" = (
-/obj/effect/decal/pallet,
-/turf/open/water/beach/vamp/deep,
-/area/vtm/outside/northbeach/ocean)
 "ZC" = (
 /obj/effect/decal/coastline{
 	dir = 9
@@ -7619,6 +8368,21 @@
 /obj/effect/decal/wallpaper/paper/darkgreen,
 /turf/closed/wall/vampwall/junk,
 /area/vtm/interior/ghetto/fishermanswharf)
+"ZE" = (
+/obj/structure/vampdoor{
+	dir = 1;
+	lock_id = "ResHighEnd1"
+	},
+/obj/effect/turf_decal/siding/white{
+	dir = 1;
+	color = "#636363"
+	},
+/obj/effect/turf_decal/siding/white{
+	dir = 1;
+	color = "#636363"
+	},
+/turf/open/floor/city/plating_stone,
+/area/vtm/interior/apartment/fishermanswharf)
 "ZG" = (
 /turf/closed/wall/vampwall/rock,
 /area/vtm/outside/northbeach)
@@ -7642,6 +8406,16 @@
 	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/northbeach)
+"ZN" = (
+/obj/structure/chair/sofa/city_bench/wood/left,
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 12
+	},
+/obj/effect/turf_decal/darkpack/grass{
+	dir = 1
+	},
+/turf/open/floor/stone,
+/area/vtm/outside/fishermanswharf/suburbs)
 "ZP" = (
 /obj/structure/vampdoor/simple,
 /obj/effect/turf_decal/siding/white{
@@ -7667,6 +8441,9 @@
 	},
 /obj/effect/turf_decal/bordur/end{
 	dir = 1
+	},
+/obj/structure/table{
+	alpha = 0
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/northbeach)
@@ -7864,14 +8641,14 @@ rO
 rO
 rO
 rO
-rO
+HR
 rV
 wv
-bq
-bq
+HR
+HR
 UG
 qh
-vX
+HR
 rO
 rO
 rO
@@ -7971,14 +8748,14 @@ rO
 rO
 rO
 rO
-rO
-rV
-wv
+yL
+ee
+EE
+nn
 bq
-bq
-UG
-qh
-Fa
+jZ
+bI
+yL
 rO
 rO
 rO
@@ -8056,7 +8833,7 @@ rO
 rO
 rO
 rO
-ZB
+Yd
 zl
 rO
 rO
@@ -8079,12 +8856,12 @@ rO
 rO
 rO
 rO
-rV
-wv
-bq
-bq
-UG
-qh
+oc
+nD
+eE
+eE
+Ir
+RF
 Fa
 rO
 rO
@@ -8186,12 +8963,12 @@ rO
 rO
 rO
 rO
-rV
-wv
-bq
-bq
-UG
-qh
+oc
+nD
+eE
+eE
+Ir
+RF
 vX
 rO
 rO
@@ -8293,12 +9070,12 @@ rO
 rO
 rO
 rO
-rV
-wv
-bq
-bq
-UG
-qh
+oc
+nD
+eE
+eE
+Ir
+RF
 Fa
 rO
 rO
@@ -8400,12 +9177,12 @@ rO
 rO
 rO
 rO
-rV
-wv
-bq
-bq
-UG
-qh
+oc
+nD
+eE
+eE
+Ir
+RF
 vX
 rO
 rO
@@ -8507,12 +9284,12 @@ rO
 rO
 rO
 rO
-rV
-wv
-bq
-bq
-UG
-qh
+oc
+nD
+eE
+eE
+Ir
+RF
 Fa
 rO
 rO
@@ -8614,12 +9391,12 @@ rO
 rO
 rO
 rO
-rV
-wv
-bq
-bq
-UG
-qh
+oc
+nD
+eE
+eE
+Ir
+RF
 Fa
 rO
 rO
@@ -8721,12 +9498,12 @@ rO
 rO
 rO
 rO
-rV
-wv
-bq
-bq
-UG
-qh
+oc
+nD
+eE
+eE
+Ir
+RF
 vX
 rO
 rO
@@ -8828,12 +9605,12 @@ rO
 rO
 rO
 rO
-rV
-wv
-bq
-bq
-UG
-qh
+oc
+nD
+eE
+eE
+Ir
+RF
 Fa
 rO
 rO
@@ -8935,12 +9712,12 @@ rO
 rO
 rO
 rO
-rV
-wv
-bq
-bq
-UG
-qh
+oc
+nD
+eE
+eE
+Ir
+RF
 Fa
 rO
 rO
@@ -9042,12 +9819,12 @@ rO
 rO
 rO
 rO
-rV
-wv
-bq
-bq
-UG
-qh
+oc
+nD
+eE
+eE
+Ir
+RF
 vX
 rO
 rO
@@ -9149,12 +9926,12 @@ rO
 rO
 rO
 rO
-rV
-wv
-bq
-bq
-UG
-qh
+oc
+nD
+eE
+eE
+Ir
+RF
 Fa
 rO
 rO
@@ -9198,7 +9975,7 @@ rk
 rk
 nK
 nK
-Lf
+tw
 Gx
 Vl
 Oz
@@ -9256,12 +10033,12 @@ rO
 rO
 rO
 rO
-rV
-wv
-bq
-bq
-UG
-qh
+oc
+nD
+eE
+eE
+Ir
+RF
 Fa
 rO
 rO
@@ -9327,7 +10104,7 @@ rO
 rO
 rO
 rO
-Ok
+RE
 xP
 eY
 Fa
@@ -9363,12 +10140,12 @@ rO
 rO
 rO
 rO
-rV
-wv
-bq
-bq
-UG
-qh
+oc
+nD
+eE
+eE
+Ir
+RF
 vX
 rO
 rO
@@ -9470,12 +10247,12 @@ rO
 rO
 rO
 rO
-rV
-wv
-bq
-bq
-UG
-qh
+oc
+nD
+eE
+eE
+Ir
+RF
 Fa
 rO
 rO
@@ -9577,12 +10354,12 @@ rO
 rO
 rO
 rO
-IT
-wv
-bq
-bq
-UG
-eG
+oc
+nD
+eE
+eE
+Ir
+RF
 Fa
 rO
 rO
@@ -9648,7 +10425,7 @@ rO
 rO
 rO
 rO
-Ok
+RE
 xP
 eY
 Fa
@@ -9684,12 +10461,12 @@ rO
 rO
 rO
 rO
-IT
-wv
-bq
-bq
-UG
-eG
+oc
+nD
+eE
+eE
+Ir
+RF
 vX
 rO
 rO
@@ -9755,7 +10532,7 @@ rO
 rO
 rO
 rO
-Ok
+RE
 xP
 eY
 Fa
@@ -9791,12 +10568,12 @@ rO
 rO
 rO
 rO
-IT
-wv
-bq
-bq
-UG
-eG
+oc
+nD
+eE
+eE
+Ir
+RF
 Fa
 rO
 rO
@@ -9862,7 +10639,7 @@ rO
 rO
 rO
 rO
-Ok
+RE
 xP
 eY
 Fa
@@ -9898,12 +10675,12 @@ rO
 rO
 rO
 rO
-HR
-kW
-hq
-xu
-mK
-HR
+oc
+BQ
+he
+he
+Tx
+RF
 Fa
 rO
 rO
@@ -10005,12 +10782,12 @@ rO
 rO
 rO
 rO
-yj
+oc
 BQ
 he
 Wg
 Tx
-Zb
+RF
 vX
 rO
 rO
@@ -10112,12 +10889,12 @@ ja
 rO
 rO
 rO
-yj
+oc
 BQ
 he
 he
 Tx
-Zb
+RF
 Fa
 rO
 rO
@@ -10219,12 +10996,12 @@ ja
 ja
 ja
 ja
-yj
+oc
 BQ
 he
 he
 Tx
-Zb
+RF
 xy
 ja
 ja
@@ -10290,7 +11067,7 @@ LE
 LE
 LE
 LE
-Ok
+RE
 xP
 eY
 Wf
@@ -10326,12 +11103,12 @@ Kn
 ja
 ja
 ja
-yj
+oc
 BQ
 he
 he
 Tx
-Zb
+RF
 Tz
 ja
 ja
@@ -10397,7 +11174,7 @@ Sh
 Sh
 Sh
 Sh
-Ok
+RE
 xP
 eY
 YB
@@ -10432,16 +11209,16 @@ Sh
 BW
 Lc
 LE
-px
-yj
+LE
+oc
 BQ
 he
 he
 Tx
-Zb
+RF
 pm
-px
-px
+LE
+LE
 Cb
 Sh
 Sh
@@ -10504,7 +11281,7 @@ Sh
 Sh
 Sh
 Sh
-Ok
+RE
 xP
 eY
 Rb
@@ -10538,18 +11315,18 @@ Sh
 Sh
 Sh
 Sh
-tc
-Pw
-yj
+Sh
+Sh
+oc
 BQ
 he
 he
 Tx
-Zb
-Nd
-MB
-iw
-Da
+RF
+zo
+Sh
+Sh
+Sh
 Sh
 Sh
 Sh
@@ -10645,21 +11422,21 @@ Sh
 Sh
 Sh
 Sh
-dW
-Pw
-yj
+Sh
+Sh
+oc
 BQ
 he
 he
 Tx
-Zb
-SR
-Lj
-CT
-pL
-VQ
-VQ
-rU
+RF
+ug
+Sh
+Sh
+Sh
+Sh
+Sh
+zb
 in
 Pq
 kG
@@ -10667,8 +11444,8 @@ Pq
 Pq
 Pq
 cE
-mb
-rU
+fL
+zb
 Fw
 yf
 lT
@@ -10751,15 +11528,15 @@ Sh
 Sh
 Sh
 Sh
-tc
-ga
-MB
-yj
+Sh
+Sh
+Sh
+oc
 BQ
 he
 he
 Tx
-VJ
+wf
 BY
 QL
 vE
@@ -10824,7 +11601,7 @@ Sh
 Sh
 Sh
 Sh
-Sh
+BH
 Os
 xP
 wK
@@ -10858,16 +11635,16 @@ Sh
 Sh
 Sh
 Sh
-tc
-Pw
-MB
-yj
+Sh
+Sh
+Sh
+oc
 BQ
 he
 he
 Tx
 Eq
-AU
+Ph
 mE
 Pq
 Pq
@@ -10931,7 +11708,7 @@ LM
 LM
 LM
 LM
-Gk
+ju
 ZL
 xP
 dS
@@ -10965,16 +11742,16 @@ Sh
 Sh
 Sh
 Sh
-tc
-Pw
-MB
-yj
+Sh
+Sh
+Sh
+oc
 BQ
 he
 he
 Tx
 Eq
-AU
+Ph
 mE
 Pq
 Pq
@@ -11073,7 +11850,7 @@ Sh
 Sh
 Sh
 Sh
-vC
+Sh
 IO
 cf
 BQ
@@ -11180,15 +11957,15 @@ Sh
 Sh
 Sh
 Sh
-vC
-Eq
+Sh
+on
 Eq
 BQ
 he
 he
 Tx
 Eq
-AU
+Ph
 mE
 Pq
 Pq
@@ -11287,15 +12064,15 @@ Sh
 Sh
 Sh
 Sh
-vC
-Eq
+Sh
+on
 Eq
 BQ
 he
 he
 Tx
 Eq
-AU
+Ph
 mE
 Pq
 Pq
@@ -11342,7 +12119,7 @@ Gx
 Gx
 Gx
 Gx
-mO
+tw
 Gx
 Za
 vD
@@ -11394,15 +12171,15 @@ Sh
 Sh
 Sh
 Sh
-vC
-Eq
+Sh
+on
 Eq
 BQ
 he
 he
 Tx
 Eq
-AU
+Ph
 mE
 ZU
 iJ
@@ -11501,15 +12278,15 @@ Sh
 Sh
 Sh
 Sh
-vC
-Eq
+Sh
+on
 Eq
 BQ
 he
 he
 Tx
 Eq
-AU
+Ph
 mE
 Pq
 Pq
@@ -11573,7 +12350,7 @@ LM
 LM
 LM
 LM
-Gk
+Ju
 Wd
 Sx
 bP
@@ -11581,42 +12358,42 @@ Sx
 Sx
 Sx
 QY
-vC
+zo
+eb
+aY
+ds
+Sh
+Sh
+Sh
+Sh
+Sh
+Sh
+Sh
+Sh
+Sh
+Sh
+Sh
+Sh
+Sh
+Sh
 eb
 aY
 uz
 vC
-vC
-vC
-vC
-vC
-vC
-vC
-vC
-vC
-vC
-vC
-vC
-vC
-vC
-eb
-aY
-uz
-vC
-vC
-vC
-vC
-vC
-vC
-vC
-Eq
+Sh
+Sh
+Sh
+Sh
+Sh
+Sh
+on
 Eq
 BQ
 he
 he
 Tx
 Eq
-AU
+Ph
 mE
 Pq
 Pq
@@ -11666,9 +12443,17 @@ Gx
 nK
 nK
 nK
-Eq
-Eq
+FA
+FA
 ic
+FA
+Ye
+Eq
+nS
+FA
+FA
+FA
+TO
 Eq
 Eq
 Eq
@@ -11676,54 +12461,46 @@ Eq
 Eq
 Eq
 Eq
+Eq
+Eq
+Eq
+Dj
+FA
+Ye
+gk
+nS
+FA
 ic
-Eq
-Eq
-Eq
-Eq
-Eq
-Eq
-Eq
-Eq
-Eq
-Eq
+FA
+FA
+FA
+FA
 ic
-Eq
+FA
+FA
+FA
+FA
+FA
+ic
+FA
 Eq
 gk
 Eq
-Eq
+FA
 ic
-Eq
-Eq
-Eq
-Eq
-ic
-Eq
-Eq
-Eq
-Eq
-Eq
-ic
-Eq
-Eq
-gk
-Eq
-Eq
-ic
-Eq
-Eq
-Eq
-Eq
-Eq
-Eq
+FA
+FA
+FA
+FA
+FA
+Ye
 Eq
 BQ
 he
 he
 Tx
 Eq
-AU
+Ph
 mE
 Qs
 Qs
@@ -13720,12 +14497,12 @@ wL
 ZY
 ws
 oe
-tv
-tv
-tv
+Eb
+Eb
+Eb
 oe
 CX
-uZ
+dh
 PM
 DA
 oe
@@ -13807,9 +14584,9 @@ ZY
 ZY
 ZY
 Rv
-ft
-ft
-ft
+Xk
+zn
+zn
 Rv
 Rv
 Rv
@@ -13826,10 +14603,10 @@ xq
 ZY
 ZY
 ws
-dj
-Ny
+PV
+Wr
 gw
-uA
+TB
 jP
 CX
 dC
@@ -13913,7 +14690,7 @@ Rv
 Rv
 Rv
 Rv
-WQ
+Rx
 OE
 WR
 FD
@@ -13933,7 +14710,7 @@ xq
 ZY
 ZY
 ws
-dj
+PV
 lO
 QH
 TB
@@ -13941,7 +14718,7 @@ TB
 oe
 oe
 bh
-PU
+Ch
 oe
 HW
 VW
@@ -14017,8 +14794,8 @@ ZY
 ZY
 ZY
 zG
-Gz
-hH
+bm
+dl
 Uv
 WQ
 Ee
@@ -14027,7 +14804,7 @@ FD
 Gq
 HZ
 mm
-tv
+HH
 Ib
 ZY
 vW
@@ -14040,12 +14817,12 @@ xq
 ZY
 ZY
 ws
-dj
+PV
 dk
 TB
 TB
 TB
-iy
+JP
 TB
 TB
 TB
@@ -14084,7 +14861,7 @@ RQ
 OB
 aq
 Bl
-uk
+SQ
 cH
 mk
 Qd
@@ -14095,7 +14872,7 @@ hu
 hu
 hu
 RX
-Tu
+st
 Tu
 Tu
 Tu
@@ -14133,8 +14910,8 @@ HZ
 HZ
 dA
 HZ
-mm
-tv
+kO
+HH
 ws
 ZY
 vW
@@ -14147,13 +14924,13 @@ oL
 ZY
 ZY
 ws
-bh
-IV
-WE
-tK
+hP
+TB
+Us
+TB
 TB
 bh
-TB
+yg
 TB
 TB
 pI
@@ -14241,7 +15018,7 @@ HZ
 HZ
 HZ
 mm
-tv
+HH
 Ib
 ZY
 tu
@@ -14260,13 +15037,13 @@ oe
 oe
 oe
 bh
-oA
+Mh
+cb
 TB
 TB
+IV
+LP
 TB
-IW
-TN
-uY
 oe
 wP
 wP
@@ -14293,7 +15070,7 @@ vQ
 ow
 IS
 XV
-mV
+zU
 tL
 tL
 jV
@@ -14306,7 +15083,7 @@ ks
 Bl
 XH
 iv
-LR
+EZ
 hu
 bJ
 VW
@@ -14334,9 +15111,9 @@ ZY
 ZY
 ZY
 Rv
-ft
-ft
-ft
+zn
+zn
+zn
 zG
 eh
 Li
@@ -14367,7 +15144,7 @@ Kf
 Kf
 Kf
 bh
-TB
+yg
 TB
 TB
 TB
@@ -14415,7 +15192,7 @@ wM
 hu
 hu
 hu
-eE
+Hc
 wk
 VW
 VW
@@ -14440,9 +15217,9 @@ ZY
 ZY
 ZY
 Ib
-lA
+fa
 Kl
-fG
+qI
 HZ
 Rv
 zG
@@ -14473,7 +15250,7 @@ Kf
 Kf
 Kf
 Kf
-gM
+wW
 TB
 TB
 TB
@@ -14547,12 +15324,12 @@ MM
 ZY
 ZY
 Ib
-lA
+fa
 Wb
 cI
 HZ
 HZ
-pj
+FS
 HZ
 HZ
 HZ
@@ -14560,7 +15337,7 @@ HZ
 Kf
 Kf
 HZ
-aQ
+yc
 LJ
 AV
 Su
@@ -14587,7 +15364,7 @@ oe
 bh
 TB
 TB
-TB
+ew
 oe
 wP
 Hp
@@ -14654,13 +15431,13 @@ ZY
 ZY
 ZY
 ws
-lA
+fa
 cW
 HZ
 HZ
 HZ
 WQ
-HZ
+fH
 HZ
 HZ
 HZ
@@ -14687,7 +15464,7 @@ FX
 AX
 Kf
 Kf
-Wp
+ZE
 pM
 Jp
 LG
@@ -14762,13 +15539,13 @@ ZY
 ZY
 ZY
 vz
-sQ
-UU
-yP
+vz
+bw
+FT
 Rv
 Rv
 zG
-PR
+CM
 WQ
 pu
 HZ
@@ -14798,7 +15575,7 @@ bv
 OF
 pM
 pM
-bO
+oR
 TB
 MF
 oe
@@ -14869,16 +15646,16 @@ ZY
 ZY
 ZY
 vz
-FP
+EA
 vw
 vw
-ce
+yW
 zG
-Yp
+vy
 kx
 Rv
 Rv
-Kj
+wE
 Rv
 Rv
 Rv
@@ -14904,7 +15681,7 @@ xc
 QM
 pM
 pM
-pM
+nX
 oe
 TB
 TB
@@ -14989,13 +15766,13 @@ Ar
 vm
 Ar
 BD
-Tk
-Tk
-Tk
-Tk
-tm
+ST
+ST
+ST
+jF
+Qa
 qr
-cD
+cG
 Tk
 QR
 Su
@@ -15083,15 +15860,15 @@ ZY
 ZY
 ZY
 vz
+GJ
 vw
+DC
 OH
-Wa
-vw
 zG
 Ps
 kx
 Rv
-sq
+gr
 Ar
 xQ
 Ar
@@ -15100,9 +15877,9 @@ Tk
 Tk
 Tk
 Tk
-tm
-qr
-cD
+Tk
+Dx
+Tk
 Tk
 QR
 Su
@@ -15118,7 +15895,7 @@ xc
 Mb
 fv
 Cy
-BV
+GZ
 oe
 LJ
 LJ
@@ -15203,13 +15980,13 @@ Ar
 Ar
 Ar
 BD
-Tk
-Tk
-Tk
-Tk
-tm
-qr
-cD
+Hk
+Hk
+Hk
+VI
+Hi
+RH
+PX
 Tk
 QR
 Su
@@ -15220,7 +15997,7 @@ oe
 oe
 oe
 oe
-bf
+yd
 oe
 oe
 oe
@@ -15233,7 +16010,7 @@ LJ
 OW
 wP
 ik
-At
+mt
 os
 SP
 Fz
@@ -15318,29 +16095,29 @@ vW
 Su
 cD
 Tk
-QR
+LA
 qr
 Fk
-Tk
-Tk
-JM
+dv
+ST
+cQ
 Ar
 vm
+KX
 Ar
-hv
 oe
 jT
 jT
 rE
 jT
-NA
-ZY
+jT
+SN
 YL
-bt
+cp
 OW
 wP
 ik
-At
+mt
 os
 zy
 Ll
@@ -15425,26 +16202,26 @@ vW
 Su
 cD
 Tk
-QR
-qr
-Fk
+Tk
+Dx
+Tk
 Tk
 Tk
 JM
 Ar
-Wi
+xQ
 Ar
-RI
+Ar
 oe
-ZY
-ZY
-ZY
-iM
-iM
-ZY
-iM
-iM
-zu
+jT
+Xz
+Kb
+Kb
+Ko
+tY
+Ma
+JR
+tC
 wP
 ik
 ik
@@ -15532,30 +16309,30 @@ vW
 Su
 cD
 Tk
-QR
-qr
-Fk
-Tk
-Tk
-JM
+pB
+qY
+Kd
+uh
+Hk
+mx
 Ar
-Ar
+gV
 YI
 nJ
 oe
-ZY
-xn
+jT
+ZN
 sj
 SU
-ZY
-ZY
-ZY
-iM
-zu
+jT
+jT
+jT
+JX
+tC
 wP
 wP
 ik
-mt
+os
 zy
 Ll
 Ll
@@ -15590,7 +16367,7 @@ tL
 XL
 DN
 Qw
-on
+Ov
 hu
 hu
 os
@@ -15650,15 +16427,15 @@ oe
 oe
 oe
 oe
-ZY
-Tq
+jT
+db
 sj
 yt
-ZY
+jT
 MM
-ZY
-iM
-OW
+jT
+JX
+tC
 OW
 wP
 ik
@@ -15753,23 +16530,23 @@ ZY
 ZY
 ZY
 SV
-ZY
-ZY
-ZY
-ZY
-ZY
-ZY
-ZY
-ZY
-ZY
-ZY
-ZY
-iM
-iM
+jT
+jT
+jT
+jT
+jT
+KK
+jT
+jT
+jT
+jT
+jT
+JX
+tC
 OW
 wP
 ik
-mt
+os
 ss
 Ll
 Ll
@@ -15830,14 +16607,14 @@ wP
 wP
 Rv
 Rv
-ft
-ft
-ft
+Op
+Op
+Op
 Rv
 zG
 XM
 dZ
-Gc
+EM
 bx
 fk
 BK
@@ -15856,23 +16633,23 @@ Tk
 QR
 Su
 xq
-ZY
-iM
-iM
-MT
-iM
-ZY
-iM
-iM
-iM
-ZY
-ZY
-ZY
-ZY
-ZY
-ZY
-ZY
-iM
+Ko
+Kb
+Kb
+Td
+Kb
+Kb
+Ko
+Kb
+GD
+Ic
+nj
+nj
+bi
+nj
+nj
+sy
+tC
 zu
 wP
 lW
@@ -15936,7 +16713,7 @@ rk
 rk
 wP
 YR
-Fe
+We
 vd
 vd
 Kq
@@ -15967,19 +16744,19 @@ ZY
 ZY
 ZY
 SV
-ZY
-ZY
-ZY
-ZY
+jT
+jT
+jT
+jT
 oe
-tv
-tv
-tv
+cB
+cB
+cB
 oe
-ZY
+Bp
 Tn
-PI
-Ia
+je
+OW
 zu
 wP
 lW
@@ -15994,7 +16771,7 @@ Xb
 QE
 Fr
 Qd
-ma
+rh
 lW
 ow
 ow
@@ -16011,7 +16788,7 @@ bp
 XV
 tL
 Zw
-jv
+du
 Bl
 dr
 XH
@@ -16050,7 +16827,7 @@ vd
 IC
 Rv
 zG
-gR
+LW
 Rv
 bx
 fc
@@ -16077,9 +16854,9 @@ oe
 oe
 oe
 oe
-tv
+cB
 dF
-nY
+mj
 FX
 aJ
 oe
@@ -16122,7 +16899,7 @@ NG
 Bl
 XK
 cV
-LR
+EZ
 RL
 jx
 Oq
@@ -16150,7 +16927,7 @@ rk
 rk
 wP
 YR
-vd
+RU
 vd
 vd
 vd
@@ -16159,7 +16936,7 @@ bx
 HZ
 HZ
 Sl
-zw
+lX
 dD
 dD
 dD
@@ -16174,18 +16951,18 @@ vW
 Su
 cD
 Tk
-QR
+LA
 qr
-Fk
-Tk
-ZI
+Qa
+Df
+kB
 Ar
-Mn
+wR
 WU
 Cq
 dF
-jb
-Yv
+UB
+lY
 lf
 ux
 Kf
@@ -16258,11 +17035,11 @@ wP
 wP
 YR
 yD
-xs
+kd
 vd
 vd
 vd
-JS
+lN
 HZ
 HZ
 HZ
@@ -16281,13 +17058,13 @@ vW
 Su
 cD
 Tk
-QR
-qr
-Fk
+Tk
+Dx
+Tk
 Tk
 ZI
 Ar
-ME
+xQ
 Ar
 Ar
 dF
@@ -16298,8 +17075,8 @@ BO
 BO
 BO
 oe
-tv
-tv
+jU
+jU
 oe
 wP
 wP
@@ -16388,25 +17165,25 @@ Fd
 Su
 cD
 Tk
-QR
-qr
-Fk
-Tk
-ZI
+pB
+qY
+Hi
+uh
+UI
 Ar
 Ar
 ms
 Ar
 dF
-IF
+Zs
 HZ
-HZ
-HZ
-HZ
+mm
+cF
+mm
 HZ
 yi
-BV
-uO
+pM
+AS
 oe
 oe
 wP
@@ -16417,7 +17194,7 @@ tL
 Tl
 tL
 tL
-tL
+zO
 tL
 tL
 QO
@@ -16444,7 +17221,7 @@ tL
 ZP
 XH
 XH
-LR
+EZ
 hu
 TQ
 os
@@ -16472,7 +17249,7 @@ zG
 Gz
 Gz
 MK
-Xw
+cx
 HZ
 HZ
 Sl
@@ -16483,7 +17260,7 @@ HZ
 JF
 AH
 AH
-Js
+JL
 LJ
 LJ
 aS
@@ -16503,12 +17280,12 @@ oe
 oe
 oe
 oe
-km
-dF
-fH
+yJ
+sn
+Xt
 HZ
-Cr
-Cr
+HZ
+HZ
 HZ
 HZ
 Gj
@@ -16518,7 +17295,7 @@ oI
 oe
 wP
 ZD
-Ho
+nw
 Rg
 tL
 lW
@@ -16558,7 +17335,7 @@ os
 os
 os
 os
-Ej
+BL
 Dz
 rk
 rk
@@ -16579,7 +17356,7 @@ zG
 Al
 Li
 Li
-FN
+WG
 Ro
 HZ
 Cr
@@ -16611,11 +17388,11 @@ yV
 rj
 dF
 vr
-Ht
-Xt
+cY
 HZ
-Pu
-Pu
+HZ
+Cr
+Cr
 HZ
 HZ
 Kc
@@ -16635,8 +17412,8 @@ os
 er
 gJ
 lW
-VA
-VA
+ji
+ji
 lW
 ow
 ow
@@ -16660,7 +17437,7 @@ tL
 Kr
 NG
 hu
-PJ
+os
 os
 os
 os
@@ -16717,12 +17494,12 @@ ph
 LJ
 dT
 dF
-OZ
-Zh
+Jz
+cY
 HZ
 HZ
-li
-li
+Pu
+Pu
 HZ
 HZ
 yI
@@ -16754,7 +17531,7 @@ vQ
 ow
 ow
 FW
-uk
+SQ
 iD
 Qd
 MO
@@ -16774,7 +17551,7 @@ St
 os
 Ej
 Ej
-BL
+Ej
 bJ
 rk
 rk
@@ -16790,7 +17567,7 @@ rk
 rk
 wP
 zG
-hH
+dl
 Li
 Li
 FN
@@ -16828,8 +17605,8 @@ gC
 cY
 HZ
 HZ
-HZ
-HZ
+li
+li
 HZ
 HZ
 de
@@ -16869,19 +17646,19 @@ xg
 uX
 GS
 RL
-jv
+du
 zO
 Kw
 QB
 hu
-os
+PJ
 os
 os
 os
 os
 St
 Ej
-Ej
+II
 bJ
 rk
 rk
@@ -16939,16 +17716,16 @@ HZ
 HZ
 ih
 HZ
-Dy
-YA
-Nl
+AM
+hX
+jS
 oe
 Dz
 Dz
 yS
 JV
 GA
-sY
+PA
 lW
 os
 os
@@ -16969,12 +17746,12 @@ Ll
 xX
 hu
 JW
-FJ
-Yl
+tJ
+tJ
 hu
-eO
-bp
-bp
+gd
+My
+My
 hu
 hu
 hu
@@ -17040,9 +17817,9 @@ Vd
 oe
 oe
 dF
-aH
+mu
 AR
-aH
+mu
 oe
 oe
 oe
@@ -17051,7 +17828,7 @@ oe
 oe
 oe
 mt
-Oj
+mt
 lW
 lW
 lW
@@ -17078,7 +17855,7 @@ tD
 os
 os
 os
-WH
+gN
 os
 os
 St
@@ -17111,7 +17888,7 @@ rk
 rk
 wP
 bx
-HZ
+fH
 HZ
 HZ
 HZ
@@ -17121,21 +17898,21 @@ HZ
 HZ
 HZ
 HZ
-eK
+Ak
 Ar
 Ar
 vm
 Ar
 Ar
 lp
-Tk
-Tk
-Tk
-Tk
-Tk
+ST
+ST
+ST
+ST
+jF
 tm
 qr
-cD
+cG
 Tk
 QR
 Su
@@ -17144,8 +17921,8 @@ ZY
 ws
 ws
 oe
-zJ
-zf
+dF
+Hj
 vd
 vd
 CX
@@ -17157,8 +17934,8 @@ wk
 os
 os
 os
-os
-os
+ok
+WY
 os
 WH
 WY
@@ -17184,11 +17961,11 @@ xX
 tD
 os
 os
-IM
-mt
-os
-ay
-Oj
+Nk
+Nk
+wk
+gX
+dJ
 os
 pa
 WY
@@ -17229,7 +18006,7 @@ bx
 HZ
 HZ
 Rv
-Ar
+xx
 Ar
 Ar
 Ar
@@ -17240,9 +18017,9 @@ Tk
 Tk
 Tk
 Tk
-tm
-qr
-cD
+Tk
+Dx
+Tk
 Tk
 QR
 Su
@@ -17250,7 +18027,7 @@ xq
 ZY
 ZY
 ws
-zJ
+dF
 Bb
 vd
 sK
@@ -17258,7 +18035,7 @@ vd
 CX
 YJ
 uU
-Sj
+yK
 oe
 wk
 os
@@ -17267,12 +18044,12 @@ os
 os
 bN
 St
-mt
+os
 wk
 lU
 os
 os
-mt
+os
 WY
 my
 my
@@ -17309,7 +18086,7 @@ rv
 os
 LD
 Ej
-Ej
+BL
 bJ
 rk
 rk
@@ -17326,13 +18103,13 @@ rk
 wP
 wP
 Rv
-yy
+kX
 Vs
 Vs
 xz
 HZ
 HZ
-pj
+eT
 HZ
 HZ
 Rv
@@ -17347,9 +18124,9 @@ Tk
 Tk
 Tk
 Tk
-tm
-qr
-cD
+Tk
+Dx
+Tk
 Tk
 QR
 Su
@@ -17357,8 +18134,8 @@ xq
 NA
 ZY
 ws
-zJ
-UY
+dF
+am
 UQ
 vd
 vd
@@ -17433,17 +18210,17 @@ rk
 rk
 wP
 Rv
-UL
+di
 Vs
 Vs
 Rm
 HZ
-HZ
+Qo
 bx
 Zs
 HZ
 Rv
-sq
+nI
 Ar
 xQ
 Ar
@@ -17454,9 +18231,9 @@ Tk
 Tk
 Tk
 Tk
-tm
-qr
-cD
+Tk
+Dx
+Tk
 Tk
 QR
 Su
@@ -17465,9 +18242,9 @@ NA
 ZY
 ws
 oe
-zJ
-YU
-QT
+dF
+RU
+Ih
 GO
 oe
 Su
@@ -17540,12 +18317,12 @@ rk
 rk
 wP
 Rv
-di
-Vs
+UL
+EL
 cg
-Ym
+RS
 HZ
-xf
+oK
 Rv
 Rv
 Rv
@@ -17556,14 +18333,14 @@ Xo
 Ar
 Ar
 lp
-Tk
-Tk
-Tk
-Tk
-Tk
-tm
-qr
-cD
+Hk
+Hk
+Hk
+Hk
+VI
+Kk
+qY
+PX
 Tk
 QR
 Su
@@ -17649,12 +18426,12 @@ wP
 Rv
 Rv
 Rv
-mP
+fH
 HZ
 HZ
-HZ
+ID
 zG
-Yp
+vy
 kx
 Rv
 Rv
@@ -17667,8 +18444,8 @@ ZY
 ZY
 ZY
 ZY
-CC
-Fd
+vW
+Su
 Su
 cD
 Tk
@@ -17720,7 +18497,7 @@ tD
 os
 os
 Bl
-on
+Ov
 Qw
 Qr
 tL
@@ -17756,11 +18533,11 @@ wP
 wP
 wP
 Rv
-kM
-kM
+fH
 HZ
 HZ
-aa
+HZ
+GB
 kx
 kx
 Mz
@@ -17838,7 +18615,7 @@ DD
 Cp
 hu
 Bl
-Ci
+lC
 hu
 hu
 Fx
@@ -17863,9 +18640,9 @@ rk
 rk
 wP
 Rv
-ft
-ft
-ft
+Op
+Op
+Op
 Rv
 zG
 xl
@@ -17912,7 +18689,7 @@ AZ
 tL
 tL
 tL
-mG
+zD
 MO
 Ud
 Zz
@@ -18129,7 +18906,7 @@ zO
 Sz
 MO
 XI
-uk
+SQ
 EY
 lJ
 jz
@@ -18221,7 +18998,7 @@ oe
 CX
 Uq
 uU
-Sj
+yK
 pi
 jo
 at
@@ -18265,7 +19042,7 @@ hu
 hu
 hu
 Bl
-Ci
+lC
 hu
 hu
 hu
@@ -18368,7 +19145,7 @@ XV
 tL
 tL
 XV
-it
+ek
 NG
 NG
 dw
@@ -18436,7 +19213,7 @@ vP
 Bx
 Kf
 Kf
-rT
+DJ
 TB
 TB
 TB
@@ -18446,9 +19223,9 @@ wP
 Bl
 nk
 XK
-xY
+NH
 hu
-GY
+mt
 ok
 os
 os
@@ -18471,10 +19248,10 @@ uj
 uj
 uj
 uj
+rS
+tL
+tL
 Gr
-tL
-tL
-Tl
 tL
 Le
 Xh
@@ -18651,7 +19428,7 @@ ie
 Kf
 Mr
 pi
-Pz
+xG
 WE
 IV
 oe
@@ -18691,7 +19468,7 @@ hu
 XV
 dO
 zO
-fZ
+kl
 QB
 tL
 hu
@@ -18748,8 +19525,8 @@ Su
 Su
 dF
 tz
-hH
-IU
+dl
+dd
 pZ
 gs
 HQ
@@ -19042,92 +19819,92 @@ rk
 rk
 rk
 rk
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+fT
+fT
+fT
+fT
+fT
+fT
+fT
+fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -19149,92 +19926,92 @@ rk
 rk
 rk
 rk
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+fT
+fT
+fT
+fT
+fT
+fT
+fT
+fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -19256,92 +20033,92 @@ rk
 rk
 rk
 rk
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -19363,92 +20140,92 @@ rk
 rk
 rk
 rk
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -19470,92 +20247,92 @@ rk
 rk
 rk
 rk
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -19579,90 +20356,90 @@ rk
 rk
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -19686,90 +20463,90 @@ rk
 rk
 rk
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -19795,88 +20572,88 @@ rk
 wP
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -19903,87 +20680,87 @@ rk
 rk
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -20010,87 +20787,87 @@ rk
 rk
 rk
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -20119,85 +20896,85 @@ wP
 wP
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -20226,85 +21003,85 @@ wP
 wP
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -20333,85 +21110,85 @@ wP
 wP
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 zt
 zt
 zt
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -20440,85 +21217,85 @@ wP
 wP
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 zt
 zt
 zt
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -20547,85 +21324,85 @@ wP
 wP
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 zt
 zt
 zt
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -20654,85 +21431,85 @@ wP
 wP
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 zt
 zt
 zt
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -20761,85 +21538,85 @@ wP
 wP
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 zt
 zt
 zt
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -20867,86 +21644,86 @@ wP
 wP
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 zt
 zt
 zt
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -20973,87 +21750,87 @@ wP
 wP
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 zt
 zt
 zt
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -21080,87 +21857,87 @@ wP
 wP
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 zt
 zt
 zt
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-zt
-zt
-zt
-zt
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+YG
+YG
+YG
+YG
+YG
+YG
+pC
+pC
+pC
+pC
+pC
 zt
 zt
 zt
 zt
 zt
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+zt
+zt
+zt
+zt
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -21186,71 +21963,71 @@ wP
 wP
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 zt
 zt
 zt
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-zt
-zt
-zt
-zt
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 zt
 zt
 zt
 zt
 zt
 zt
-fT
-fT
-fT
-fT
+zt
+zt
+zt
+zt
+pC
+pC
+pC
+pC
 YG
 YG
 YG
 YG
 YG
 YG
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
 zt
 zt
 zt
@@ -21264,10 +22041,10 @@ zt
 zt
 zt
 zt
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
 rk
 rk
 rk
@@ -21294,18 +22071,18 @@ wP
 wP
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 zt
 zt
 zt
@@ -21319,18 +22096,18 @@ zt
 zt
 zt
 zt
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 zt
 zt
 zt
@@ -21345,18 +22122,18 @@ zt
 zt
 zt
 zt
-fT
-fT
-fT
+pC
+pC
+pC
 YG
 YG
 YG
 YG
 YG
 YG
-fT
-fT
-fT
+pC
+pC
+pC
 zt
 zt
 zt
@@ -21373,8 +22150,8 @@ zt
 zt
 zt
 zt
-fT
-fT
+pC
+pC
 rk
 rk
 rk
@@ -21401,15 +22178,15 @@ wP
 wP
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 zt
 zt
 zt
@@ -21480,8 +22257,8 @@ zt
 zt
 zt
 zt
-fT
-fT
+pC
+pC
 rk
 rk
 rk
@@ -21508,13 +22285,13 @@ wP
 wP
 wP
 wP
-fT
-fT
-fT
-fT
-fT
-fT
-fT
+pC
+pC
+pC
+pC
+pC
+pC
+pC
 zt
 zt
 zt
@@ -24864,19 +25641,19 @@ wP
 wP
 wP
 wP
-Uy
-CD
-CD
-CD
-CD
-CD
-CD
-CD
-CD
-CD
-CD
-CD
-ki
+lg
+pV
+pV
+pV
+pV
+pV
+pV
+pV
+pV
+pV
+WM
+pV
+KY
 YG
 YG
 YG
@@ -24983,8 +25760,8 @@ Pa
 Pa
 Pa
 Pa
-NN
-ki
+IP
+KY
 YG
 YG
 YG
@@ -25091,7 +25868,7 @@ Pa
 Pa
 Pa
 Pa
-uu
+qM
 YG
 YG
 YG
@@ -25198,7 +25975,7 @@ Pa
 Pa
 Pa
 Pa
-uu
+qM
 gp
 gp
 gp
@@ -25305,7 +26082,7 @@ Pa
 Pa
 Pa
 Pa
-uu
+qM
 gp
 gp
 gp
@@ -25412,7 +26189,7 @@ Pa
 Pa
 Pa
 Pa
-uu
+qM
 gp
 gp
 gp
@@ -25519,7 +26296,7 @@ Pa
 Pa
 Pa
 Pa
-uu
+qM
 gp
 gp
 gp
@@ -25626,7 +26403,7 @@ Pa
 Pa
 Pa
 Pa
-uu
+qM
 gp
 gp
 gp
@@ -25733,7 +26510,7 @@ fy
 fy
 fy
 fy
-UV
+HJ
 gp
 gp
 gp
@@ -25840,7 +26617,7 @@ GU
 GU
 GU
 GU
-EX
+nQ
 gp
 gp
 gp
@@ -25947,7 +26724,7 @@ GU
 GU
 GU
 GU
-EX
+nQ
 gp
 gp
 gp
@@ -26054,7 +26831,7 @@ GU
 GU
 GU
 Jr
-EX
+nQ
 gp
 gp
 gp
@@ -26161,7 +26938,7 @@ GU
 GU
 GU
 GU
-EX
+nQ
 gp
 gp
 gp
@@ -26267,8 +27044,8 @@ GU
 GU
 GU
 GU
-dg
-az
+Az
+BI
 gp
 gp
 gp
@@ -26347,7 +27124,7 @@ sR
 sR
 vs
 SA
-SA
+UR
 SA
 SA
 SA
@@ -26362,19 +27139,19 @@ gv
 wP
 wP
 wP
-Nt
-hs
-hs
-hs
-Lv
-OP
-OP
-OP
-OP
-OP
-OP
-OP
-az
+rr
+Of
+Of
+Of
+fZ
+Mk
+Mk
+Mk
+Mk
+Mk
+Mk
+Mk
+BI
 gp
 gp
 gp

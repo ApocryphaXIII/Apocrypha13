@@ -167,6 +167,54 @@
 	fire_controled = FALSE
 	domain = FALSE
 
+/area/vtm/interior/financialdistrict/overhang
+	name = "Financial District Overhang"
+	ambience_index = AMBIENCE_CITY
+	fire_controled = FALSE
+	domain = FALSE
+
+/area/vtm/interior/ghetto/overhang
+	name = "Ghetto Overhang"
+	ambience_index = AMBIENCE_CITY
+	fire_controled = FALSE
+	domain = FALSE
+
+/area/vtm/interior/pacificheights/overhang
+	name = "Pacific Heights Overhang"
+	ambience_index = AMBIENCE_CITY
+	fire_controled = FALSE
+	domain = FALSE
+
+/area/vtm/interior/chinatown/overhang
+	name = "Chinatown Overhang"
+	ambience_index = AMBIENCE_CITY
+	fire_controled = FALSE
+	domain = FALSE
+
+/area/vtm/interior/fishermanswharf/overhang
+	name = "Fisherman's Wharf Overhang"
+	ambience_index = AMBIENCE_CITY
+	fire_controled = FALSE
+	domain = FALSE
+
+/area/vtm/interior/northbeach/overhang
+	name = "North Beach Overhang"
+	ambience_index = AMBIENCE_CITY
+	fire_controled = FALSE
+	domain = FALSE
+
+/area/vtm/interior/baywalk/overhang
+	name = "Baywalk Overhang"
+	ambience_index = AMBIENCE_CITY
+	fire_controled = FALSE
+	domain = FALSE
+
+/area/vtm/interior/unionsquare/overhang
+	name = "Union Square Overhang"
+	ambience_index = AMBIENCE_CITY
+	fire_controled = FALSE
+	domain = FALSE
+
 // Special fran misc exterior
 /area/vtm/outside/rooftops
 	name = "Rooftops"
