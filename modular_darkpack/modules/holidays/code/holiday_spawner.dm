@@ -16,6 +16,7 @@
 	if(!prob(spawn_chance))
 		return .
 
+	var/atom/spawned_object
 	for(var/key, value in spawn_types)
 		if(check_holidays(key))
 			spawned_object = new value(get_turf(src))
@@ -27,7 +28,7 @@
 	if(spawned_object)
 		spawned_object.pixel_x = pixel_x
 		spawned_object.pixel_y = pixel_y
-		spawned_oject.dir = dir
+		spawned_object.dir = dir
 
 /obj/effect/spawner/holiday_spawner/porch
 	spawn_chance = 90
