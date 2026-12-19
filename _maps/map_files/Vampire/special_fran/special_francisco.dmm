@@ -8314,6 +8314,15 @@
 "eOX" = (
 /turf/closed/wall/vampwall/rock,
 /area/vtm/interior/ghetto/sewer)
+"ePa" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 1
+	},
+/obj/effect/spawner/holiday_spawner/christmas_roadblock{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/chinatown)
 "ePu" = (
 /obj/structure/table/wood,
 /obj/effect/turf_decal/siding/thinplating/dark{
@@ -15523,6 +15532,12 @@
 	},
 /turf/open/floor/plating/sidewalkalt,
 /area/vtm/voivodate)
+"iKs" = (
+/obj/effect/spawner/holiday_spawner/christmas_roadblock{
+	dir = 4
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/pacificheights)
 "iKV" = (
 /obj/machinery/light/directional/east,
 /turf/open/floor/city/circled/large,
@@ -16178,6 +16193,13 @@
 "jdV" = (
 /obj/structure/sign/city/police_department/directional/north{
 	icon_state = "police4"
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/financialdistrict)
+"jeq" = (
+/obj/effect/turf_decal/bordur/inverse,
+/obj/effect/spawner/holiday_spawner/christmas_roadblock{
+	dir = 4
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/financialdistrict)
@@ -16946,6 +16968,12 @@
 	},
 /turf/open/water/river,
 /area/vtm/interior/voivodate/cave)
+"jzF" = (
+/obj/effect/spawner/holiday_spawner/christmas_roadblock{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/financialdistrict)
 "jAh" = (
 /obj/structure/chair/office/darkpack/green{
 	dir = 4
@@ -17496,6 +17524,13 @@
 /obj/structure/hedge,
 /obj/structure/flora/bush/flowers_br/style_random,
 /turf/open/floor/plating/sidewalkalt,
+/area/vtm/outside/financialdistrict)
+"jPg" = (
+/obj/effect/turf_decal/bordur/inverse,
+/obj/effect/spawner/holiday_spawner/christmas_roadblock{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
 /area/vtm/outside/financialdistrict)
 "jPl" = (
 /obj/structure/dresser,
@@ -21075,6 +21110,12 @@
 /obj/item/flashlight/lamp,
 /turf/open/floor/city/circled/large,
 /area/vtm/interior/endron_facility/restricted)
+"lOb" = (
+/obj/effect/spawner/holiday_spawner/christmas_roadblock{
+	dir = 4
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/financialdistrict)
 "lOh" = (
 /obj/machinery/light/directional/west,
 /turf/open/floor/carpet/darkpack/old,
@@ -35210,6 +35251,12 @@
 /obj/machinery/light/floor/lamppost/sidewalk,
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/voivodate)
+"tkj" = (
+/obj/effect/spawner/holiday_spawner/christmas_roadblock{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/chinatown)
 "tkr" = (
 /obj/structure/vampfence/corner/rich{
 	dir = 1;
@@ -42192,6 +42239,10 @@
 /obj/structure/flora/bush/lavendergrass/style_random,
 /turf/open/floor/wood/ornate,
 /area/vtm/interior/voivodate)
+"xhP" = (
+/obj/effect/spawner/xmastree,
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/financialdistrict)
 "xhR" = (
 /obj/effect/realistic_fog/dense/extreme{
 	pixel_x = 16;
@@ -42801,6 +42852,15 @@
 /obj/machinery/light/small/directional/east,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/anarch/basement)
+"xDN" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 1
+	},
+/obj/effect/spawner/holiday_spawner/christmas_roadblock{
+	dir = 4
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/outside/pacificheights)
 "xDT" = (
 /obj/structure/tank_holder/extinguisher,
 /turf/open/floor/city/toilet/large,
@@ -43751,6 +43811,10 @@
 "yib" = (
 /turf/open/openspace,
 /area/vtm/interior/voivodate)
+"yif" = (
+/obj/effect/spawner/holiday_spawner/porch,
+/turf/open/floor/plating/sidewalk/old,
+/area/vtm/interior/gang)
 "yip" = (
 /obj/effect/turf_decal/bordur,
 /obj/effect/turf_decal/darkpack/dirt{
@@ -59329,11 +59393,11 @@ oDs
 wwI
 uNp
 wdp
-fLi
-vao
+jPg
+jzF
 cVq
-bEC
-irR
+tkj
+ePa
 qWo
 bEC
 kVt
@@ -60521,7 +60585,7 @@ cHI
 cHI
 cHI
 cHI
-cHI
+yif
 dST
 kFX
 mIQ
@@ -60721,7 +60785,7 @@ fju
 wdp
 wdp
 fLi
-vao
+xhP
 ixW
 bEC
 irR
@@ -62325,11 +62389,11 @@ cFJ
 iqO
 lRy
 wdp
-fLi
-vao
+jeq
+lOb
 vFD
-mSl
-hQk
+iKs
+xDN
 cQA
 cQA
 cQA
