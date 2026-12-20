@@ -81,7 +81,16 @@
 	},
 /area/vtm/outside/forest/sept)
 "au" = (
-/obj/structure/rack/wide/wood_shelf_big,
+/obj/structure/fluff/shrine{
+	pixel_x = 0;
+	pixel_y = 25;
+	density = 0
+	},
+/obj/item/flashlight/flare/candle/infinite{
+	pixel_x = 0;
+	pixel_y = 7
+	},
+/obj/structure/platform/paper,
 /turf/open/floor/wood/herring,
 /area/vtm/interior/forest/cave)
 "av" = (
@@ -143,10 +152,6 @@
 	},
 /turf/open/misc/dirt,
 /area/vtm/outside/forest)
-"aC" = (
-/obj/structure/closet/crate/trashcart/laundry,
-/turf/open/floor/plating/concrete,
-/area/vtm/interior/forest/cave)
 "aD" = (
 /obj/structure/flora/bush/large/style_random,
 /turf/open/misc/dirt,
@@ -594,15 +599,6 @@
 /obj/item/clothing/head/vampire/wizard/black,
 /turf/open/floor/carpet/darkpack/blacksilver,
 /area/vtm/interior/forest/bawn_lodge)
-"cN" = (
-/obj/structure/rack/tall/store_shelf_metal,
-/obj/item/storage/bag/trash,
-/obj/item/clothing/gloves/vampire/cleaning{
-	pixel_x = -9;
-	pixel_y = 4
-	},
-/turf/open/floor/plating/concrete,
-/area/vtm/interior/forest/cave)
 "cO" = (
 /obj/effect/realistic_fog/bawn/gaia,
 /turf/open/water/river,
@@ -963,6 +959,16 @@
 /mob/living/basic/pet/dog/wolf/kinfolk,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/sept)
+"ei" = (
+/obj/effect/turf_decal/bordur/corner{
+	dir = 8
+	},
+/obj/structure/decoration/rock/volcano/style_random{
+	pixel_x = 16;
+	pixel_y = -10
+	},
+/turf/open/water/hot_spring,
+/area/vtm/interior/forest/cave)
 "ej" = (
 /obj/structure/chair{
 	name = "sitting rock";
@@ -1154,6 +1160,13 @@
 	},
 /turf/open/misc/grass/random/grass,
 /area/vtm/outside/forest)
+"eW" = (
+/obj/item/flashlight/flare/candle/infinite{
+	pixel_x = -18;
+	pixel_y = -8
+	},
+/turf/open/floor/wood/herring,
+/area/vtm/interior/forest/cave)
 "eY" = (
 /obj/structure/glowshroom,
 /obj/effect/turf_decal/darkpack/rough/corner{
@@ -1318,10 +1331,6 @@
 	},
 /turf/open/misc/grass,
 /area/vtm/outside/forest)
-"fC" = (
-/obj/effect/spawner/random/trash/garbage,
-/turf/open/floor/plating/rough/cave,
-/area/vtm/outside/forest)
 "fD" = (
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 10
@@ -1467,16 +1476,6 @@
 /obj/machinery/light/small/directional/east,
 /turf/open/floor/carpet/royalblack,
 /area/vtm/interior/forest/bawn_shelter)
-"gm" = (
-/obj/structure/dresser{
-	icon = 'icons/obj/storage/crates.dmi';
-	icon_state = "crate";
-	pixel_y = 11;
-	name = "swimwear crate";
-	desc = "A big metal crate full of all kinds of swimwear. And normal underwear, if you're changing back into your civvies."
-	},
-/turf/open/floor/fakebasalt,
-/area/vtm/interior/forest/cave)
 "gn" = (
 /obj/item/plate,
 /obj/effect/decal/cleanable/dirt,
@@ -1846,10 +1845,9 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/forest/sept)
 "hR" = (
-/obj/structure/chair/plastic/darkpack{
+/obj/structure/chair/sofa/city_bench/metal/right/puce{
 	dir = 4
 	},
-/obj/machinery/light/warm/directional/west,
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/interior/forest/cave)
 "hS" = (
@@ -1905,6 +1903,10 @@
 /obj/effect/mapping_helpers/door/lock,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/interior/forest/bawn_lodge)
+"id" = (
+/obj/structure/table/rolling/darkpack,
+/turf/open/floor/plating/rough/cave,
+/area/vtm/outside/forest)
 "ie" = (
 /obj/structure/chair/sofa/booth_seat/left{
 	dir = 4
@@ -1953,14 +1955,8 @@
 /turf/open/floor/wood/rough,
 /area/vtm/outside/forest/sept)
 "io" = (
-/obj/structure/dresser{
-	icon = 'icons/obj/storage/crates.dmi';
-	icon_state = "crate";
-	pixel_y = 11;
-	name = "swimwear crate";
-	desc = "A big metal crate full of all kinds of swimwear. And normal underwear, if you're changing back into your civvies."
-	},
-/turf/open/floor/plating/sidewalk/rich,
+/obj/structure/sign/painting/library,
+/turf/closed/wall/vampwall/bar,
 /area/vtm/interior/forest/cave)
 "ip" = (
 /obj/effect/turf_decal/siding{
@@ -2065,6 +2061,11 @@
 	},
 /turf/open/misc/grass/random/grass,
 /area/vtm/outside/forest)
+"iP" = (
+/obj/structure/closet/crate/trashcart/laundry,
+/obj/machinery/light/small/directional/west,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/forest/cave)
 "iS" = (
 /obj/structure/vampdoor/wood{
 	dir = 4
@@ -2223,6 +2224,12 @@
 /obj/structure/platform/lowwall/wood,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/forest/sept)
+"jt" = (
+/obj/structure/parapet/low{
+	dir = 2
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/outside/forest)
 "ju" = (
 /obj/effect/decal/pallet,
 /obj/structure/table/wood,
@@ -2432,6 +2439,17 @@
 /obj/effect/turf_decal/darkpack/grass/corner,
 /turf/open/genturf,
 /area/vtm/planetgeneration)
+"ky" = (
+/obj/item/cigarette/rollie/cannabis{
+	pixel_x = 2;
+	pixel_y = -11
+	},
+/obj/item/clothing/head/collectable/kitty{
+	pixel_x = -5;
+	pixel_y = 18
+	},
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/interior/forest/cave)
 "kA" = (
 /obj/structure/dresser,
 /turf/open/floor/carpet/royalblue,
@@ -2502,6 +2520,11 @@
 /obj/effect/turf_decal/darkpack/grass,
 /turf/open/misc/dirt,
 /area/vtm/outside/forest/bawn_lodge)
+"kT" = (
+/obj/structure/parapet/low,
+/obj/structure/chair/sofa/city_bench/wood/left,
+/turf/open/floor/wood/smooth/old,
+/area/vtm/outside/forest)
 "kU" = (
 /obj/structure/flora/bush/flowers_yw/style_random,
 /obj/structure/flora/bush/flowers_pp/style_random,
@@ -2855,6 +2878,17 @@
 	icon_state = "sand3"
 	},
 /area/vtm/outside/forest)
+"mU" = (
+/obj/structure/bonfire/torch/unlit{
+	pixel_x = 5;
+	pixel_y = 23;
+	icon_state = "torch_lit";
+	light_range = 5;
+	light_color = "#FFCC66";
+	density = 0
+	},
+/turf/open/floor/fakebasalt,
+/area/vtm/interior/forest/cave)
 "mV" = (
 /obj/structure/railing{
 	dir = 8
@@ -3041,7 +3075,7 @@
 /turf/open/misc/dirt,
 /area/vtm/outside/forest)
 "nM" = (
-/obj/structure/chair/plastic/darkpack,
+/obj/item/chair/stool/bamboo,
 /turf/open/floor/wood/herring,
 /area/vtm/interior/forest/cave)
 "nO" = (
@@ -3104,19 +3138,6 @@
 /obj/structure/flora/bush/flowers_pp/style_random,
 /turf/open/misc/grass,
 /area/vtm/outside/forest)
-"od" = (
-/obj/structure/rack/tall/store_shelf_metal,
-/obj/item/mop{
-	pixel_x = 1;
-	pixel_y = -9
-	},
-/obj/item/reagent_containers/spray/cleaner{
-	pixel_x = 2;
-	pixel_y = 12
-	},
-/obj/effect/decal/cleanable/cobweb/cobweb2,
-/turf/open/floor/plating/concrete,
-/area/vtm/interior/forest/cave)
 "oe" = (
 /obj/effect/turf_decal/darkpack/cave/corner{
 	dir = 8
@@ -3400,6 +3421,23 @@
 /obj/structure/flora/rock/darkpack_big,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
+"pC" = (
+/obj/structure/rack/tall/store_shelf_metal,
+/obj/item/mop{
+	pixel_x = 1;
+	pixel_y = -9
+	},
+/obj/item/reagent_containers/spray/cleaner{
+	pixel_x = 2;
+	pixel_y = 12
+	},
+/obj/effect/decal/cleanable/cobweb/cobweb2,
+/obj/item/storage/toolbox/emergency{
+	pixel_x = 1;
+	pixel_y = 31
+	},
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/forest/cave)
 "pD" = (
 /obj/effect/turf_decal/darkpack/rough/corner,
 /turf/open/floor/plating/rough/cave,
@@ -3466,7 +3504,11 @@
 /turf/open/floor/iron/checker,
 /area/vtm/interior/forest/bawn_lodge)
 "pP" = (
-/obj/structure/rack/wide/wood_shelf_big,
+/obj/structure/rack/wide/showcase,
+/obj/item/clothing/head/collectable/rabbitears{
+	pixel_x = 0;
+	pixel_y = 18
+	},
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/interior/forest/cave)
 "pR" = (
@@ -3541,18 +3583,15 @@
 	},
 /turf/open/floor/carpet/royalblue,
 /area/vtm/interior/forest/bawn_shelter)
+"qk" = (
+/obj/machinery/light/small/directional/west{
+	bulb_colour = "#DEEFFF"
+	},
+/turf/open/floor/plating/rough/cave,
+/area/vtm/outside/forest)
 "qn" = (
 /turf/open/misc/grass/random/grass,
 /area/vtm/planetgeneration)
-"qo" = (
-/obj/structure/parapet/low,
-/obj/machinery/light/floor/lamppost/sidewalk/chinese{
-	pixel_x = 25;
-	name = "Natural Springs";
-	desc = "The sign on the lamppost states that beyond this point, you'll find some natural hotsprings."
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "qp" = (
 /obj/structure/stone_tile/slab,
 /turf/open/floor/wood/smooth/old,
@@ -3710,6 +3749,13 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
+"qR" = (
+/obj/item/clothing/suit/caution,
+/obj/item/clothing/suit/caution,
+/obj/item/clothing/suit/caution,
+/obj/item/clothing/suit/caution,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/forest/cave)
 "qS" = (
 /obj/structure/flora/rock/pile/darkpack,
 /obj/item/flashlight/lantern{
@@ -3918,12 +3964,6 @@
 	},
 /turf/open/floor/plating/rough,
 /area/vtm/interior/forest/sept)
-"rG" = (
-/obj/structure/flora/rock/darkpack_big,
-/turf/open/misc/beach/vamp{
-	icon_state = "sand3"
-	},
-/area/vtm/outside/forest)
 "rH" = (
 /obj/structure/extinguisher_cabinet/directional/east,
 /obj/effect/turf_decal/trimline/red/warning{
@@ -3942,6 +3982,17 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest/sept)
+"rN" = (
+/obj/structure/bonfire/torch/unlit{
+	pixel_x = -5;
+	pixel_y = 23;
+	icon_state = "torch_lit";
+	light_range = 5;
+	light_color = "#FFCC66";
+	density = 0
+	},
+/turf/open/floor/fakebasalt,
+/area/vtm/interior/forest/cave)
 "rQ" = (
 /obj/structure/sign/flag/pride/lesbian/directional/north,
 /obj/structure/table/wood,
@@ -3991,7 +4042,7 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/forest/cave)
 "sd" = (
-/obj/structure/chair/plastic/darkpack{
+/obj/structure/chair/sofa/city_bench/metal/left/puce{
 	dir = 4
 	},
 /turf/open/floor/plating/sidewalk/rich,
@@ -4121,10 +4172,6 @@
 	name = "vines"
 	},
 /turf/open/floor/plating/rough,
-/area/vtm/interior/forest/cave)
-"sF" = (
-/obj/structure/glowshroom/glowcap,
-/turf/closed/wall/vampwall/rock,
 /area/vtm/interior/forest/cave)
 "sG" = (
 /obj/effect/decal/pallet{
@@ -4602,6 +4649,10 @@
 /obj/machinery/hydroponics/simple/plastic,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/forest/cave)
+"uJ" = (
+/obj/machinery/light/small/dim/directional/north,
+/turf/open/floor/plating/rough/cave,
+/area/vtm/outside/forest)
 "uL" = (
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 5
@@ -4701,6 +4752,13 @@
 	},
 /obj/effect/turf_decal/darkpack/cave,
 /turf/open/water/river,
+/area/vtm/interior/forest/cave)
+"vc" = (
+/obj/structure/spacevine{
+	opacity = 1;
+	name = "thick vines"
+	},
+/turf/closed/wall/vampwall/bar,
 /area/vtm/interior/forest/cave)
 "vd" = (
 /obj/effect/turf_decal/darkpack/sand/corner{
@@ -5116,6 +5174,13 @@
 	},
 /turf/open/genturf,
 /area/vtm/planetgeneration)
+"wJ" = (
+/obj/item/flashlight/flare/candle/infinite{
+	pixel_x = 19;
+	pixel_y = -7
+	},
+/turf/open/floor/wood/herring,
+/area/vtm/interior/forest/cave)
 "wN" = (
 /obj/machinery/light/small/directional/west,
 /turf/open/floor/carpet/darkpack/orangesilver,
@@ -5150,15 +5215,6 @@
 /obj/structure/closet/cabinet,
 /turf/open/floor/carpet/royalblue,
 /area/vtm/interior/forest/bawn_shelter)
-"wT" = (
-/obj/structure/chair/sofa/city_bench/wood/left{
-	dir = 1
-	},
-/obj/structure/parapet/low{
-	dir = 1
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "wU" = (
 /obj/effect/turf_decal/darkpack/dirt/corner,
 /obj/effect/turf_decal/darkpack/dirt/corner{
@@ -5237,6 +5293,14 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/sept)
+"xs" = (
+/obj/machinery/light/warm/directional/east,
+/obj/structure/closet/crate/bin/undense{
+	pixel_x = 6;
+	pixel_y = 9
+	},
+/turf/open/floor/plating/rough/cave,
+/area/vtm/interior/forest/cave)
 "xu" = (
 /obj/effect/turf_decal/darkpack/dirt,
 /obj/effect/turf_decal/darkpack/dirt{
@@ -5250,6 +5314,13 @@
 	icon_state = "sand3"
 	},
 /area/vtm/outside/forest)
+"xz" = (
+/obj/effect/turf_decal/bordur/corner{
+	dir = 4
+	},
+/obj/item/food/grown/flower/poppy/lily,
+/turf/open/water/hot_spring,
+/area/vtm/interior/forest/cave)
 "xA" = (
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 4
@@ -5603,15 +5674,6 @@
 "ze" = (
 /obj/structure/flora/bush/flowers_yw/style_random,
 /turf/open/misc/grass,
-/area/vtm/outside/forest)
-"zf" = (
-/obj/structure/chair/sofa/city_bench/wood/right{
-	dir = 1
-	},
-/obj/structure/parapet/low{
-	dir = 1
-	},
-/turf/open/floor/wood/smooth/old,
 /area/vtm/outside/forest)
 "zg" = (
 /obj/effect/turf_decal/darkpack/cave{
@@ -6567,14 +6629,6 @@
 	icon_state = "sand3"
 	},
 /area/vtm/outside/forest/sept)
-"Di" = (
-/obj/structure/table/rolling/darkpack,
-/obj/item/reagent_containers/cup/glass/bottle/beer/vampire{
-	pixel_x = 4;
-	pixel_y = 9
-	},
-/turf/open/floor/plating/sidewalk/rich,
-/area/vtm/interior/forest/cave)
 "Dj" = (
 /obj/effect/turf_decal/darkpack/rough,
 /turf/open/floor/plating/rough/cave,
@@ -6672,6 +6726,15 @@
 	},
 /turf/open/water/hot_spring,
 /area/vtm/outside/forest)
+"DA" = (
+/obj/structure/closet/mini_fridge{
+	pixel_y = 14
+	},
+/obj/item/reagent_containers/cup/soda_cans/vampirecola,
+/obj/item/reagent_containers/cup/soda_cans/vampirecola,
+/obj/item/reagent_containers/cup/soda_cans/vampirecola,
+/turf/open/floor/plating/rough/cave,
+/area/vtm/outside/forest)
 "DB" = (
 /obj/structure/closet{
 	name = "cold weather gear"
@@ -6725,6 +6788,11 @@
 	dir = 4
 	},
 /turf/open/floor/wood/old,
+/area/vtm/outside/forest)
+"DL" = (
+/obj/structure/parapet/low,
+/obj/structure/chair/sofa/city_bench/wood/right,
+/turf/open/floor/wood/smooth/old,
 /area/vtm/outside/forest)
 "DM" = (
 /turf/closed/wall/vampwall/wood,
@@ -6795,12 +6863,6 @@
 	},
 /turf/closed/wall/vampwall/rock,
 /area/vtm/interior/forest/cave)
-"DY" = (
-/obj/structure/spacevine{
-	name = "vines"
-	},
-/turf/closed/wall/vampwall/bar,
-/area/vtm/outside/forest)
 "DZ" = (
 /obj/effect/decal/coastline/corner{
 	dir = 8
@@ -7012,7 +7074,9 @@
 /obj/structure/parapet/low{
 	dir = 1
 	},
-/obj/structure/chair/plastic/darkpack,
+/obj/structure/chair/plastic/darkpack{
+	dir = 4
+	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "Fa" = (
@@ -7205,7 +7269,10 @@
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
 "FS" = (
-/obj/structure/closet/crate/bin/undense,
+/obj/item/smartphone/payphone{
+	pixel_x = 1;
+	pixel_y = 25
+	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "FT" = (
@@ -7277,6 +7344,13 @@
 	icon_state = "sand3"
 	},
 /area/vtm/outside/forest/sept)
+"Gp" = (
+/obj/effect/decal/coastline/corner,
+/obj/structure/flora/rock/darkpack_big,
+/turf/open/misc/beach/vamp{
+	icon_state = "sand3"
+	},
+/area/vtm/outside/forest)
 "Gq" = (
 /obj/machinery/light/small/directional/north,
 /obj/structure/table/countertop/black,
@@ -7379,6 +7453,7 @@
 	dir = 1
 	},
 /obj/structure/closet/crate/bin/undense,
+/obj/effect/spawner/random/trash/garbage,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "GH" = (
@@ -7818,10 +7893,6 @@
 /obj/effect/turf_decal/darkpack/cave/corner,
 /turf/open/water/hot_spring,
 /area/vtm/outside/forest)
-"Iz" = (
-/obj/structure/table/rolling/darkpack,
-/turf/open/floor/fakebasalt,
-/area/vtm/interior/forest/cave)
 "IA" = (
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 5
@@ -7889,10 +7960,6 @@
 	icon_state = "sand3"
 	},
 /area/vtm/outside/forest/sept)
-"IN" = (
-/obj/structure/glowshroom,
-/turf/closed/wall/vampwall/rock,
-/area/vtm/interior/forest/cave)
 "IP" = (
 /obj/structure/spirit_board,
 /turf/open/floor/plating/rough/cave,
@@ -8076,6 +8143,10 @@
 	},
 /turf/open/misc/dirt,
 /area/vtm/interior/forest/bawn_lodge)
+"JH" = (
+/obj/structure/coclock,
+/turf/open/floor/plating/rough/cave,
+/area/vtm/interior/forest/cave)
 "JJ" = (
 /obj/structure/flora/rock/darkpack_big,
 /turf/open/misc/grass,
@@ -8811,7 +8882,10 @@
 /turf/open/floor/plating/rough,
 /area/vtm/outside/forest/sept)
 "Ng" = (
-/obj/machinery/light/warm/directional/west,
+/obj/item/flashlight/flare/candle/infinite{
+	pixel_x = 19;
+	pixel_y = 18
+	},
 /turf/open/floor/wood/herring,
 /area/vtm/interior/forest/cave)
 "Ni" = (
@@ -8874,6 +8948,12 @@
 	},
 /turf/open/misc/grass,
 /area/vtm/interior/forest/cave)
+"Ny" = (
+/obj/structure/parapet/low{
+	dir = 10
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/outside/forest)
 "Nz" = (
 /obj/structure/bonfire/prelit/alt2{
 	density = 1
@@ -9040,6 +9120,13 @@
 /obj/structure/dresser,
 /turf/open/floor/carpet/darkpack/greengold,
 /area/vtm/interior/forest/bawn_lodge)
+"Oo" = (
+/obj/structure/parapet/corner/low{
+	dir = 1
+	},
+/obj/structure/table/rolling/darkpack,
+/turf/open/floor/plating/rough/cave,
+/area/vtm/outside/forest)
 "Op" = (
 /obj/structure/flora/rock/darkpack,
 /obj/effect/realistic_fog/bawn/gaia,
@@ -9274,10 +9361,6 @@
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/forest)
-"Pl" = (
-/obj/structure/extinguisher_cabinet/directional/north,
-/turf/open/floor/plating/rough/cave,
-/area/vtm/interior/forest/cave)
 "Pm" = (
 /obj/effect/turf_decal/darkpack/dirt/corner{
 	dir = 8
@@ -9365,6 +9448,15 @@
 	},
 /turf/open/genturf,
 /area/vtm/planetgeneration)
+"PN" = (
+/obj/structure/parapet/low{
+	dir = 1
+	},
+/obj/structure/chair/sofa/city_bench/wood/left{
+	dir = 1
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/outside/forest)
 "PO" = (
 /obj/structure/platform/lowwall/wood,
 /turf/open/floor/plating/rough,
@@ -9510,6 +9602,10 @@
 /area/vtm/outside/forest/sept)
 "Qq" = (
 /obj/item/reagent_containers/cup/bucket/wooden,
+/obj/item/flashlight/flare/candle/infinite{
+	pixel_x = -18;
+	pixel_y = 18
+	},
 /turf/open/floor/wood/herring,
 /area/vtm/interior/forest/cave)
 "Qr" = (
@@ -9602,6 +9698,11 @@
 /obj/structure/flora/grass/jungle,
 /turf/open/misc/dirt,
 /area/vtm/interior/forest/cave)
+"QJ" = (
+/obj/effect/decal/cleanable/rubble,
+/obj/structure/extinguisher_cabinet/directional/north,
+/turf/open/floor/plating/rough/cave,
+/area/vtm/interior/forest/cave)
 "QK" = (
 /obj/structure/table/wood/fancy,
 /turf/open/floor/carpet/darkpack/redsilver,
@@ -9638,9 +9739,18 @@
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/forest)
-"QU" = (
-/obj/structure/glowshroom/shadowshroom,
-/turf/closed/wall/vampwall/rock,
+"QS" = (
+/obj/structure/rack/tall/store_shelf_metal,
+/obj/item/storage/bag/trash,
+/obj/item/clothing/gloves/vampire/cleaning{
+	pixel_x = -9;
+	pixel_y = 4
+	},
+/obj/item/storage/medkit/darkpack/oxy{
+	pixel_x = 0;
+	pixel_y = 17
+	},
+/turf/open/floor/plating/concrete,
 /area/vtm/interior/forest/cave)
 "QV" = (
 /obj/structure/glowshroom/single,
@@ -9766,7 +9876,8 @@
 /area/vtm/planetgeneration)
 "RB" = (
 /obj/structure/spacevine{
-	name = "vines"
+	opacity = 1;
+	name = "thick vines"
 	},
 /obj/effect/decal/coastline{
 	dir = 6
@@ -9818,17 +9929,6 @@
 	},
 /turf/open/misc/dirt,
 /area/vtm/outside/forest/sept)
-"RP" = (
-/obj/structure/dresser{
-	icon = 'icons/obj/storage/crates.dmi';
-	icon_state = "crate";
-	pixel_y = 11;
-	name = "swimwear crate";
-	desc = "A big metal crate full of all kinds of swimwear. And normal underwear, if you're changing back into your civvies."
-	},
-/obj/machinery/light/small/dim/directional/north,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "RQ" = (
 /obj/structure/flora/bush/flowers_yw/style_random,
 /obj/structure/flora/bush/flowers_yw/style_random,
@@ -9875,6 +9975,17 @@
 /obj/effect/turf_decal/darkpack/dirt/corner,
 /turf/open/misc/grass,
 /area/vtm/outside/forest)
+"Se" = (
+/obj/machinery/light/small/dim/directional/north,
+/obj/structure/dresser{
+	icon = 'icons/obj/storage/crates.dmi';
+	icon_state = "crate";
+	pixel_y = 11;
+	name = "swimwear crate";
+	desc = "A big metal crate full of all kinds of swimwear. And normal underwear, if you're changing back into your civvies."
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/outside/forest)
 "Sf" = (
 /obj/structure/spacevine{
 	opacity = 1;
@@ -9906,6 +10017,12 @@
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/forest)
+"Sl" = (
+/obj/structure/parapet/low{
+	dir = 9
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/outside/forest)
 "Sn" = (
 /obj/effect/decal/coastline/corner{
 	dir = 1
@@ -9933,6 +10050,14 @@
 /obj/structure/glowshroom,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
+"Sr" = (
+/obj/machinery/light/floor/lamppost/sidewalk/chinese{
+	pixel_x = 25;
+	name = "Natural Springs";
+	desc = "The sign on the lamppost states that beyond this point, you'll find some natural hotsprings."
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/outside/forest)
 "Ss" = (
 /obj/effect/turf_decal/darkpack/cave/corner{
 	dir = 4
@@ -9991,8 +10116,8 @@
 /turf/open/misc/dirt,
 /area/vtm/outside/forest)
 "SF" = (
-/obj/structure/table/rolling/darkpack,
-/turf/open/floor/wood/herring,
+/obj/structure/painting/trad/three,
+/turf/closed/wall/vampwall/wood,
 /area/vtm/interior/forest/cave)
 "SH" = (
 /obj/structure/table/wood,
@@ -10006,11 +10131,6 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/sept)
-"SJ" = (
-/obj/structure/chair/sofa/city_bench/wood/left,
-/obj/structure/parapet/low,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "SK" = (
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/forest)
@@ -10099,15 +10219,22 @@
 	},
 /turf/open/genturf,
 /area/vtm/planetgeneration)
-"Tn" = (
-/obj/structure/dresser{
-	icon = 'icons/obj/storage/crates.dmi';
-	icon_state = "crate";
-	pixel_y = 11;
-	name = "swimwear crate";
-	desc = "A big metal crate full of all kinds of swimwear. And normal underwear, if you're changing back into your civvies."
+"Tl" = (
+/obj/structure/fluff/divine/shrine{
+	pixel_x = 0;
+	pixel_y = 25;
+	density = 0
 	},
+/obj/item/flashlight/flare/candle/infinite{
+	pixel_x = 0;
+	pixel_y = 7
+	},
+/obj/structure/platform/paper,
 /turf/open/floor/wood/herring,
+/area/vtm/interior/forest/cave)
+"Tn" = (
+/obj/structure/painting/trad/second,
+/turf/closed/wall/vampwall/wood,
 /area/vtm/interior/forest/cave)
 "To" = (
 /obj/effect/turf_decal/darkpack/dirt/corner{
@@ -10173,9 +10300,10 @@
 /area/vtm/interior/forest)
 "TB" = (
 /obj/item/clothing/head/vampire/cowboy{
-	pixel_x = -3;
-	pixel_y = 6
+	pixel_x = -4;
+	pixel_y = 11
 	},
+/obj/structure/rack/tall/wood_shelf,
 /turf/open/floor/fakebasalt,
 /area/vtm/interior/forest/cave)
 "TC" = (
@@ -10214,8 +10342,14 @@
 /turf/open/misc/dirt,
 /area/vtm/outside/forest/sept)
 "TK" = (
-/obj/structure/chair/plastic/darkpack{
-	dir = 8
+/obj/structure/chair{
+	name = "sitting rock";
+	desc = "You sit on this. Either by will or force.";
+	icon = 'modular_darkpack/modules/decor/icons/flora.dmi';
+	icon_state = "rock5";
+	dir = 8;
+	item_chair = null;
+	anchored = 0
 	},
 /turf/open/floor/fakebasalt,
 /area/vtm/interior/forest/cave)
@@ -10253,6 +10387,7 @@
 /area/vtm/outside/forest)
 "TU" = (
 /obj/effect/decal/remains/human,
+/obj/effect/spawner/random/occult/artifact,
 /turf/open/water/river/deep,
 /area/vtm/interior/forest/cave)
 "TV" = (
@@ -10372,6 +10507,13 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
+"Ut" = (
+/obj/item/reagent_containers/cup/glass/bottle/beer/vampire{
+	pixel_x = 8;
+	pixel_y = -10
+	},
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/interior/forest/cave)
 "Uu" = (
 /obj/effect/turf_decal/darkpack/dirt,
 /turf/open/misc/grass/random/grass,
@@ -10409,7 +10551,7 @@
 	},
 /area/vtm/outside/forest)
 "UB" = (
-/obj/structure/rack/wide/wood_shelf_big,
+/obj/structure/rack/tall/wood_shelf,
 /turf/open/floor/fakebasalt,
 /area/vtm/interior/forest/cave)
 "UC" = (
@@ -10970,6 +11112,15 @@
 	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/forest/bawn_lodge)
+"Xk" = (
+/obj/structure/parapet/low{
+	dir = 1
+	},
+/obj/structure/chair/sofa/city_bench/wood/right{
+	dir = 1
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/outside/forest)
 "Xm" = (
 /obj/effect/turf_decal/darkpack/grass/corner,
 /obj/item/toy/seashell,
@@ -11001,6 +11152,17 @@
 "Xx" = (
 /obj/structure/glowshroom,
 /turf/open/misc/dirt,
+/area/vtm/interior/forest/cave)
+"Xy" = (
+/obj/effect/turf_decal/bordur/corner,
+/obj/machinery/light/floor{
+	pixel_x = 16;
+	pixel_y = 16;
+	bulb_colour = "#E17DE1";
+	bulb_power = 3;
+	brightness = 4
+	},
+/turf/open/water/hot_spring,
 /area/vtm/interior/forest/cave)
 "Xz" = (
 /obj/transfer_point_vamp/forest,
@@ -11207,12 +11369,6 @@
 /obj/structure/flora/bush/sparsegrass/style_random,
 /turf/open/misc/dirt,
 /area/vtm/outside/forest)
-"Yr" = (
-/obj/structure/spacevine{
-	name = "vines"
-	},
-/turf/open/water/river,
-/area/vtm/interior/forest/cave)
 "Yt" = (
 /obj/structure/hedge,
 /obj/effect/turf_decal/darkpack/grass{
@@ -11388,6 +11544,15 @@
 /obj/effect/turf_decal/darkpack/sand/corner,
 /turf/open/genturf,
 /area/vtm/planetgeneration)
+"Zd" = (
+/obj/structure/platform/lowwall/rich/old,
+/obj/structure/vampstatue/angel{
+	pixel_x = 0;
+	pixel_y = 13
+	},
+/obj/machinery/light/floor,
+/turf/open/water/hot_spring,
+/area/vtm/outside/forest)
 "Ze" = (
 /turf/open/floor/wood/old,
 /area/vtm/outside/forest)
@@ -11588,11 +11753,6 @@
 /obj/structure/chair/sofa/corp/right,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/forest/bawn_lodge)
-"ZV" = (
-/obj/structure/chair/sofa/city_bench/wood/right,
-/obj/structure/parapet/low,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "ZY" = (
 /obj/effect/decal/garou_glyph/caern,
 /obj/effect/turf_decal/darkpack/cave{
@@ -44033,11 +44193,11 @@ CT
 OQ
 OQ
 nF
-qH
+vc
 Tr
 Tr
 Tr
-qH
+vc
 gG
 OQ
 CT
@@ -44231,11 +44391,11 @@ CT
 CT
 OQ
 OQ
-Yr
+Ln
 kW
 FK
 kW
-Yr
+Ln
 OQ
 CT
 CT
@@ -45029,7 +45189,7 @@ Ft
 kW
 Ln
 tD
-Lt
+Gp
 us
 EH
 EH
@@ -45221,7 +45381,7 @@ CT
 CT
 CT
 OQ
-Yr
+Ln
 kW
 FK
 kW
@@ -45419,13 +45579,13 @@ OQ
 OQ
 OQ
 OQ
-qH
+vc
 Tr
 Tr
 Tr
-qH
+vc
 us
-rG
+EH
 EH
 EH
 EH
@@ -45622,8 +45782,8 @@ EH
 EH
 NO
 EH
-us
-us
+EH
+EH
 EH
 EH
 EH
@@ -64428,11 +64588,11 @@ vv
 vv
 vv
 vv
-vv
-tl
+Sl
 FT
-fX
-vv
+FT
+FT
+Ny
 vv
 vv
 vv
@@ -64626,11 +64786,11 @@ vv
 vv
 vv
 vv
-vv
-zf
+Xk
+FT
+FT
 FT
 uO
-vv
 vv
 vv
 vv
@@ -64824,11 +64984,11 @@ vv
 vv
 vv
 vv
-vv
-wT
+PN
 FT
-ZV
-vv
+FT
+FT
+DL
 vv
 vv
 vv
@@ -65022,11 +65182,11 @@ vv
 vv
 vv
 vv
-vv
 tl
 FT
-qo
-vv
+Sr
+FT
+fX
 vv
 vv
 vv
@@ -65220,11 +65380,11 @@ vv
 vv
 vv
 vv
-vv
 tl
 FT
+FT
+FT
 fX
-vv
 vv
 vv
 vv
@@ -65232,7 +65392,7 @@ GF
 Gg
 Gg
 Bd
-Gg
+qk
 Gg
 Gg
 EH
@@ -65418,11 +65578,11 @@ vv
 vv
 vv
 vv
-vv
-zf
+Xk
 FT
-SJ
-vv
+FT
+FT
+kT
 vv
 vv
 vv
@@ -65616,22 +65776,22 @@ vv
 vv
 vv
 vv
-vv
-wT
+PN
 FT
-ZV
-vv
+FT
+FT
+DL
 vv
 vv
 VA
-qN
+Oo
 Gg
 Gg
 Uv
 ai
 qO
 Gg
-bi
+EH
 EH
 EH
 EH
@@ -65814,11 +65974,11 @@ vv
 vv
 vv
 vv
-vv
 tl
 FT
-fX
-vv
+FT
+FT
+jt
 vv
 BH
 qN
@@ -65829,7 +65989,7 @@ Xb
 Ku
 uS
 Gg
-bi
+EH
 EH
 EH
 EH
@@ -66012,11 +66172,11 @@ vv
 BH
 rC
 rC
-rC
 yg
 sY
+sY
+sY
 jN
-rC
 rC
 qN
 Gg
@@ -66226,7 +66386,7 @@ Gg
 Gg
 Gg
 Gg
-bi
+EH
 EH
 EH
 EH
@@ -66406,7 +66566,7 @@ EH
 EH
 EH
 Tr
-vY
+Gg
 Gg
 Gg
 Gg
@@ -66424,7 +66584,7 @@ Gg
 Gg
 Gg
 Gg
-bi
+EH
 EH
 EH
 EH
@@ -66604,7 +66764,7 @@ EH
 EH
 EH
 Tr
-vY
+Gg
 Gg
 Gg
 Gg
@@ -66619,10 +66779,10 @@ Rb
 Wx
 oe
 Dz
+id
 Gg
 Gg
-Gg
-bi
+EH
 EH
 EH
 EH
@@ -66804,11 +66964,11 @@ EH
 Tr
 vY
 Gg
-Gg
-Gg
-Gg
-Gg
-Gg
+Wo
+Wo
+UW
+Wo
+Jq
 Gg
 PQ
 MZ
@@ -66820,7 +66980,7 @@ Su
 wP
 Gg
 Gg
-bi
+EH
 EH
 EH
 EH
@@ -66996,24 +67156,24 @@ EH
 EH
 EH
 EH
+EH
+EH
+EH
 Tr
-Tr
-Tr
-Tr
-DY
+vY
 Gg
 Wo
-UW
+bO
+FT
 Wo
-Jq
+HN
 Gg
 Gg
 Gg
-Bd
 CB
-Rb
+Zd
 hl
-Gg
+Bd
 Gg
 wP
 Gg
@@ -67194,17 +67354,17 @@ EH
 EH
 EH
 EH
+EH
+EH
+EH
 Tr
-Oc
-aC
-Lj
-Tr
+vY
 Gg
 Wo
-bO
+Se
+FT
 Wo
 tB
-Gg
 Gg
 Gg
 lN
@@ -67392,17 +67552,17 @@ EH
 EH
 EH
 EH
-tA
-cN
-Lj
-Lj
-ZF
+Tr
+Tr
+Tr
+Tr
+qH
 Gg
 Wo
-RP
 Wo
-tB
-Gg
+Wo
+Wo
+DA
 Gg
 Gg
 CB
@@ -67591,15 +67751,15 @@ EH
 EH
 EH
 Tr
-od
-Kb
+Oc
+iP
 Lj
 Tr
+uJ
 Gg
-Wo
-Wo
-Wo
-HN
+Gg
+Gg
+Gg
 Gg
 Gg
 Gg
@@ -67611,7 +67771,7 @@ Rb
 oe
 Dz
 Gg
-bi
+EH
 EH
 EH
 EH
@@ -67788,15 +67948,15 @@ EH
 EH
 EH
 EH
-Tr
-Tr
-Tr
-Tr
-Tr
+tA
+QS
+qR
+Lj
+ZF
 Gg
 Gg
 Gg
-fC
+Gg
 Gg
 Gg
 Gg
@@ -67809,7 +67969,7 @@ Wx
 Ss
 Su
 Gg
-bi
+EH
 EH
 EH
 EH
@@ -67986,14 +68146,14 @@ EH
 EH
 EH
 EH
-EH
-EH
-EH
-EH
-EH
+Tr
+pC
+Kb
+Lj
+Tr
 bi
 EH
-bi
+EH
 FS
 Gg
 Gg
@@ -68006,7 +68166,7 @@ MZ
 AK
 Su
 Gg
-Vq
+Gg
 EH
 EH
 EH
@@ -68184,11 +68344,11 @@ EH
 EH
 EH
 EH
-EH
-EH
-EH
-EH
-EH
+Tr
+Tr
+Tr
+Tr
+Tr
 EH
 EH
 bi
@@ -68388,14 +68548,14 @@ EH
 EH
 EH
 EH
+EH
 Tr
 Tr
 Tr
 Tr
 Tr
 Tr
-Tr
-Zp
+JH
 Zp
 EH
 EH
@@ -68788,7 +68948,7 @@ Tr
 pP
 AW
 bg
-qE
+Xy
 AW
 Ma
 Zp
@@ -68983,15 +69143,15 @@ EH
 EH
 EH
 Tr
-AW
-AW
+ky
+Ut
 hr
 uY
 AW
 Ma
 Zp
 Zp
-bi
+EH
 EH
 EH
 EH
@@ -69181,7 +69341,7 @@ EH
 EH
 EH
 Tr
-Di
+io
 AW
 AW
 Yp
@@ -69189,7 +69349,7 @@ AW
 Tr
 Zp
 Zp
-bi
+EH
 EH
 EH
 EH
@@ -69378,7 +69538,7 @@ EH
 EH
 EH
 EH
-Tr
+EH
 Tr
 Tr
 Tr
@@ -69387,7 +69547,7 @@ Tr
 Tr
 IW
 Zp
-bi
+EH
 EH
 EH
 EH
@@ -69576,16 +69736,16 @@ EH
 EH
 EH
 EH
+EH
 ca
 ca
 ca
 ca
 ca
 ca
-ca
-vT
+QJ
 Zp
-bi
+EH
 EH
 EH
 EH
@@ -69778,10 +69938,10 @@ ca
 Tn
 rX
 Ng
-rX
+wJ
 rX
 ca
-Pl
+Zp
 Zp
 EH
 EH
@@ -70171,7 +70331,7 @@ EH
 EH
 EH
 ca
-rX
+Tl
 nM
 fr
 uY
@@ -70372,7 +70532,7 @@ ca
 SF
 rX
 Qq
-rX
+eW
 rX
 ca
 Zp
@@ -70566,16 +70726,16 @@ EH
 EH
 EH
 EH
+EH
 ca
 ca
 ca
 ca
 ca
 ca
-ca
-IW
 Zp
-bi
+Zp
+EH
 EH
 EH
 EH
@@ -70765,15 +70925,15 @@ EH
 EH
 EH
 EH
-IN
-IN
-sF
-IN
-IN
+bi
+bi
+bi
+bi
+bi
 bi
 Zp
 Zp
-bi
+EH
 EH
 EH
 EH
@@ -70962,16 +71122,16 @@ EH
 EH
 EH
 EH
-IN
-gm
-eM
+bi
+bi
+rN
 Fj
 eM
 eM
 bi
 Zp
 Zp
-bi
+EH
 EH
 EH
 EH
@@ -71160,10 +71320,10 @@ EH
 EH
 EH
 EH
-QU
+bi
 UB
 eM
-XH
+ei
 qE
 eM
 nt
@@ -71358,11 +71518,11 @@ EH
 EH
 EH
 EH
-IN
+bi
 TB
 eM
-fr
-uY
+hr
+xz
 eM
 nt
 Zp
@@ -71556,9 +71716,9 @@ EH
 EH
 EH
 EH
-IN
-Iz
-eM
+bi
+bi
+mU
 TK
 TK
 eM
@@ -71755,13 +71915,13 @@ EH
 EH
 EH
 EH
-IN
-sF
-IN
-sF
-sF
-EH
-IW
+bi
+bi
+bi
+bi
+bi
+bi
+xs
 Zp
 EH
 EH
@@ -72157,7 +72317,7 @@ EH
 EH
 EH
 mp
-eO
+kg
 Lj
 mp
 EH
@@ -72355,7 +72515,7 @@ EH
 EH
 EH
 mp
-kg
+eO
 Dm
 mp
 EH
