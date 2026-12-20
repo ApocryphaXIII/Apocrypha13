@@ -1,3 +1,43 @@
 2026-12-01:
   dwinters99, Imaginos16:
   - rscadd: Society of Leopold Heavy Inquisitor armor and an ERT that uses it
+2026-12-20:
+  dwinters99:
+  - map: replaced all instances of ``/turf/open/floor/wood/parquet`` with ``/turf/open/floor/wood/herring``
+  - map: dramatically reduces catwalks on 3rd floor of commerce tower
+  - map: reverts bridges to be makeshift
+  - map: replaced a curtain var edit on the main map ghetto apartments
+  - map: reverted pallet corner on commerce tower bank second floor outside
+  - map: removed signboard outside commerce tower
+  - map: revert commerce tower lobby to a public space
+  - map: removed tremere ritual item from bank boss office
+  - map: reduced sprinklers in commerce tower
+  - map: reduced excessive bordering on commerce tower 2nd floor
+  - map: removed masquerade scrolls from bankboss office
+  - map: downgraded camera console in bankboss office and gave cams in bank their
+      own network
+  - map: removed McGriff in favor of the cat
+  - map: replaced plaque subtype with better one
+  - map: readded carpet for contrast to the bankboss office
+  - map: remove arbitrary integrity increase on shutters in various places
+  - map: fixed button ID at nightwolf
+  - map: fixed capitalization on various buttons
+  - map: removed entertainment monitor in bank
+  - map: remove commerce tower roof access ladder
+  - map: sadly removes giovanni limo from outside commerce tower
+  - map: rebrands all instances of Bianchi to The Last Bank in compliance with our
+      lore
+  - map: reduced windows in the commerce tower
+  - map: fix wall corner mapping error in 2nd floor of commerce tower
+  - map: 'cleaned up bank vault and added items with actual value (fixes #221)'
+  - map: slightly pixel shifted gargoyles outside bank vault
+  - map: added capo spawnpoint to bank
+  - map: removed extraneous var-edit on vault-guard NPC bouncer
+  - map: renamed lots of poorly named buttons
+  - map: remove pointless lockdown button in clinic
+  - map: 'fixes gaian totem typepath (fixes #220)'
+  - map: 'fixes kinfolk cabin misplaced decal (fixes #219)'
+  - map: fixes misplaced turf decal in clinic
+  - map: fix missing turfs in forest
+  - map: moved flowers in caern
+  - map: fix bawn regression

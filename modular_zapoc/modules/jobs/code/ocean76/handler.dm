@@ -15,7 +15,6 @@
 		/datum/job_department/ocean,
 	)
 
-	known_contacts = list("Operator", "Dealer")
 	allowed_splats = list(SPLAT_NONE)
 	description = "This city should belong to those who live in it. Your operators are at your command, and they have your back."
 	minimum_masquerade = 5
