@@ -622,10 +622,6 @@
 	pixel_y = 53;
 	pixel_x = -2
 	},
-/obj/machinery/light_switch/directional/north{
-	pixel_y = 53;
-	pixel_x = -10
-	},
 /turf/open/floor/carpet/darkpack/blacksilver,
 /area/vtm/interior/commerce_tower/last_bank)
 "atC" = (
@@ -30732,6 +30728,10 @@
 /obj/machinery/button/curtain{
 	id = "bianchi_office_curtains";
 	pixel_x = 8;
+	pixel_y = 21
+	},
+/obj/machinery/light_switch/directional/north{
+	pixel_x = -10;
 	pixel_y = 21
 	},
 /turf/open/floor/carpet/darkpack/blacksilver,
