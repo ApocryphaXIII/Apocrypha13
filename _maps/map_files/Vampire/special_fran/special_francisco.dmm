@@ -615,15 +615,6 @@
 /obj/effect/landmark/navigate_destination,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/unionsquare)
-"asU" = (
-/obj/machinery/button/door{
-	id = "bianchi";
-	name = "bank lockdown button";
-	pixel_y = 53;
-	pixel_x = -2
-	},
-/turf/open/floor/carpet/darkpack/blacksilver,
-/area/vtm/interior/commerce_tower/last_bank)
 "atC" = (
 /obj/item/knife/kitchen{
 	pixel_y = 5;
@@ -30732,6 +30723,12 @@
 	},
 /obj/machinery/light_switch/directional/north{
 	pixel_x = -10;
+	pixel_y = 21
+	},
+/obj/machinery/button/door{
+	id = "bianchi";
+	name = "bank lockdown button";
+	pixel_x = -2;
 	pixel_y = 21
 	},
 /turf/open/floor/carpet/darkpack/blacksilver,
@@ -69830,7 +69827,7 @@ iHe
 bvw
 bFz
 qVr
-asU
+mpC
 uEQ
 mpC
 ozf
