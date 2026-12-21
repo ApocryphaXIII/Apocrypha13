@@ -125,7 +125,7 @@
 				playsound(src, 'modular_darkpack/modules/blood_drinking/sounds/kiss.ogg', 50, TRUE)
 				bit_living.visible_message(span_italics(span_bold("[src] kisses [bit_living]!")), span_userlove(span_bold("[src] kisses you!")))
 			log_combat(src, bit_living, "bit and is drinking blood from", "Drinker bloodpool : [bloodpool] ,  Victim bloodpool : [bit_living.bloodpool]")
-			if(!HAS_TRAIT(src, TRAIT_PAINFUL_VAMPIRE_KISS) && drink_method != BITE_WOUND)
+			if(get_kindred_splat(src) && !HAS_TRAIT(src, TRAIT_PAINFUL_VAMPIRE_KISS) && drink_method != BITE_WOUND)
 				bit_living.apply_status_effect(/datum/status_effect/kissed)
 			SEND_SIGNAL(src, COMSIG_MASQUERADE_VIOLATION)
 			drinksomeblood(bit_living, TRUE)
