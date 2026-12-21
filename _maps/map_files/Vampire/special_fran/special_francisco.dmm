@@ -615,19 +615,6 @@
 /obj/effect/landmark/navigate_destination,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/unionsquare)
-"asU" = (
-/obj/machinery/button/door{
-	id = "bianchi";
-	name = "bank lockdown button";
-	pixel_y = 53;
-	pixel_x = -2
-	},
-/obj/machinery/light_switch/directional/north{
-	pixel_y = 53;
-	pixel_x = -10
-	},
-/turf/open/floor/carpet/darkpack/blacksilver,
-/area/vtm/interior/commerce_tower/last_bank)
 "atC" = (
 /obj/item/knife/kitchen{
 	pixel_y = 5;
@@ -18295,6 +18282,24 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/ghetto/sewer)
+"kkV" = (
+/obj/machinery/light_switch/directional/north{
+	pixel_y = 21;
+	pixel_x = 24
+	},
+/obj/machinery/button/door{
+	id = "bianchi";
+	name = "bank lockdown button";
+	pixel_y = 21;
+	pixel_x = 31
+	},
+/obj/machinery/button/curtain{
+	id = "bianchi_office_curtains";
+	pixel_x = 40;
+	pixel_y = 21
+	},
+/turf/closed/wall/vampwall/painted,
+/area/vtm/interior/commerce_tower/last_bank)
 "kkY" = (
 /obj/structure/sink/directional/west,
 /turf/open/floor/city/toilet/large,
@@ -30729,11 +30734,6 @@
 /area/vtm/interior/voivodate)
 "qVr" = (
 /obj/machinery/light/prince/directional/north,
-/obj/machinery/button/curtain{
-	id = "bianchi_office_curtains";
-	pixel_x = 8;
-	pixel_y = 21
-	},
 /turf/open/floor/carpet/darkpack/blacksilver,
 /area/vtm/interior/commerce_tower/last_bank)
 "qVx" = (
@@ -69722,7 +69722,7 @@ iHe
 iHe
 tqe
 ozf
-ozf
+kkV
 ozf
 ozf
 ozf
@@ -69830,7 +69830,7 @@ iHe
 bvw
 bFz
 qVr
-asU
+mpC
 uEQ
 mpC
 ozf

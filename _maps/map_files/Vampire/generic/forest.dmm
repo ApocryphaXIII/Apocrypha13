@@ -969,16 +969,6 @@
 /mob/living/basic/pet/dog/wolf/kinfolk,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/sept)
-"ei" = (
-/obj/effect/turf_decal/bordur/corner{
-	dir = 8
-	},
-/obj/structure/decoration/rock/volcano/style_random{
-	pixel_x = 16;
-	pixel_y = -10
-	},
-/turf/open/water/hot_spring,
-/area/vtm/interior/forest/public_hotsprings)
 "ej" = (
 /obj/structure/chair{
 	name = "sitting rock";
@@ -1648,6 +1638,13 @@
 	},
 /turf/closed/wall/vampwall/rock,
 /area/vtm/interior/forest/cave)
+"gW" = (
+/obj/effect/turf_decal/darkpack/cave{
+	dir = 5
+	},
+/obj/item/food/grown/flower/moonflower,
+/turf/open/water/hot_spring,
+/area/vtm/outside/forest/public_hotsprings)
 "gY" = (
 /obj/structure/extinguisher_cabinet/directional/east,
 /obj/effect/turf_decal/trimline/red/warning{
@@ -2689,6 +2686,13 @@
 /obj/effect/turf_decal/darkpack/rough,
 /turf/open/misc/dirt,
 /area/vtm/outside/forest/bawn_lodge)
+"lC" = (
+/obj/effect/turf_decal/darkpack/cave{
+	dir = 4
+	},
+/obj/item/food/grown/flower/moonflower,
+/turf/open/water/hot_spring,
+/area/vtm/outside/forest/public_hotsprings)
 "lD" = (
 /obj/effect/turf_decal/siding{
 	dir = 6
@@ -2889,17 +2893,6 @@
 	icon_state = "sand3"
 	},
 /area/vtm/outside/forest)
-"mU" = (
-/obj/structure/bonfire/torch/unlit{
-	pixel_x = 5;
-	pixel_y = 23;
-	icon_state = "torch_lit";
-	light_range = 5;
-	light_color = "#FFCC66";
-	density = 0
-	},
-/turf/open/floor/fakebasalt,
-/area/vtm/interior/forest/public_hotsprings)
 "mV" = (
 /obj/structure/railing{
 	dir = 8
@@ -4003,17 +3996,6 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest/sept)
-"rN" = (
-/obj/structure/bonfire/torch/unlit{
-	pixel_x = -5;
-	pixel_y = 23;
-	icon_state = "torch_lit";
-	light_range = 5;
-	light_color = "#FFCC66";
-	density = 0
-	},
-/turf/open/floor/fakebasalt,
-/area/vtm/interior/forest/public_hotsprings)
 "rQ" = (
 /obj/structure/sign/flag/pride/lesbian/directional/north,
 /obj/structure/table/wood,
@@ -6103,6 +6085,13 @@
 /obj/structure/closet/crate/bin,
 /turf/open/misc/dirt,
 /area/vtm/interior/forest/cave)
+"Bh" = (
+/obj/effect/turf_decal/darkpack/cave{
+	dir = 10
+	},
+/obj/item/food/grown/flower/poppy/lily,
+/turf/open/water/hot_spring,
+/area/vtm/outside/forest/public_hotsprings)
 "Bi" = (
 /obj/structure/table/wood,
 /obj/machinery/chem_dispenser/drinks{
@@ -8304,10 +8293,26 @@
 /obj/structure/flora/rock/pile/darkpack,
 /turf/open/misc/dirt,
 /area/vtm/outside/forest)
+"Ky" = (
+/obj/machinery/light/small/directional/east{
+	bulb_power = 3;
+	bulb_colour = "#E17DE1";
+	pixel_x = 0;
+	pixel_y = -18
+	},
+/turf/open/floor/plating/sidewalk/rich,
+/area/vtm/interior/forest/public_hotsprings)
 "Kz" = (
 /obj/effect/spawner/random/trash/mess,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/forest/public_hotsprings)
+"KA" = (
+/obj/effect/turf_decal/darkpack/cave{
+	dir = 8
+	},
+/obj/item/food/grown/flower/moonflower,
+/turf/open/water/hot_spring,
+/area/vtm/outside/forest/public_hotsprings)
 "KB" = (
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 4
@@ -8998,6 +9003,16 @@
 /obj/structure/flora/bush/jungle/c/style_random,
 /turf/open/misc/dirt,
 /area/vtm/outside/forest)
+"NG" = (
+/obj/effect/turf_decal/bordur/corner,
+/obj/structure/flora/rock/volcano{
+	pixel_x = 16;
+	pixel_y = 21;
+	density = 0;
+	light_range = 5
+	},
+/turf/open/water/hot_spring,
+/area/vtm/interior/forest/public_hotsprings)
 "NH" = (
 /obj/structure/bed/double{
 	dir = 4
@@ -9636,10 +9651,10 @@
 /turf/open/floor/wood/herring,
 /area/vtm/interior/forest/public_hotsprings)
 "Qr" = (
-/obj/item/food/grown/flower/poppy/lily,
 /obj/effect/turf_decal/darkpack/cave/corner{
 	dir = 8
 	},
+/obj/item/food/grown/flower/moonflower,
 /turf/open/water/hot_spring,
 /area/vtm/outside/forest/public_hotsprings)
 "Qs" = (
@@ -9878,6 +9893,13 @@
 /obj/structure/ladder/rope/upwards,
 /turf/open/misc/dirt,
 /area/vtm/outside/forest)
+"Rq" = (
+/obj/effect/turf_decal/darkpack/cave{
+	dir = 1
+	},
+/obj/item/food/grown/flower/moonflower,
+/turf/open/water/hot_spring,
+/area/vtm/outside/forest/public_hotsprings)
 "Rv" = (
 /obj/effect/turf_decal/darkpack/cave{
 	dir = 5
@@ -11005,6 +11027,13 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
+"WK" = (
+/obj/effect/turf_decal/darkpack/cave/corner{
+	dir = 4
+	},
+/obj/item/food/grown/flower/moonflower,
+/turf/open/water/hot_spring,
+/area/vtm/outside/forest/public_hotsprings)
 "WL" = (
 /obj/effect/decal/coastline,
 /obj/effect/decal/coastline{
@@ -11186,17 +11215,6 @@
 /obj/structure/glowshroom,
 /turf/open/misc/dirt,
 /area/vtm/interior/forest/cave)
-"Xy" = (
-/obj/effect/turf_decal/bordur/corner,
-/obj/machinery/light/floor{
-	pixel_x = 16;
-	pixel_y = 16;
-	bulb_colour = "#E17DE1";
-	bulb_power = 3;
-	brightness = 4
-	},
-/turf/open/water/hot_spring,
-/area/vtm/interior/forest/public_hotsprings)
 "Xz" = (
 /obj/transfer_point_vamp/forest,
 /turf/open/misc/dirt,
@@ -11579,8 +11597,11 @@
 	pixel_x = 0;
 	pixel_y = 13
 	},
-/obj/machinery/light/floor,
-/turf/open/water/hot_spring,
+/obj/structure/spacevine{
+	name = "vines"
+	},
+/obj/structure/glowshroom/single,
+/turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest/public_hotsprings)
 "Ze" = (
 /turf/open/floor/wood/old,
@@ -66408,7 +66429,7 @@ zR
 zR
 zR
 lN
-dJ
+KA
 dJ
 Dz
 zR
@@ -67000,11 +67021,11 @@ BL
 Jq
 zR
 PQ
-MZ
+gW
 SW
 qI
 Ss
-AK
+lC
 Su
 wP
 zR
@@ -67594,9 +67615,9 @@ BL
 DA
 zR
 zR
-CB
-qI
+Rq
 Rb
+qI
 Rb
 Qr
 Dz
@@ -67798,7 +67819,7 @@ Rb
 Rb
 Rb
 oe
-Dz
+Bh
 zR
 sy
 sy
@@ -67992,10 +68013,10 @@ zR
 zR
 Kj
 AK
-AK
+lC
 SW
 Wx
-Ss
+WK
 Su
 zR
 sy
@@ -68977,7 +68998,7 @@ BL
 pP
 AW
 bg
-Xy
+qE
 AW
 Ma
 bv
@@ -69372,7 +69393,7 @@ sy
 BL
 io
 AW
-AW
+Ky
 Yp
 AW
 BL
@@ -70954,7 +70975,7 @@ EH
 EH
 sy
 sy
-sy
+lJ
 lJ
 lJ
 lJ
@@ -71151,9 +71172,9 @@ EH
 EH
 EH
 sy
-sy
-sy
-rN
+lJ
+lJ
+eM
 Fj
 eM
 eM
@@ -71349,11 +71370,11 @@ EH
 EH
 EH
 sy
-sy
+lJ
 UB
 eM
-ei
-qE
+XH
+NG
 eM
 nt
 bv
@@ -71547,7 +71568,7 @@ EH
 EH
 EH
 sy
-sy
+lJ
 TB
 eM
 hr
@@ -71745,9 +71766,9 @@ EH
 EH
 EH
 sy
-sy
-sy
-mU
+lJ
+lJ
+eM
 TK
 TK
 eM
@@ -71944,7 +71965,7 @@ EH
 EH
 sy
 sy
-sy
+lJ
 lJ
 lJ
 lJ
