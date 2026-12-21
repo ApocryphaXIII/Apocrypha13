@@ -18282,24 +18282,6 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/interior/ghetto/sewer)
-"kkV" = (
-/obj/machinery/light_switch/directional/north{
-	pixel_y = 21;
-	pixel_x = 24
-	},
-/obj/machinery/button/door{
-	id = "bianchi";
-	name = "bank lockdown button";
-	pixel_y = 21;
-	pixel_x = 31
-	},
-/obj/machinery/button/curtain{
-	id = "bianchi_office_curtains";
-	pixel_x = 40;
-	pixel_y = 21
-	},
-/turf/closed/wall/vampwall/painted,
-/area/vtm/interior/commerce_tower/last_bank)
 "kkY" = (
 /obj/structure/sink/directional/west,
 /turf/open/floor/city/toilet/large,
@@ -28418,6 +28400,24 @@
 /obj/structure/stairs/west,
 /turf/open/floor/stone,
 /area/vtm/outside/park)
+"pOA" = (
+/obj/machinery/light_switch/directional/north{
+	pixel_y = 21;
+	pixel_x = 24
+	},
+/obj/machinery/button/door{
+	id = "bianchi";
+	name = "bank lockdown button";
+	pixel_y = 21;
+	pixel_x = 31
+	},
+/obj/machinery/button/curtain{
+	id = "bianchi_office_curtains";
+	pixel_x = 40;
+	pixel_y = 21
+	},
+/turf/closed/wall/vampwall/painted,
+/area/vtm/interior/commerce_tower/last_bank)
 "pOG" = (
 /obj/structure/platform/lowwall/city/window,
 /turf/open/floor/plating/sidewalk,
@@ -30732,10 +30732,6 @@
 /obj/item/soap/deluxe,
 /turf/open/floor/plating/sidewalk/old,
 /area/vtm/interior/voivodate)
-"qVr" = (
-/obj/machinery/light/prince/directional/north,
-/turf/open/floor/carpet/darkpack/blacksilver,
-/area/vtm/interior/commerce_tower/last_bank)
 "qVx" = (
 /obj/structure/extinguisher_cabinet/directional/north,
 /obj/effect/turf_decal/trimline/red/warning{
@@ -42270,6 +42266,31 @@
 "xjm" = (
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/vjanitor)
+"xkC" = (
+/obj/machinery/light/prince/directional/north,
+/obj/merge_conflict_marker{
+	name = "---Merge Conflict Marker---";
+	
+	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
+	},
+/obj/machinery/light/prince/directional/north,
+/obj/machinery/button/curtain{
+	id = "bianchi_office_curtains";
+	pixel_x = 8;
+	pixel_y = 21
+	},
+/obj/machinery/light_switch/directional/north{
+	pixel_x = -10;
+	pixel_y = 21
+	},
+/obj/machinery/button/door{
+	id = "bianchi";
+	name = "bank lockdown button";
+	pixel_x = -2;
+	pixel_y = 21
+	},
+/turf/open/floor/carpet/darkpack/blacksilver,
+/area/vtm/interior/commerce_tower/last_bank)
 "xkJ" = (
 /turf/open/openspace,
 /area/vtm/voivodate)
@@ -69722,7 +69743,7 @@ iHe
 iHe
 tqe
 ozf
-kkV
+pOA
 ozf
 ozf
 ozf
@@ -69829,7 +69850,7 @@ iHe
 iHe
 bvw
 bFz
-qVr
+xkC
 mpC
 uEQ
 mpC
