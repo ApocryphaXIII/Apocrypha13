@@ -11,10 +11,17 @@
 			var/mob/living/bit_living = pulling
 			var/drink_method = BITE_NECK
 			var/skipface = (wear_mask && (wear_mask.flags_cover & MASKCOVERSMOUTH)) || (head && (head.flags_cover & HEADCOVERSMOUTH))
-			if(!get_vampire_splat(src))
+			if(!get_vampire_splat(src) && !get_ananasi_splat(src))
 				SEND_SOUND(src, sound('modular_darkpack/modules/blood_drinking/sounds/need_blood.ogg', volume = 75))
 				to_chat(src, span_warning("You're not desperate enough to try <i>that</i>."))
 				return
+
+			// Ananasi cannot drink from kindred
+			if(get_ananasi_splat(src))
+				if(get_kindred_splat(bit_living))
+					SEND_SOUND(src, sound('modular_darkpack/modules/blood_drinking/sounds/need_blood.ogg', volume = 75))
+					to_chat(src, span_warning("This <b>BLOOD</b> is toxic to you!"))
+					return
 
 			// Is our face covered?
 			if(skipface)
@@ -96,7 +103,9 @@
 
 			if(get_kindred_splat(src))
 				bit_living.emote("groan")
-			else if(get_ghoul_splat(src))
+			if(get_ghoul_splat(src))
+				bit_living.emote("scream")
+			if(get_ananasi_splat(src))
 				bit_living.emote("scream")
 
 			if(ishuman(bit_living))
@@ -116,7 +125,7 @@
 				playsound(src, 'modular_darkpack/modules/blood_drinking/sounds/kiss.ogg', 50, TRUE)
 				bit_living.visible_message(span_italics(span_bold("[src] kisses [bit_living]!")), span_userlove(span_bold("[src] kisses you!")))
 			log_combat(src, bit_living, "bit and is drinking blood from", "Drinker bloodpool : [bloodpool] ,  Victim bloodpool : [bit_living.bloodpool]")
-			if(!HAS_TRAIT(src, TRAIT_PAINFUL_VAMPIRE_KISS) && drink_method != BITE_WOUND)
+			if(get_kindred_splat(src) && !HAS_TRAIT(src, TRAIT_PAINFUL_VAMPIRE_KISS) && drink_method != BITE_WOUND)
 				bit_living.apply_status_effect(/datum/status_effect/kissed)
 			SEND_SIGNAL(src, COMSIG_MASQUERADE_VIOLATION)
 			drinksomeblood(bit_living, TRUE)
