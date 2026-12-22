@@ -11,7 +11,7 @@
 	handles_spend_resources = FALSE
 
 /datum/action/cooldown/power/gift/bloodheal/can_afford(feedback)
-	var/mob/living/human_owner = astype(owner)
+	var/mob/living/carbon/human/human_owner = astype(owner)
 	if(!human_owner)
 		return ..()
 	if(human_owner.bloodpool < 1)
@@ -21,13 +21,13 @@
 	return ..()
 
 /datum/action/cooldown/power/gift/bloodheal/spend_resources()
-	var/mob/living/human_owner = astype(owner)
+	var/mob/living/carbon/human/human_owner = astype(owner)
 	. = ..()
 	if(human_owner)
 		human_owner.adjust_blood_pool(-1)
 
 /datum/action/cooldown/power/gift/bloodheal/Activate(atom/target)
-	var/mob/living/human_owner = astype(owner)
+	var/mob/living/carbon/human/human_owner = astype(owner)
 	if(!human_owner)
 		return FALSE
 	if(!do_after(human_owner, 1 TURNS))
@@ -40,6 +40,47 @@
 	human_owner.heal_ordered_damage(6, list(BURN, AGGRAVATED))
 	human_owner.update_damage_overlays()
 	human_owner.update_health_hud()
+
+	if(iscarbon(human_owner) && length(human_owner.all_wounds))
+		for (var/i in 1 to min(1, length(human_owner.all_wounds)))
+			var/datum/wound/wound = human_owner.all_wounds[1]
+			wound.remove_wound()
+
+	//brain damage and traumas healing
+	var/obj/item/organ/brain/brain = owner.get_organ_slot(ORGAN_SLOT_BRAIN)
+	if (brain)
+		brain.apply_organ_damage(-30)
+
+		for (var/i in 1 to min(1, length(brain.get_traumas_type())))
+			var/datum/brain_trauma/healing_trauma = pick(brain.get_traumas_type())
+			brain.cure_trauma_type(healing_trauma, resilience = TRAUMA_RESILIENCE_WOUND)
+
+	// Let core species logic handle restoring/healing organs so missing eyes are rebuilt correctly.
+	var/obj/item/organ/eyes/eyes
+	if(iscarbon(owner))
+		human_owner.regenerate_organs()
+		eyes = owner.get_organ_slot(ORGAN_SLOT_EYES)
+		if (!eyes)
+			var/eyes_type = human_owner.dna?.species?.get_mutant_organ_type_for_slot(ORGAN_SLOT_EYES) || /obj/item/organ/eyes
+			eyes = new eyes_type()
+			eyes.Insert(owner, special = TRUE, movement_flags = DELETE_IF_REPLACED)
+	human_owner.cure_blind(NO_EYES)
+	human_owner.cure_blind(EYE_DAMAGE)
+	human_owner.cure_nearsighted(EYE_DAMAGE)
+
+	var/datum/quirk/item_quirk/scarred_eye/scar = human_owner.get_quirk(/datum/quirk/item_quirk/scarred_eye)
+	if(eyes)
+		if(!scar)
+			eyes.fix_scar(LEFT_EYE_SCAR)
+			eyes.fix_scar(RIGHT_EYE_SCAR)
+		else if(scar.scarring_type == LEFT_EYE_SCAR)
+			eyes.fix_scar(RIGHT_EYE_SCAR)
+		else if(scar.scarring_type == RIGHT_EYE_SCAR)
+			eyes.fix_scar(LEFT_EYE_SCAR)
+
+	human_owner.remove_status_effect(/datum/status_effect/temporary_blindness)
+	human_owner.remove_status_effect(/datum/status_effect/eye_blur)
+
 	return TRUE
 
 /datum/action/cooldown/power/gift/spin_web
