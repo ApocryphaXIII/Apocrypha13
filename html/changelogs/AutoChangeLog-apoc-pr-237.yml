@@ -1,0 +1,5 @@
+author: "ChiropterousHoarder"
+delete-after: True
+changes:
+  - rscadd: "Added SPLAT_GAROU to allowed splats for Doctor"
+  - rscadd: "Added SPLAT_CORAX to allowed splats for Doctor"
