@@ -40,3 +40,9 @@
 
 /area/vtm/interior/forest/hotsprings
 	name = "Hotsprings"
+
+/area/vtm/interior/forest/public_hotsprings
+	name = "Public Hotsprings"
+
+/area/vtm/outside/forest/public_hotsprings
+	name = "Public Hotsprings"
