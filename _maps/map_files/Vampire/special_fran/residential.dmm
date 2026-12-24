@@ -706,9 +706,7 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/apartment/fishermanswharf)
 "em" = (
-/obj/effect/mapping_helpers/door/access/claimable{
-	lock_id = s
-	},
+/obj/effect/mapping_helpers/door/access/claimable,
 /obj/effect/turf_decal/siding/wood{
 	color = "#4a3925";
 	dir = 4
