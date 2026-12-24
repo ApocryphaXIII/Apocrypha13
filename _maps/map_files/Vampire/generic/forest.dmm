@@ -230,10 +230,17 @@
 /turf/open/misc/dirt,
 /area/vtm/outside/forest)
 "aZ" = (
-/obj/structure/fake_stairs/wood/directional/north,
-/turf/closed/wall/vampwall/wood{
-	alpha = 1
+/obj/item/flashlight/lantern{
+	light_on = 1;
+	start_on = 14
 	},
+/obj/structure/railing/darkpack/wood{
+	dir = 8
+	},
+/obj/effect/turf_decal/darkpack/dirt{
+	dir = 2
+	},
+/turf/open/floor/wood/smooth/old,
 /area/vtm/outside/forest)
 "ba" = (
 /obj/effect/turf_decal/darkpack/dirt{
@@ -271,17 +278,6 @@
 	},
 /turf/closed/wall/vampwall/rock,
 /area/vtm/interior/forest/cave)
-"bj" = (
-/obj/structure/railing/wooden_fence{
-	dir = 5;
-	pixel_x = 0;
-	pixel_y = 3
-	},
-/obj/effect/turf_decal/siding/wood{
-	dir = 5
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "bk" = (
 /obj/machinery/griddle,
 /turf/open/floor/iron/checker,
@@ -555,13 +551,6 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/gunrange)
-"cr" = (
-/obj/structure/stairs/wood,
-/obj/structure/railing/wooden_fence{
-	dir = 8
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "cs" = (
 /obj/item/flashlight/lantern{
 	light_on = 1;
@@ -603,18 +592,6 @@
 	},
 /turf/open/misc/dirt,
 /area/vtm/outside/forest/bawn_lodge)
-"cG" = (
-/obj/structure/railing/wooden_fence{
-	dir = 8
-	},
-/obj/effect/turf_decal/siding/wood{
-	dir = 8
-	},
-/obj/structure/chair/sofa/city_bench/wood{
-	dir = 8
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "cH" = (
 /obj/structure/chair/sofa/booth_seat/right{
 	dir = 8
@@ -645,12 +622,6 @@
 /obj/machinery/griddle,
 /turf/open/floor/iron/checker,
 /area/vtm/interior/forest/bawn_lodge)
-"cY" = (
-/obj/structure/stairs/wood{
-	dir = 1
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "cZ" = (
 /obj/effect/turf_decal/darkpack/cave{
 	dir = 6
@@ -923,18 +894,6 @@
 	},
 /turf/open/water/hot_spring,
 /area/vtm/interior/forest/hotsprings)
-"dV" = (
-/obj/structure/railing/wooden_fence{
-	dir = 4
-	},
-/obj/effect/turf_decal/siding/wood{
-	dir = 4
-	},
-/obj/structure/chair/sofa/city_bench/wood{
-	dir = 4
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "dW" = (
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 4
@@ -1368,13 +1327,6 @@
 	},
 /turf/open/floor/plating/rough,
 /area/vtm/outside/forest/sept)
-"fE" = (
-/obj/structure/railing/wooden_fence{
-	dir = 4;
-	alpha = 1
-	},
-/turf/open/openspace,
-/area/vtm/outside/forest)
 "fF" = (
 /obj/effect/turf_decal/darkpack/rough/corner{
 	dir = 8
@@ -1979,10 +1931,6 @@
 	},
 /turf/open/floor/wood/rough,
 /area/vtm/outside/forest/sept)
-"im" = (
-/obj/structure/stairs/wood,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "ip" = (
 /obj/effect/turf_decal/siding{
 	dir = 4
@@ -2028,12 +1976,13 @@
 	},
 /area/vtm/outside/forest)
 "iz" = (
-/obj/structure/fake_stairs/wood/directional/north{
-	alpha = 255
+/obj/structure/railing/darkpack/wood{
+	dir = 4
 	},
-/turf/closed/wall/vampwall/wood{
-	alpha = 1
+/obj/effect/turf_decal/darkpack/dirt{
+	dir = 2
 	},
+/turf/open/floor/wood/smooth/old,
 /area/vtm/outside/forest)
 "iA" = (
 /obj/effect/turf_decal/darkpack/sand{
@@ -2090,11 +2039,13 @@
 /turf/open/misc/grass/random/grass,
 /area/vtm/outside/forest)
 "iN" = (
-/obj/structure/spacevine{
-	opacity = 1;
-	name = "thick vines"
+/obj/effect/decal/coastline,
+/obj/effect/turf_decal/darkpack/dirt{
+	dir = 4
 	},
-/turf/closed/wall/vampwall/wood,
+/turf/open/misc/beach/vamp{
+	icon_state = "sand3"
+	},
 /area/vtm/outside/forest)
 "iS" = (
 /obj/structure/vampdoor/wood{
@@ -2293,15 +2244,6 @@
 	},
 /turf/open/water/river,
 /area/vtm/interior/forest/cave)
-"jH" = (
-/obj/effect/turf_decal/darkpack/dirt{
-	dir = 8
-	},
-/obj/structure/flora/rock/pile/darkpack,
-/turf/open/misc/beach/vamp{
-	icon_state = "sand3"
-	},
-/area/vtm/outside/forest)
 "jI" = (
 /obj/effect/turf_decal/darkpack/sand{
 	dir = 10
@@ -2396,15 +2338,6 @@
 /obj/item/bouquet/poppy,
 /turf/open/misc/dirt,
 /area/vtm/outside/forest/sept)
-"kf" = (
-/obj/effect/turf_decal/darkpack/dirt{
-	dir = 9
-	},
-/obj/structure/flora/rock/pile/darkpack,
-/turf/open/misc/beach/vamp{
-	icon_state = "sand3"
-	},
-/area/vtm/outside/forest)
 "kh" = (
 /obj/structure/roadblock/alt{
 	dir = 4;
@@ -2870,15 +2803,6 @@
 /obj/structure/bonfire/prelit/fire_barrel,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/gunrange)
-"mI" = (
-/obj/effect/turf_decal/darkpack/dirt{
-	dir = 1
-	},
-/obj/structure/flora/rock/pile/darkpack,
-/turf/open/misc/beach/vamp{
-	icon_state = "sand3"
-	},
-/area/vtm/outside/forest)
 "mN" = (
 /obj/effect/turf_decal/darkpack/rough,
 /turf/open/water/river,
@@ -3004,12 +2928,11 @@
 /turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest/sept)
 "nu" = (
-/turf/open/misc/ashplanet/wateryrock/safeair{
-	desc = "A sturdy layer of pebbles allows the river to run through, while still providing stable footing.";
-	color = "#7A7A9A";
-	lattice_underneath = 1
+/obj/structure/railing/darkpack/wood{
+	dir = 8
 	},
-/area/vtm/interior/forest/cave)
+/turf/open/floor/wood/smooth/old,
+/area/vtm/outside/forest)
 "nv" = (
 /obj/structure/flora/bush/flowers_yw/style_random,
 /obj/effect/turf_decal/darkpack/dirt{
@@ -3444,12 +3367,6 @@
 	},
 /turf/open/water/hot_spring,
 /area/vtm/interior/forest/hotsprings)
-"pC" = (
-/obj/effect/turf_decal/siding/wood/corner{
-	dir = 1
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "pD" = (
 /obj/effect/turf_decal/darkpack/rough/corner,
 /turf/open/floor/plating/rough/cave,
@@ -3918,18 +3835,6 @@
 	},
 /turf/open/misc/dirt,
 /area/vtm/outside/forest/bawn_lodge)
-"rC" = (
-/obj/structure/railing/wooden_fence{
-	dir = 4
-	},
-/obj/structure/chair/sofa/city_bench/wood/left{
-	dir = 4
-	},
-/obj/effect/turf_decal/siding/wood{
-	dir = 4
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "rD" = (
 /obj/item/reagent_containers/cup/bucket,
 /obj/item/mop,
@@ -4205,10 +4110,6 @@
 	},
 /turf/open/floor/plating/rough,
 /area/vtm/outside/forest/sept)
-"ta" = (
-/obj/effect/turf_decal/siding/wood/corner,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "tc" = (
 /obj/structure/chair/sofa/corp/right{
 	dir = 1
@@ -4232,13 +4133,6 @@
 /mob/living/basic/pet/dog/wolf/kinfolk,
 /turf/open/misc/dirt,
 /area/vtm/outside/forest/sept)
-"tj" = (
-/obj/structure/stairs/wood,
-/obj/structure/railing/wooden_fence{
-	dir = 4
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "tl" = (
 /obj/structure/bonfire/prelit/fire_barrel,
 /obj/effect/realistic_fog/dense,
@@ -4624,16 +4518,6 @@
 /mob/living/basic/cockroach/apoc/unsquishable,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/forest)
-"uN" = (
-/obj/effect/realistic_fog/dense,
-/obj/effect/realistic_fog/dense,
-/obj/effect/realistic_fog/dense,
-/turf/open/misc/ashplanet/wateryrock/safeair{
-	desc = "A sturdy layer of pebbles allows the river to run through, while still providing stable footing.";
-	color = "#7A7A9A";
-	lattice_underneath = 1
-	},
-/area/vtm/interior/forest/cave)
 "uQ" = (
 /obj/structure/table/wood,
 /obj/item/flashlight/flare/candle/infinite,
@@ -5233,6 +5117,12 @@
 	},
 /turf/open/floor/wood/herring,
 /area/vtm/interior/forest/bawn_lodge)
+"xr" = (
+/obj/structure/railing/darkpack/wood{
+	dir = 4
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/outside/forest)
 "xs" = (
 /obj/machinery/conveyor{
 	dir = 8;
@@ -5248,9 +5138,17 @@
 /turf/open/misc/grass/random/grass,
 /area/vtm/outside/forest/sept)
 "xv" = (
-/turf/closed/wall/vampwall/wood{
-	alpha = 255
+/obj/item/flashlight/lantern{
+	light_on = 1;
+	start_on = 14
 	},
+/obj/structure/railing/darkpack/wood{
+	dir = 4
+	},
+/obj/effect/turf_decal/darkpack/dirt{
+	dir = 1
+	},
+/turf/open/floor/wood/smooth/old,
 /area/vtm/outside/forest)
 "xw" = (
 /obj/item/toy/beach_ball,
@@ -5384,14 +5282,15 @@
 /turf/open/floor/plating/rough/cave,
 /area/vtm/outside/forest)
 "ya" = (
+/obj/effect/decal/coastline{
+	dir = 1
+	},
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 8
 	},
-/obj/structure/spacevine{
-	opacity = 1;
-	name = "thick vines"
+/turf/open/misc/beach/vamp{
+	icon_state = "sand3"
 	},
-/turf/closed/wall/vampwall/wood,
 /area/vtm/outside/forest)
 "yb" = (
 /obj/structure/closet/cabinet,
@@ -5647,14 +5546,15 @@
 /turf/open/floor/stone,
 /area/vtm/interior/forest/bawn_shelter)
 "zu" = (
+/obj/effect/decal/coastline{
+	dir = 5
+	},
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 4
 	},
-/obj/structure/spacevine{
-	opacity = 1;
-	name = "thick vines"
+/turf/open/misc/beach/vamp{
+	icon_state = "sand3"
 	},
-/turf/closed/wall/vampwall/wood,
 /area/vtm/outside/forest)
 "zv" = (
 /obj/structure/curtain/bounty{
@@ -5670,13 +5570,6 @@
 /obj/structure/curtain/bounty,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/sept)
-"zx" = (
-/obj/structure/spacevine{
-	opacity = 1;
-	name = "thick vines"
-	},
-/turf/open/water/river/deep,
-/area/vtm/interior/forest/cave)
 "zy" = (
 /obj/structure/railing{
 	dir = 4
@@ -5778,13 +5671,6 @@
 	icon_state = "sand3"
 	},
 /area/vtm/outside/forest)
-"zS" = (
-/obj/structure/spacevine{
-	opacity = 1;
-	name = "thick vines"
-	},
-/turf/open/water/river,
-/area/vtm/interior/forest/cave)
 "zT" = (
 /obj/structure/vampdoor/wood{
 	dir = 4
@@ -5977,12 +5863,6 @@
 /obj/effect/mapping_helpers/door/access/park_ranger,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/forest/bawn_lodge)
-"AR" = (
-/obj/effect/turf_decal/darkpack/dirt{
-	dir = 5
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "AX" = (
 /obj/structure/table/wood,
 /obj/effect/decal/pallet,
@@ -6343,12 +6223,6 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/hotsprings)
-"CC" = (
-/obj/effect/turf_decal/siding/wood/corner{
-	dir = 4
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "CE" = (
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 10
@@ -6461,11 +6335,6 @@
 /obj/item/clothing/under/vampire/turtleneck_skirt/navy,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/forest/bawn_lodge)
-"CR" = (
-/obj/structure/flora/rock/pile/darkpack,
-/obj/structure/flora/bush/flowers_pp/style_random,
-/turf/open/misc/grass,
-/area/vtm/outside/forest)
 "CS" = (
 /obj/effect/decal/coastline/corner{
 	dir = 1
@@ -6639,6 +6508,9 @@
 	pixel_y = 0;
 	density = 0
 	},
+/obj/item/cigbutt/cigarbutt,
+/obj/item/cigbutt/cigarbutt,
+/obj/item/cigbutt/cigarbutt,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/gunrange)
 "DD" = (
@@ -6665,10 +6537,11 @@
 	},
 /turf/closed/wall/vampwall/wood,
 /area/vtm/interior/forest/hotsprings)
-"DI" = (
-/obj/effect/turf_decal/darkpack/dirt,
-/obj/structure/flora/bush/flowers_br/style_random,
-/turf/open/misc/grass,
+"DJ" = (
+/obj/effect/turf_decal/darkpack/dirt{
+	dir = 2
+	},
+/turf/open/floor/wood/smooth/old,
 /area/vtm/outside/forest)
 "DM" = (
 /turf/closed/wall/vampwall/wood,
@@ -6824,23 +6697,6 @@
 /obj/effect/realistic_fog/bawn/gaia,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
-"Eq" = (
-/obj/structure/railing/wooden_fence{
-	dir = 9;
-	pixel_x = 0;
-	pixel_y = 3
-	},
-/obj/effect/turf_decal/siding/wood{
-	dir = 9
-	},
-/obj/machinery/light/floor/lamppost/sidewalk/chinese{
-	name = "Forest Border";
-	desc = "The sign declares that beyond this bridge, you'll be in the wilderness. Beware of bears!";
-	pixel_x = 2;
-	pixel_y = 1
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "Er" = (
 /turf/open/misc/dirt,
 /area/vtm/interior/forest/sept)
@@ -7124,18 +6980,6 @@
 /obj/structure/flora/bush/flowers_pp/style_random,
 /turf/open/misc/grass,
 /area/vtm/outside/forest)
-"FI" = (
-/obj/structure/railing/wooden_fence{
-	dir = 8
-	},
-/obj/effect/turf_decal/siding/wood{
-	dir = 8
-	},
-/obj/structure/chair/sofa/city_bench/wood/left{
-	dir = 8
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "FJ" = (
 /obj/structure/railing{
 	dir = 1
@@ -7170,9 +7014,13 @@
 	},
 /area/vtm/outside/forest)
 "FQ" = (
-/turf/closed/wall/vampwall/wood{
-	alpha = 222
+/obj/structure/railing/darkpack/wood{
+	dir = 8
 	},
+/obj/effect/turf_decal/darkpack/dirt{
+	dir = 1
+	},
+/turf/open/floor/wood/smooth/old,
 /area/vtm/outside/forest)
 "FR" = (
 /obj/structure/chair/darkpack/green{
@@ -7202,18 +7050,6 @@
 	},
 /turf/open/misc/dirt,
 /area/vtm/interior/forest/cave)
-"FW" = (
-/obj/effect/turf_decal/darkpack/dirt{
-	dir = 6
-	},
-/obj/item/flashlight/lantern{
-	light_on = 1;
-	start_on = 14
-	},
-/turf/open/misc/beach/vamp{
-	icon_state = "sand3"
-	},
-/area/vtm/outside/forest)
 "FX" = (
 /obj/effect/turf_decal/darkpack/dirt/corner{
 	dir = 8
@@ -7270,11 +7106,6 @@
 /obj/effect/turf_decal/darkpack/dirt{
 	dir = 1
 	},
-/turf/open/misc/grass,
-/area/vtm/outside/forest)
-"Gl" = (
-/obj/item/food/grown/flower/moonflower,
-/obj/structure/flora/bush/flowers_yw/style_random,
 /turf/open/misc/grass,
 /area/vtm/outside/forest)
 "Gm" = (
@@ -8119,13 +7950,6 @@
 	},
 /turf/open/water/river,
 /area/vtm/interior/forest/cave)
-"JW" = (
-/obj/structure/railing/wooden_fence{
-	dir = 8;
-	alpha = 1
-	},
-/turf/open/openspace,
-/area/vtm/outside/forest)
 "JZ" = (
 /obj/structure/flora/tree/vamp/pine,
 /obj/effect/turf_decal/darkpack/dirt{
@@ -8297,12 +8121,12 @@
 /turf/open/floor/wood/rough,
 /area/vtm/outside/forest)
 "KP" = (
+/obj/structure/flora/bush/flowers_yw/style_random,
+/obj/structure/flora/bush/flowers_br/style_random,
 /mob/living/basic/deer,
 /obj/effect/turf_decal/darkpack/dirt/corner{
 	dir = 8
 	},
-/obj/structure/flora/bush/flowers_br/style_random,
-/obj/structure/flora/bush/flowers_yw/style_random,
 /turf/open/misc/grass,
 /area/vtm/outside/forest)
 "KQ" = (
@@ -8391,12 +8215,6 @@
 /obj/structure/flora/bush/jungle/c/style_random,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
-"Li" = (
-/obj/effect/turf_decal/siding/wood/corner{
-	dir = 8
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "Lj" = (
 /obj/effect/turf_decal/darkpack/grass,
 /obj/structure/flora/bush/fullgrass/style_random,
@@ -8838,16 +8656,6 @@
 	},
 /turf/open/floor/plating/rough,
 /area/vtm/outside/forest/sept)
-"Nf" = (
-/obj/effect/turf_decal/darkpack/dirt{
-	dir = 10
-	},
-/obj/item/flashlight/lantern{
-	light_on = 1;
-	start_on = 14
-	},
-/turf/open/misc/grass,
-/area/vtm/outside/forest)
 "Ni" = (
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 8
@@ -8983,11 +8791,6 @@
 /turf/open/misc/beach/vamp{
 	icon_state = "sand3"
 	},
-/area/vtm/outside/forest)
-"NR" = (
-/obj/structure/flora/bush/flowers_br/style_random,
-/obj/structure/flora/bush/flowers_yw/style_random,
-/turf/open/misc/grass,
 /area/vtm/outside/forest)
 "NS" = (
 /obj/effect/turf_decal/darkpack/grass/corner{
@@ -9216,12 +9019,6 @@
 /obj/structure/closet/cabinet,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/hotsprings)
-"OY" = (
-/obj/effect/turf_decal/darkpack/dirt{
-	dir = 10
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "OZ" = (
 /obj/effect/turf_decal/darkpack/rough/corner{
 	dir = 8
@@ -9296,12 +9093,6 @@
 /obj/structure/coclock,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/forest/cabin)
-"Pp" = (
-/obj/effect/turf_decal/darkpack/dirt{
-	dir = 9
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "Pt" = (
 /obj/structure/closet/cabinet,
 /obj/item/toy/plush/moth,
@@ -9315,6 +9106,7 @@
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/sept)
 "Px" = (
+/obj/structure/table,
 /obj/item/food/burger/plain{
 	name = "stale burger";
 	pixel_y = 1;
@@ -9337,7 +9129,6 @@
 /obj/underplate{
 	pixel_y = 6
 	},
-/obj/structure/table,
 /turf/open/misc/beach/vamp{
 	icon_state = "sand3"
 	},
@@ -9719,12 +9510,6 @@
 /obj/effect/decal/wallpaper/stone,
 /turf/closed/wall/vampwall/brick_old,
 /area/vtm/interior/forest/bawn_shelter)
-"QZ" = (
-/obj/effect/turf_decal/darkpack/dirt{
-	dir = 6
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "Ra" = (
 /obj/effect/turf_decal/siding/wood/dark{
 	dir = 8
@@ -9760,18 +9545,6 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
-"Rj" = (
-/obj/structure/railing/wooden_fence{
-	dir = 8
-	},
-/obj/effect/turf_decal/siding/wood{
-	dir = 8
-	},
-/obj/structure/chair/sofa/city_bench/wood/right{
-	dir = 8
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "Rk" = (
 /obj/effect/turf_decal/darkpack/rough{
 	dir = 10
@@ -9838,6 +9611,17 @@
 	},
 /turf/open/genturf,
 /area/vtm/planetgeneration)
+"RB" = (
+/obj/effect/decal/coastline{
+	dir = 10
+	},
+/obj/effect/turf_decal/darkpack/dirt{
+	dir = 8
+	},
+/turf/open/misc/beach/vamp{
+	icon_state = "sand3"
+	},
+/area/vtm/outside/forest)
 "RC" = (
 /turf/open/floor/iron/checker,
 /area/vtm/interior/forest/bawn_lodge)
@@ -10302,15 +10086,6 @@
 /obj/effect/turf_decal/darkpack/dirt/corner,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/cave)
-"TO" = (
-/obj/structure/stairs/wood{
-	dir = 1
-	},
-/obj/structure/railing/wooden_fence{
-	dir = 8
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "TP" = (
 /obj/effect/turf_decal/darkpack/grass{
 	dir = 4
@@ -10409,18 +10184,6 @@
 	},
 /turf/open/misc/grass/random/grass,
 /area/vtm/outside/forest/sept)
-"Ui" = (
-/obj/structure/railing/wooden_fence{
-	dir = 4
-	},
-/obj/effect/turf_decal/siding/wood{
-	dir = 4
-	},
-/obj/structure/chair/sofa/city_bench/wood/right{
-	dir = 4
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "Uj" = (
 /obj/structure/dresser,
 /obj/item/bong{
@@ -10844,15 +10607,6 @@
 /obj/effect/turf_decal/darkpack/dirt,
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/sept)
-"Wn" = (
-/obj/structure/railing/wooden_fence{
-	dir = 10
-	},
-/obj/effect/turf_decal/siding/wood{
-	dir = 10
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "Wp" = (
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/forest/cabin)
@@ -10884,15 +10638,6 @@
 /obj/effect/landmark/start/darkpack/forest_wolves/council,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/forest/sept)
-"Wx" = (
-/obj/structure/stairs/wood{
-	dir = 1
-	},
-/obj/structure/railing/wooden_fence{
-	dir = 4
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "Wz" = (
 /obj/structure/fake_stairs/stone,
 /obj/structure/railing{
@@ -11261,10 +11006,6 @@
 	},
 /turf/open/floor/plating/rough/cave,
 /area/vtm/interior/forest/hotsprings)
-"Yc" = (
-/obj/effect/turf_decal/darkpack/dirt,
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "Yd" = (
 /obj/structure/railing/darkpack/wood{
 	dir = 1
@@ -11302,9 +11043,9 @@
 /turf/open/water/beach/vamp,
 /area/vtm/interior/forest/cave)
 "Yk" = (
-/obj/effect/turf_decal/darkpack/dirt,
 /obj/structure/flora/bush/flowers_yw/style_random,
 /obj/structure/flora/bush/flowers_br/style_random,
+/obj/effect/turf_decal/darkpack/dirt,
 /turf/open/misc/grass,
 /area/vtm/outside/forest)
 "Ym" = (
@@ -11698,15 +11439,6 @@
 /obj/structure/chair/sofa/corp/right,
 /turf/open/floor/carpet/darkpack/redsilver,
 /area/vtm/interior/forest/bawn_lodge)
-"ZX" = (
-/obj/structure/railing/wooden_fence{
-	dir = 6
-	},
-/obj/effect/turf_decal/siding/wood{
-	dir = 6
-	},
-/turf/open/floor/wood/smooth/old,
-/area/vtm/outside/forest)
 "ZY" = (
 /obj/effect/decal/garou_glyph/caern,
 /obj/effect/turf_decal/darkpack/cave{
@@ -40590,12 +40322,12 @@ je
 OO
 Uz
 zu
-zS
-zx
-zS
+CT
+CT
+CT
 iN
 Ar
-FW
+ZG
 je
 Cr
 je
@@ -40785,15 +40517,15 @@ je
 je
 iV
 iV
-Pp
-cr
+je
+je
 FQ
 nu
 nu
 nu
 aZ
-TO
-OY
+je
+je
 iV
 je
 je
@@ -40983,15 +40715,15 @@ Ns
 dG
 je
 je
+je
+iV
 ED
-im
-xv
-FK
-uN
-FK
-aZ
-cY
-Yc
+FT
+FT
+FT
+DJ
+iV
+je
 je
 je
 LC
@@ -41180,17 +40912,17 @@ us
 us
 Mp
 ra
-Nf
-AR
-tj
+KG
+Cr
+je
 xv
-nu
-nu
-nu
+xr
+xr
+xr
 iz
-Wx
-QZ
-kf
+iV
+je
+LC
 Ns
 mT
 WC
@@ -41382,12 +41114,12 @@ xG
 je
 LC
 ya
-zS
-zx
-zS
-iN
+CT
+CT
+CT
+RB
 Sn
-jH
+Ns
 mT
 us
 WC
@@ -41578,10 +41310,10 @@ Qh
 Qh
 xG
 je
-mI
+Cl
 by
 OQ
-CT
+OQ
 CT
 OQ
 OF
@@ -41772,8 +41504,8 @@ Qh
 Qh
 Qh
 Qh
-ze
-ze
+Qh
+Qh
 CI
 je
 Cl
@@ -41970,10 +41702,10 @@ wc
 Qh
 Qh
 Qh
-si
+Qh
 ze
-DI
-je
+xG
+Xv
 OO
 FP
 by
@@ -42168,10 +41900,10 @@ xj
 Qh
 Qh
 Qh
-Gl
+rd
 Ez
 Yk
-je
+lt
 je
 Cl
 by
@@ -42366,11 +42098,11 @@ Qh
 Qh
 ze
 Qh
-CR
-NR
+gH
+VP
 KP
 fm
-je
+lt
 Cl
 by
 OQ
@@ -60984,11 +60716,11 @@ vv
 vv
 vv
 vv
-Eq
-FI
-cG
-Rj
-Wn
+vv
+vv
+vv
+vv
+vv
 vv
 vv
 vv
@@ -61181,13 +60913,13 @@ vv
 vv
 vv
 vv
-JW
-pC
-FT
-FT
-FT
-Li
-JW
+vv
+vv
+vv
+vv
+vv
+vv
+vv
 vv
 vv
 vv
@@ -61380,11 +61112,11 @@ vv
 vv
 vv
 vv
-FT
-FT
-FT
-FT
-FT
+vv
+vv
+vv
+vv
+vv
 vv
 vv
 vv
@@ -61577,13 +61309,13 @@ vv
 vv
 vv
 vv
-fE
-CC
-FT
-FT
-FT
-ta
-fE
+vv
+vv
+vv
+vv
+vv
+vv
+vv
 vv
 vv
 vv
@@ -61776,11 +61508,11 @@ vv
 vv
 vv
 vv
-bj
-Ui
-dV
-rC
-ZX
+vv
+vv
+vv
+vv
+vv
 vv
 vv
 vv
