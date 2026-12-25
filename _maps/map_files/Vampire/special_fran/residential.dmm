@@ -5146,11 +5146,11 @@
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/ghetto/fishermanswharf)
 "EL" = (
+/obj/effect/turf_decal/siding/dark,
 /obj/structure/vampdoor/wood{
 	dir = 1;
-	lock_id = ResHighEnd3
+	lock_id = "ResHighEnd3"
 	},
-/obj/effect/turf_decal/siding/dark,
 /turf/open/floor/carpet/darkpack,
 /area/vtm/interior/apartment/fishermanswharf)
 "EM" = (
