@@ -3036,9 +3036,9 @@
 /obj/effect/turf_decal/siding/wood{
 	color = "#4a3925"
 	},
-/obj/structure/vampdoor{
+/obj/structure/vampdoor/wood{
 	dir = 1;
-	lock_id = ResHighEnd3
+	lock_id = "ResHighEnd3"
 	},
 /turf/open/floor/carpet/darkpack,
 /area/vtm/interior/apartment/fishermanswharf)
