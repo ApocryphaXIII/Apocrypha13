@@ -131,6 +131,9 @@
 /area/vtm/interior/commerce_tower/vacant_office
 	name = "Vacant Office"
 
+/area/vtm/interior/commerce_tower/last_bank
+	name = "Commerce Tower - The Last Bank"
+
 /area/vtm/interior/apartment/hallway
 	name = "Millenium Apartments Hallway"
 	domain = FALSE
