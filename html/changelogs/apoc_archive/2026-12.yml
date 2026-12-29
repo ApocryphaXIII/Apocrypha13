@@ -41,3 +41,7 @@
   - map: fix missing turfs in forest
   - map: moved flowers in caern
   - map: fix bawn regression
+2026-12-22:
+  ChiropterousHoarder:
+  - rscadd: Added SPLAT_GAROU to allowed splats for Doctor
+  - rscadd: Added SPLAT_CORAX to allowed splats for Doctor
