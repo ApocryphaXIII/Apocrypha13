@@ -847,7 +847,8 @@ GLOBAL_LIST_INIT(holiday_mail, list())
 	name = FESTIVE_SEASON
 	begin_day = 1
 	begin_month = DECEMBER
-	end_day = 31
+	end_day = 11
+	end_month = JANUARY
 	holiday_hat = /obj/item/clothing/head/costume/santa
 
 /datum/holiday/festive_season/greet()
